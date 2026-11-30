@@ -2,6 +2,7 @@
 
 
 import re
+from datetime import datetime
 
 
 class Entry(object):
@@ -52,6 +53,11 @@ class Entry(object):
 	@property
 	def arxiv_id(self):
 		return self._arxiv_id
+
+	@property
+	def date(self):
+		return self._date
+	
 	
 
 	def filesize(self, include_units=False):
@@ -62,7 +68,7 @@ class Entry(object):
 	@staticmethod
 	def _parse_authors(authors):
 		#TODO
-		return authors # do nothing for 
+		return authors # do nothing for now
 
 	@staticmethod
 	def _parse_categories(categories):
@@ -73,6 +79,8 @@ class Entry(object):
 		self._title = None
 		self._comment = ''
 		self._arxiv_id = None
+		self._date = None
+		self._is_replaced = False
 		commentlines = []
 		readingcomment = False
 		for line in self._preamble:
@@ -98,7 +106,11 @@ class Entry(object):
 				if key=='arxiv' and self._arxiv_id is None:
 					# TODO: handle cross-listing
 					self._arxiv_id = value
-				# TODO
+				if key=='date':
+					self._date = value
+					self._date = re.search(r'^(.*)\(.*\).*$', self._date).group(1)
+					self._date = datetime.strptime(self._date.strip(), '%a, %d %b %Y %H:%M:%S %Z')
+					# TODO: handle date for replaced (resubmitted) articles
 		self._comment = ' '.join(commentlines)
 		
 

@@ -1,0 +1,3660 @@
+\\
+arXiv:2611.33501
+Date: Tue, 24 Nov 2026 22:22:05 GMT   (26kb)
+
+Title: A proof of the Nevo-Peeva conjecture: Exact regularity and linear powers
+  of gap-free edge ideals
+Authors: Luis Alfredo Dupont Garc\'ia
+Categories: math.AC math.CO
+Comments: 21 pages, 2 figures
+MSC-class: 13D02, 13F55, 05E45 (Primary), 13D45, 05C70, 05E40 (Secondary)
+\\
+  Let $G$ be a finite simple graph with at least one edge, and let $I(G)$ be
+its edge ideal over a field $K$. We prove that if $G$ is gap-free, then
+$\mathrm{reg}\, I(G)^q=\max\{2q,\mathrm{reg}\, I(G)+q-1\}$ for all $q\geq 1$.
+This answers both open problems of Nevo and Peeva on ordinary powers: $I(G)^q$
+has a linear resolution exactly when $q\geq \mathrm{reg}\, I(G)-1$, and their
+proposed regularity recurrence holds with equality. As consequences, the upper
+bound $\mathrm{reg}\, I(G)^q\leq 2q+\mathrm{reg}\, I(G)-2$ conjectured by
+Alilooee, Banerjee, Beyarslan, H\`a, Jayanthan and Selvaraja holds for gap-free
+graphs; every power $I(G)^q$ with $q\geq 2$ has a linear resolution when
+$\mathrm{reg}\, I(G)=3$; and the stabilization index equals $\mathrm{reg}\,
+I(G)-1$, which is unbounded on this class. The proof rests on a combinatorial
+result of independent interest: a parity-sensitive homology vanishing theorem
+for a filtration of the independence complex by a weighted Hall defect. An
+internalization lemma and sublevel complexes of submodular functions control
+the local terms, and Hall's theorem together with an implication-digraph
+argument classifies the zero level. A capacitated form of the Tutte-Berge
+formula and Takayama's formula identify the filtration with the degree
+complexes of ordinary powers. The algebraic statements hold over every field,
+and the topological vanishing holds with arbitrary abelian coefficients.
+\\ ( https://arxiv.org/abs/2611.33501 ,  26kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33994
+Date: Wed, 25 Nov 2026 08:47:02 GMT   (18kb)
+
+Title: Frobenius lifts on invariant subrings, with applications to rational
+  double points and perfectoid towers
+Authors: Kazuki Hayashi
+Categories: math.AC math.AG
+Comments: 14 pages, 2 tables
+MSC-class: Primary 14B05, Secondary 13A35, 13A50, 14G45, 14L30
+\\
+  We study Frobenius lifts on invariant subrings and give applications to
+rational double points and perfectoid towers. We realize rational double points
+of ADE over $W(k)$ as invariant subrings $A^G$, where $A$ is a ramified
+two-dimensional complete regular local ring and $G$ is a finite linearly
+reductive subgroup scheme of $\mathrm{SL}_{2,W(k)}$. We also prove a general
+theorem on the existence of Frobenius lifts on invariant subrings: if a flat
+affine group scheme $G$ over $W(k)$ admits a functorial Reynolds operator and a
+relative Frobenius lift, then any formal power series ring equipped with a
+linear action of $G$ admits a Frobenius lift that restricts to a Frobenius lift
+on the invariant subring. Building on these results, we construct perfectoid
+towers arising from rational double points in mixed characteristic. We identify
+their tilts with the perfect towers arising from rational double points in
+positive characteristic of the same ADE type.
+\\ ( https://arxiv.org/abs/2611.33994 ,  18kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34749
+Date: Wed, 25 Nov 2026 17:24:02 GMT   (7kb)
+
+Title: Weitzenbeock's theorem in arbitrary characteristic
+Authors: Dominic Bunnett
+Categories: math.AC math.AG
+Comments: 5 pages
+MSC-class: 13A50 (Primary), 14L30, 14L24, 20G05 (Secondary)
+\\
+  Let \(k\) be a field and \(V\) a finite-dimensional rational representation
+of the additive group \(\GG_{a,k}\). We show that the ring of invariants
+\(k[V]^{\GG_a}\) is finitely generated in every characteristic, extending
+Weitzenb\"ock's classical theorem beyond characteristic zero.
+\\ ( https://arxiv.org/abs/2611.34749 ,  7kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33321
+Date: Tue, 24 Nov 2026 19:08:20 GMT   (18kb)
+
+Title: Kov\'acs Vanishing for Excellent Log Canonical Threefolds
+Authors: Rahul Ajit, Shikha Bhutani
+Categories: math.AG
+\\
+  We prove a vanishing theorem of S. Kov\'acs for excellent log canonical
+threefolds whose closed points have perfect residue fields of sufficiently
+large characteristic. This vanishing theorem roughly says that LC threefold
+pairs are not far from being rational pairs (in the sense of Koll\'ar \&
+Kov\'acs and Schwede \& Takagi) if one includes a correction term. We apply
+this vanishing to prove a depth relation of Chou and resolution-invariance of
+cohomologies of ``essential divisors" for isolated log canonical threefolds in
+large characteristic, extending works of Ishii and Fujino. Using examples
+constructed by Bernasconi and Cascini-Tanaka, we show that these results fail
+in low characteristic. Finally, we show Kov\'acs and Alexeev-Hacon's result (in
+char 0) that ``Irrational centers are LC centers" fails in every positive
+characteristic.
+\\ ( https://arxiv.org/abs/2611.33321 ,  18kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33418
+Date: Tue, 24 Nov 2026 20:42:09 GMT   (21kb)
+
+Title: Gerbe-corrected stringy E-functions
+Authors: Michael Groechenig, Evan Sundbo
+Categories: math.AG
+Comments: 14 pages, comments welcome!
+\\
+  We define an invariant of $\mathbb{Q}$-Gorenstein complex varieties with at
+worst log-terminal singularities equipped with a rational Brauer class $\alpha$
+that generalizes existing versions of the $\alpha$-corrected stringy
+$E$-polynomial, which are defined only for quotients of quasi-projective
+varieties by finite groups. Using recent results from $p$-adic integration,
+this new invariant can be shown to behave well for degenerate dual abelian
+fibrations and to agree with the intersection or BPS $E$-polynomial for certain
+moduli problems.
+\\ ( https://arxiv.org/abs/2611.33418 ,  21kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33491
+Date: Tue, 24 Nov 2026 22:14:47 GMT   (22kb)
+
+Title: Primitive Collections for Klyachko Varieties
+Authors: Nicole Lemire, Jason Palombaro
+Categories: math.AG
+Comments: 27 pages. Comments welcome
+MSC-class: 14M25 (Primary), 52B20 (Secondary)
+\\
+  Klyachko introduced a family of $S_m\times S_n$-invariant toric Gorenstein
+Fano varieties, $X_{mn}$, with connections to representation theory, algebraic
+groups, and graph theory. He focused on the case in which $m$ and $n$ are
+coprime, for which $X_{mn}$ are smooth, and hence Fano. Klyachko and
+Voskresenskii later proved that all forms of $X_{mn}$ are stably rational when
+$m, n$ are coprime, and that all forms of $X_{mn}$ are rational when $n$ is
+congruent to 1 modulo $m$. In the same paper, they classified centrally
+symmetric toric Fano varieties as products of projective lines and generalized
+del Pezzo varieties, $X_{2,2k+1}$. For this reason, the special case of
+generalized del Pezzo varieties are frequently studied. For example, Ballard,
+Duncan, and McFadden proved that the bounded derived category of generalized
+del Pezzo varieties has a full exceptional collection of line bundles. An
+understanding of the maximal cones and primitive collections of the fan
+associated to $X_{2,2k+1}$ is crucial in their construction. In this paper, we
+focus on the Klyachko varieties $X_{mn}$ in the case in which $n$ is congruent
+to 1 modulo $m$. We determine a description of the maximal cones and primitive
+collections for the associated fan. We also determine a description of their
+cohomology ring and some stability results on the $S_m\times S_n$-orbits of
+maximal cones and primitive collections for $X_{mn}$.
+\\ ( https://arxiv.org/abs/2611.33491 ,  22kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33638
+Date: Wed, 25 Nov 2026 02:07:28 GMT   (27kb)
+
+Title: Simple ordinary geometrically split abelian varieties over finite fields
+Authors: S. A. Novoselov
+Categories: math.AG math.NT
+\\
+  In this paper we provide a partial classification (necessary conditions) for
+all possible simple ordinary geometrically split abelian varieties over a
+finite field $\mathbb{F}_q$. Let $A$ be such an abelian variety, i.e. $A$ is
+simple over $\mathbb{F}_q$ and splits as $A \sim B^s$ over $\mathbb{F}_{q^d}$
+for some simple abelian variety $B$. Assume that $d$ is a minimal extension
+degree over which $A$ splits and $B$ has a minimal field of definition (up to
+isogeny) $\mathbb{F}_{q^e}\subseteq \mathbb{F}_{q^d}$. For dimension $2$, Howe
+and Zhu showed that the only possible degrees $d$ are $2$, $3$, $4$, and $6$.
+Moreover, for each such degree $d$, they provided explicit formulae expressing
+the isogeny invariant, namely the characteristic polynomial of the Frobenius
+endomorphism $\chi_{A,q}$, in terms of the coeffients of $\chi_{B,q}$. We
+extend this result to ordinary abelian varieties of higher dimension. For
+dimensions $3$--$10$, we provide complete lists of such varieties as components
+of the Weil restriction $W_{\mathbb{F}_{q^d}/\mathbb{F}_q}(B)$ together with
+all possible triples $(d, e, s)$ and restrictions on characteristic polynomial
+$\chi_{A,q}$ of the form $\chi_{A, q} \mid \chi_{V, q}$. Here, $V$ is a
+component of Weil restriction $W_{\mathbb{F}_{q^d}/\mathbb{F}_q}(B)$ containing
+$A$ as an isogeny factor and having explicit expression of the characteristic
+polynomial $\chi_{V,q}$ in terms of coefficients of $\chi_{B,q^e}$. For higher
+dimensions, we propose an algorithm for enumeration of all possible cases for a
+given dimension of $A$. We also provide an implementation of this algorithm.
+\\ ( https://arxiv.org/abs/2611.33638 ,  27kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33669
+Date: Wed, 25 Nov 2026 02:31:34 GMT   (17kb,A)
+
+Title: A fake quadric that is not a bidisk quotient
+Authors: Zolt\'an Szab\'o
+Categories: math.AG math.GT
+Comments: 5 pages
+\\
+  Fake quadrics are minimal complex surfaces of general type with $b_1=0$ and
+$e=4$. The paper gives a construction of a fake quadric $S$ that is a $32$-fold
+branched cover of $\mathbf{CP}^1\times\mathbf{CP}^1$ along nine curves. This
+configuration is given by four horizontal lines, four vertical lines and the
+diagonal. We show that $S$ is not aspherical. As a corollary the universal
+cover of $S$ is not the bidisk $\mathbf{H}\times\mathbf{H}$.
+\\ ( https://arxiv.org/abs/2611.33669 ,  17kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33771
+Date: Wed, 25 Nov 2026 04:55:36 GMT   (50kb)
+
+Title: Semiorthogonal decompositions of limit categories for symmetric stacks
+Authors: Yukinobu Toda
+Categories: math.AG
+Comments: 52 pages
+MSC-class: 14F08, 14A30, 14D23
+\\
+  In our earlier work with Tudor Padurariu, we introduced the notion of limit
+categories for derived stacks with self-dual cotangent complexes and used them
+to formulate the Dolbeault geometric Langlands conjecture. In this paper, we
+generalize the notion of limit categories to a broader class of derived stacks,
+which we call symmetric stacks.
+  One of the motivations for this generalization is to formulate Dolbeault
+geometric Langlands-type correspondences for a broader class of moduli stacks.
+We establish several fundamental properties of limit categories for symmetric
+stacks, including compact generation, the existence of semiorthogonal
+decompositions, functoriality, and a Kunneth formula.
+  In a companion paper, we apply the results of this paper to formulate a
+Dolbeault geometric Langlands-type conjecture for moduli stacks of sheaves on
+smooth surfaces with nef anticanonical divisors.
+\\ ( https://arxiv.org/abs/2611.33771 ,  50kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33778
+Date: Wed, 25 Nov 2026 05:02:08 GMT   (46kb)
+
+Title: The Dolbeault geometric Langlands-type conjecture for smooth surfaces
+Authors: Yukinobu Toda
+Categories: math.AG
+Comments: 52 pages
+MSC-class: 14D24, 14F08, 14D20, 14J60
+\\
+  Using a general theory of limit categories for symmetric stacks, we construct
+their semiorthogonal decompositions for moduli stacks of pure one-dimensional
+coherent sheaves on smooth surfaces with nef anti-canonical divisors. The
+components of these semiorthogonal decompositions are quasi-BPS categories
+associated with the corresponding local Calabi--Yau threefolds.
+  By comparing these semiorthogonal decompositions with those of dg-categories
+of coherent sheaves on moduli stacks of semistable sheaves, we propose a
+Dolbeault geometric Langlands-type conjecture for surfaces, generalizing the
+Dolbeault geometric Langlands conjecture for $\GL_r$-Higgs bundles. Our
+conjecture includes a correspondence for Higgs bundles twisted by sufficiently
+ample line bundles on curves.
+  We discuss examples and construct Hecke actions on limit categories and,
+under certain conditions, on quasi-BPS categories. For symplectic surfaces,
+these actions are expected to provide a categorical lift of the corresponding
+Hecke operators on BPS cohomology constructed by
+Davison--Hennecart--Kinjo--Schiffmann--Vasserot.
+\\ ( https://arxiv.org/abs/2611.33778 ,  46kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33837
+Date: Wed, 25 Nov 2026 06:04:37 GMT   (37kb)
+
+Title: Decomposition algorithms for rational curves on real classical groups
+Authors: Yifan Li, Zijia Li, and Ke Ye
+Categories: math.AG
+\\
+  This paper is devoted to an algorithmic investigation of the decomposition
+problem for rational curves on real classical groups. The main contributions
+are:
+  (1) We present two Maple-implemented algorithms for decomposing rational
+curves on real classical groups. The first algorithm decomposes a curve with
+multiple poles into a unique product of curves with single poles. For rational
+curves on (indefinite) orthogonal groups, the second algorithm further
+decomposes single-pole curves into products of low-degree curves. The former
+only involves linear equations, whereas the latter requires solving both linear
+and quadratic equations.
+  (2) We compare the decomposition of the same curve with respect to different
+ambient groups. Through this comparison, we provide an interpretation of the
+"multiplication trick" for motion polynomials within our framework. Moreover,
+we demonstrate that our second algorithm aligns with this trick.
+  (3) We prove that the solvability of linear equations in the second algorithm
+is preserved under the extension of the ambient group.
+  For illustration, we provide comprehensive computational examples.
+\\ ( https://arxiv.org/abs/2611.33837 ,  37kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33908
+Date: Wed, 25 Nov 2026 07:27:34 GMT   (10kb)
+
+Title: The Brauer--Manin obstruction to weak approximation on a constant K3
+  surface
+Authors: Domenico Valloni
+Categories: math.AG math.NT
+\\
+  We construct a constant supersingular K3 surface over every global field of
+characteristic two for which rational points are Zariski dense but are not
+dense in the Brauer--Manin set. This shows that the analogue of Skorobogatov's
+conjecture over global function fields does not hold for supersingular K3
+surfaces.
+\\ ( https://arxiv.org/abs/2611.33908 ,  10kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33976
+Date: Wed, 25 Nov 2026 08:36:34 GMT   (41kb)
+
+Title: The irreducibility of tame character varieties
+Authors: Cheng Shu
+Categories: math.AG
+\\
+  Tame character varieties are known to be irreducible when the parametrised
+local systems have monodromies lying in closures of generic conjugacy classes;
+we will establish their irreducibility without the genericity assumption. A
+combination of nonabelian Hodge correspondence and variation of parabolic
+weights reduces the problem to the case of almost generic semi-simple
+monodromies, which is then treated using a point-counting result of
+Scognamiglio for nongeneric character stacks. The connectedness result is then
+used to clarify a couple of facts concerning the symplectic leaves.
+\\ ( https://arxiv.org/abs/2611.33976 ,  41kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34041
+Date: Wed, 25 Nov 2026 09:22:20 GMT   (14kb)
+
+Title: The Exact Nef-Curve Cone Formula for dlt Pairs
+Authors: Jingcao Wu
+Categories: math.AG
+Comments: 12 pages, comments are welcome!
+MSC-class: 14E30, 14J17, 14C20, 14J45
+\\
+  We prove an exact rational-curve formula for the nef-curve cone of every
+complex projective dlt pair with effective real boundary, answering the related
+question proposed by Cascini. Every $(K_X+\Delta)$-negative extremal ray is
+generated by a movable rational curve whose normalization is free in the smooth
+locus. We reduce the klt case to known results and treat the remaining limiting
+rays with a new argument based on an orthogonal movable divisor and induction
+on dimension.
+\\ ( https://arxiv.org/abs/2611.34041 ,  14kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34052
+Date: Wed, 25 Nov 2026 09:31:02 GMT   (13kb)
+
+Title: The asymptotics of maximal rank of three-way tensors
+Authors: Jaros{\l}aw Buczy{\'n}ski and Mateusz Micha{\l}ek
+Categories: math.AG
+MSC-class: 15A69
+\\
+  We prove that the maximal rank of an $n\times n\times n$ tensor is
+$n^2/3+O(n^{3/2})$, over the real numbers and over every algebraically closed
+field. More generally, in format $\lfloor an\rfloor\times\lfloor
+bn\rfloor\times\lfloor cn\rfloor$, with $a,b,c>0$ fixed, the leading term is
+$\frac{abc}{a+b+c}n^2$. The argument starts with a criterion for rank with
+respect to an arbitrary projective variety: a decomposition of zero with
+surjective differential, from a smooth parameter space, bounds the rank of
+every point. For Segre varieties, we construct such decompositions using a
+basis of units in a split algebra. We also give an optimized finite bound and a
+closed estimate with explicit constants for the maximal rank.
+\\ ( https://arxiv.org/abs/2611.34052 ,  13kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34174
+Date: Wed, 25 Nov 2026 11:03:51 GMT   (60kb)
+
+Title: Equivariant $K$-homology of affine Grassmannians of orthogonal groups
+Authors: Koushik Brahma, Takeshi Ikeda, and Mark Shimozono
+Categories: math.AG math.CO math.KT math.RT
+Comments: 43 pages, 2 figures
+MSC-class: 05E05, 14M15
+\\
+  We construct explicit symmetric-function realizations of the
+torus-equivariant $K$-homology of affine Grassmannians of types B and D. More
+precisely, we realize the extended $K$-theoretic Peterson algebras as
+subalgebras of a completed ring of equivariant symmetric functions and identify
+their Schubert classes in terms of symmetric functions. We introduce two new
+families of equivariant symmetric functions for each of types B and D and prove
+that these functions represent the classes of the structure sheaves of Schubert
+varieties and the ideal sheaves of their boundaries, respectively. We establish
+several fundamental properties of these functions, including translation
+factorization formulas and explicit expressions for the classes indexed by
+small affine Grassmannian elements. In type D, we further describe the action
+of the affine Dynkin diagram automorphism interchanging the two spin nodes and
+show how it intertwines the Schubert bases with a nontrivial transformation of
+the equivariant parameters.
+\\ ( https://arxiv.org/abs/2611.34174 ,  60kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34216
+Date: Wed, 25 Nov 2026 11:40:04 GMT   (81kb)
+
+Title: Ramification divisors and twisted Nambu brackets of Keller maps
+Authors: Geoffrey Mboya, Stephen Mboya and Carringtone Kinyanjui
+Categories: math.AG
+Comments: 15 Pages
+MSC-class: 14R15, 17B61, 14E20
+\\
+  For a polynomial map $\phi\colon\A^n\to\A^n$ we study the Yau twist of the
+Jacobian Nambu bracket by $\phi^*$. The Hamiltonian fields of pulled back
+functions span the image of the adjugate of $d\phi$, so the twist detects the
+ramification divisor of $\phi$. For a Keller map $F$ the twist is removable
+exactly when $F$ is an automorphism; otherwise $F$ is not proper, and every
+projective extension of $F$ has a non-zero effective ramification divisor
+supported on the boundary, whose image is the non-properness set. These results
+apply to every counterexample to the Jacobian conjecture and to families of
+Keller maps. For the explicit three-dimensional counterexample we show that
+$\A^3$ is the variety of binary cubic forms of a special shape with a marked
+simple root, and that $F$ forgets the root. This gives the degree, the fibres,
+the non-properness set, the monodromy and the structure of the twisted ternary
+algebra. Three examples modelled on weighted scrolls illustrate equivariance,
+degeneration to an automorphism, and an $A_1$ singularity of the fibre.
+\\ ( https://arxiv.org/abs/2611.34216 ,  81kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34231
+Date: Wed, 25 Nov 2026 11:54:50 GMT   (14kb)
+
+Title: Regularity Criteria for Ind-Sheaves
+Authors: Yohei Ito, Ryosuke Sakamoto
+Categories: math.AG
+Comments: 15 pages
+MSC-class: 32C38 (primary), 14F10, 35A27
+\\
+  In this paper, we prove the Kashiwara-Schapira regularity conjecture
+[Conjecture 6.4, Masaki Kashiwara and Pierre Schapira, Microlocal study of
+ind-sheaves I: micro-support and regularity, 2003] in arbitrary dimension. For
+this purpose, we show that under suitable finiteness and isotropic
+micro-support conditions, ind-sheaves which are regular on the zero section
+come from $\mathbb{R}$-constructible sheaves. Furthermore, we characterize the
+essential image of constructible sheaves under the natural embedding functor,
+and relate them to regular holonomic $\mathcal{D}$-modules via the regular
+Riemann-Hilbert correspondence. Moreover, we present a non-characteristic
+deformation lemma and a microlocal Morse lemma for regular ind-sheaves as an
+application of the main theorem.
+\\ ( https://arxiv.org/abs/2611.34231 ,  14kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34498
+Date: Wed, 25 Nov 2026 14:53:45 GMT   (13kb)
+
+Title: On dual varieties of smooth projective varieties
+Authors: Timofey Fedorov
+Categories: math.AG
+\\
+  For a smooth irreducible nondegenerate complex projective variety
+$X\subsetneq\mathbb P^N$, we prove that its projective dual $X^\vee$ is a
+hypersurface whenever $\operatorname{dim} X\ge3\operatorname{codim}X-2$. This
+result may be regarded as further evidence for Hartshorne's complete
+intersection conjecture. We also prove the duality defect conjecture of Landman
+in codimension at most five. Finally, we complete Ein's classification of
+smooth nondegenerate complex projective varieties with smooth projective dual.
+The list consists of smooth quadrics, the Segre varieties $\mathbb
+P^1\times\mathbb P^m$ with $m\ge2$, the Grassmannian $\operatorname{Gr}(2,5)$,
+and the spinor tenfold in $\mathbb P^{15}$.
+\\ ( https://arxiv.org/abs/2611.34498 ,  13kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34580
+Date: Wed, 25 Nov 2026 15:44:36 GMT   (19kb)
+
+Title: On the Gorenstein property of local models for $\mathrm{GL}_n$
+Authors: Siyu Peng
+Categories: math.AG
+Comments: 17 pages
+MSC-class: 14G35 (Primary) 13H10 (Secondary)
+\\
+  Local models are used to model, \'etale-locally, the singularities of
+integral models of Shimura varieties. They are defined in terms of linear
+algebra and admit explicit descriptions by matrix equations. We determine
+exactly which local models for $\mathrm{GL}_n$ are Gorenstein. On one hand,
+this gives the analogous information for integral models of Shimura varieties
+for unramified unitary groups with parahoric level structure, and on the other
+hand also results in certain natural matrix equations defining non-Gorenstein
+singularities.
+\\ ( https://arxiv.org/abs/2611.34580 ,  19kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34594
+Date: Wed, 25 Nov 2026 15:52:24 GMT   (62kb)
+
+Title: Genus one mirror symmetry and surfaces with trivial first Chern class
+Authors: Gabriel Ab\'anades-Joglar and Dennis Eriksson
+Categories: math.AG math-ph math.MP math.SP
+Comments: comments welcome!
+\\
+  The main goal of this paper is to study the extension of genus-one BCOV type
+mirror symmetry for smooth projective varieties with vanishing $c_1(X)$. We
+show that the naive generalization of the expectation that one can encode genus
+one Gromov-Witten invariants in the BCOV invariant of the mirror family cannot
+hold in this setup. We show this by completing the study of these invariants
+for surfaces. Progress had been made recently by Oberdieck's proof of the
+Klemm-Mari\~no conjecture for Enriques surfaces, which can be combined with
+computations of equivariant analytic torsion by Yoshikawa. We also perform the
+analogous study for bielliptic surfaces.
+  Both of these cases present a sign issue not present in the known trivial
+canonical bundle cases, which we show implies that the mirror symmetry
+predictions cannot hold for varieties with torsion canonical bundle, even up to
+sign.
+\\ ( https://arxiv.org/abs/2611.34594 ,  62kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34654
+Date: Wed, 25 Nov 2026 16:28:19 GMT   (15kb)
+
+Title: Connectedness Principle in the Complex Analytic Setting
+Authors: Swapnajit Das
+Categories: math.AG math.CV
+Comments: Comments are welcome
+\\
+  We show that if $(X,B)$ is a normal compact K\"ahler pair and $f:X\to Z$ is a
+proper morphism with connected fibers to a normal compact K\"ahler variety $Z$
+such that $(-K_X+B)$ is nef over $Z$, then $\mathrm{Nklt}(X,B)\cap f^{-1}(z)$
+has at most two connected components for every $z\in Z$. More generally, we
+prove the result for generalized pairs whose nef part is allowed to be
+transcendental. Moreover, we record that the same result holds for projective
+morphism between analytic varieties (possibly non-compact).
+\\ ( https://arxiv.org/abs/2611.34654 ,  15kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34774
+Date: Wed, 25 Nov 2026 17:36:46 GMT   (39kb)
+
+Title: Zero-cycles and holomorphic forms in families
+Authors: Andrew Burke
+Categories: math.AG
+Comments: 39 pages; comments welcome
+MSC-class: 14B05, 14C15, 14C30, 14D06
+\\
+  We establish parallel Chow and Hodge-theoretic rigidity theorems for dominant
+projective morphisms between smooth complex varieties. For instance, if the
+general fiber satisfies $CH_0(F) = \mathbb{Z}$, then the same is true of every
+fiber. Similarly, if the general fiber is connected with $H^0(F, \Omega_F^p) =
+0$ for $p > 0$, then the same is true of every fiber. This extends the case of
+rationally connected fibrations from [Bur26]. We further introduce higher
+Chow-theoretic notions of singularities.
+\\ ( https://arxiv.org/abs/2611.34774 ,  39kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34844
+Date: Wed, 25 Nov 2026 18:21:12 GMT   (131kb)
+
+Title: Quot schemes on projective space
+Authors: Ritvik Ramkumar
+Categories: math.AG math.AC
+Comments: 39 pages; comments welcome!
+\\
+  We develop general methods for studying Quot schemes on projective space,
+including a new construction of components with no common neighbours. We show
+that the radius of Hilbert and Quot schemes can grow linearly with the
+dimension of the subschemes being parametrized, and construct the first
+examples of Hilbert schemes of curves with radius two. For absolutely split
+bundles on projective space, we construct a distinguished generically smooth
+component and classify all smooth Quot schemes. In most cases, we give explicit
+geometric descriptions in terms of products of generalized flag varieties and
+projective bundles over Grassmannians.
+\\ ( https://arxiv.org/abs/2611.34844 ,  131kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34933
+Date: Wed, 25 Nov 2026 18:59:26 GMT   (29kb)
+
+Title: Invariance of log plurigenera in families of compact K\"ahler manifolds
+Authors: Zhengyu Hu, Kefeng Liu
+Categories: math.AG
+Comments: 20 pages
+MSC-class: 32G05 (Primary), 32Q15, 14E30 (Secondary)
+\\
+  Let $(X_t,B_t)$ be a smooth proper family of pairs with K\"ahler fibres,
+where the boundary has relative simple normal crossings and real coefficients
+in $[0,1)$. We show that for every $m\ge1$, every section of $mK_{X_t}+\lfloor
+mB_t\rfloor$ extends locally over the base. In particular, the log plurigenera
+are locally constant, and for $B_t=0$ we obtain the deformation invariance of
+the plurigenera $P_m(X_t)$. Since the total space need not be K\"ahler, we run
+the minimal model program on the central fibre, using the work of Hacon-Wang
+and Hacon-Xie, and extend its steps over a disc. The obstruction to lifting a
+jet vanishes along the fixed part determined by the final model, and so it is
+square-integrable for the weight in the extension theorem of Cao-P\u{a}un. As
+an application, if the adjoint is pseudoeffective on one fibre, then the pair
+has a relative good minimal model near each point of the base and a relative
+canonical model over the whole base.
+\\ ( https://arxiv.org/abs/2611.34933 ,  29kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33205
+Date: Fri, 20 Nov 2026 06:51:25 GMT   (11kb)
+
+Title: Multiplicativity of Vertex Energy Under the Kronecker Product
+Authors: Ronak B Dudhat, Vinodray J Kaneria, Kalpesh M Popat
+Categories: math.CO
+Comments: 10 pages
+MSC-class: 05C50, 05C76
+\\
+  We prove that vertex energy is multiplicative under the Kronecker product.
+Using this core property, we introduce a unified theorem to compute vertex
+energies for any graph operation obtained through the Kronecker product. As
+direct applications, we derive exact vertex energy formulas for semishadow,
+generalized splitting, and shadow-splitting graphs. Furthermore, we completely
+classify all blueprint matrices that preserve vertex energies.
+\\ ( https://arxiv.org/abs/2611.33205 ,  11kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33212
+Date: Mon, 23 Nov 2026 15:48:27 GMT   (1201kb,A)
+
+Title: Constructions and Upper Bounds for Trifferent Codes
+Authors: Siddharth Bhandari, Abhishek Khetan
+Categories: math.CO cs.DM
+MSC-class: 05D05, 94B65, 05D40
+\\
+  A ternary code of blocklength $n$ is trifferent if every three distinct
+codewords have a coordinate at which they take all three values. Let $T(n)$ be
+the largest size of such a code. We prove that $T(n)=\Omega(1.162579^n)$ and
+$T(n)=O(n^{-1/2}(3/2)^n)$. The lower bound improves the exponential base
+$(9/5)^{1/4}=1.15829\ldots$ of K\"orner and Marton. It comes from a random
+system of overlapping local constraints, in which every position is read two or
+three times, followed by thinning and the deletion of nearby pairs and of the
+remaining triples that violate trifference. The required estimates reduce to
+finitely many inequalities, which we verify rigorously by computer. The upper
+bound improves our earlier bound $O(n^{-2/5}(3/2)^n)$.
+\\ ( https://arxiv.org/abs/2611.33212 ,  1201kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33355
+Date: Tue, 24 Nov 2026 19:44:36 GMT   (20kb)
+
+Title: Graphs with the largest chainable index and their properties
+Authors: Alexander Guterman, Svetlana Zhilina, Evgenii Shafeev
+Categories: math.CO
+MSC-class: 05C50, 05C35, 05C38
+\\
+  This paper provides a complete characterization of the set of graphs with the
+largest chainable index. In particular, it is shown that the number of arcs and
+vertex degrees of such graphs satisfy strong restrictions. Moreover, graphs
+with the largest chainable index form five parametric families, and exactly one
+of them consists of graphs that are not strongly connected. As a consequence,
+the number of graphs on $n$ vertices with the largest chainable index is
+computed, and the values of the primitive exponent for these graphs are
+calculated.
+\\ ( https://arxiv.org/abs/2611.33355 ,  20kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33366
+Date: Tue, 24 Nov 2026 19:57:01 GMT   (48kb)
+
+Title: Nash-Williams' Orientation Theorems for Infinite Graphs
+Authors: Amena Assem, Mohammad A. Mahmoud, Bobby Miraftab
+Categories: math.CO
+\\
+  Nash-Williams proved in 1960 that every finite multigraph has a
+\emph{well-balanced} orientation: for all vertices $x$ and $y$, the maximum
+number of arc-disjoint directed paths from $x$ to $y$ is at least half, rounded
+down, of the maximum number of edge-disjoint $x$--$y$ paths. In particular
+every finite $2k$-edge-connected multigraph has a $k$-arc-connected
+orientation. He announced an extension to infinite graphs whose details, as far
+as is known, never appeared, and the two statements for infinite graphs have
+since been known as the strong and the weak orientation conjecture of
+Nash-Williams. We prove both, for multigraphs of arbitrary cardinality.
+  For multigraphs with countably many edges we obtain more: a well-balanced
+orientation that is smooth (in-degree and out-degree differ by at most one at
+every vertex of finite degree) and, if the multigraph is $2$-edge-connected,
+has infinitely many arcs in each direction across every infinite cut. Such an
+orientation is obtained by K\H{o}nig's lemma from a sequence of finite
+orientation problems, each solved by the theorem of Kir\'aly and Szigeti on
+simultaneous well-balanced orientations. The infinite cuts are controlled by a
+canonical tree of $2$-edge-connected pieces with finite cores: once the cores
+are strongly connected and every finite cut is crossed in both directions,
+every arc lies on a directed cycle that uses only edges owned by one piece and
+edges of the cores of its children, and a counting argument of Thomassen does
+the rest. Neither local finiteness nor ends play any role.
+\\ ( https://arxiv.org/abs/2611.33366 ,  48kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33427
+Date: Tue, 24 Nov 2026 20:51:12 GMT   (24kb)
+
+Title: Graceful Colorings for Random Graphs
+Authors: Sean English, Edward Janosko, Erik Slivken, Sid Touzeau
+Categories: math.CO
+\\
+  Given a vertex coloring $c:V(G)\to [k]$, the graceful induced edge labeling
+is the induced edge coloring $c'(uv):=|c(u)-c(v)|$. A vertex coloring $c$ is a
+\textbf{graceful coloring} if $c$ is a proper vertex coloring and $c'$ is a
+proper edge coloring. The graceful coloring number $\chi_g(G)$ is the least $k$
+such that there exists a graceful coloring $c:V(G)\to [k]$.
+  We study the graceful coloring number for the Erd\H{o}s-Renyi random graph,
+$G_{n,p}$. In the diameter $2$ regime, we find the $\chi_g(G_{n,p})=n^{1+o(1)}$
+using a connection between graceful colorings and Salem-Spenser sets. In the
+regime where $G_{n,p}$ is connected, but not diameter 2, we find that
+$\chi_g(G_{n,p})=\Theta\left(\frac{n^2p^2}{\log np}\right)$, using the
+forbidden submatching method and a connection between graceful coloring and the
+chromatic number of the square of $G_{n,p}$. Finally, in the regime where
+$G_{n,p}$ has constant average degree, we find that
+$\chi_g(G_{n,p})=\Delta(G_{n,p})+1$, by exploring the cycle structure of
+$G_{n,p}$.
+\\ ( https://arxiv.org/abs/2611.33427 ,  24kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33535
+Date: Tue, 24 Nov 2026 23:24:40 GMT   (20kb)
+
+Title: Inverses of split graphs via Ferrers diagrams and degree sequences
+Authors: Karen L. Collins, Tantan Dai, Ann N. Trenk
+Categories: math.CO
+Comments: 19 pages, 8 figures
+MSC-class: 05C07, 05C76
+\\
+  A graph is a split graph if its vertex set can be partitioned into a clique
+and a stable set and is a partitioned split graph if the partition is also
+specified. The inverse of a partitioned split graph is formed by removing all
+edges within the clique and adding all edges between vertices in the stable
+set, while preserving the edges between the two parts. In this paper we compare
+two forms of the degree sequence of a graph: the conventional form and the
+block representation. We show the effect on the block representation of taking
+complements of graphs and inverses of split graphs, the latter of which is
+complicated by the fact that some split graphs have two different inverses.
+When there are two distinct inverses, we show how the degree sequences of these
+inverses are related to each other in both the conventional and block
+representations. We also demonstrate geometric interpretations of these results
+using Ferrers diagrams.
+\\ ( https://arxiv.org/abs/2611.33535 ,  20kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33540
+Date: Tue, 24 Nov 2026 23:33:43 GMT   (42kb)
+
+Title: Graphon hitting times: connectivity and minimum degree
+Authors: Constanza Gacit\'ua Fuentes, Marcos Kiwi, Mat\'ias Pavez-Sign\'e
+Categories: math.CO math.PR
+\\
+  A classical result in random graphs states that the Erd\H{o}s--R\'enyi random
+graph process becomes connected at exactly the moment its last isolated vertex
+disappears. The main goal of this paper is to establish a graphon analogue of
+this result. Let $G(n,W)$ be the inhomogeneous random graph sampled from a
+graphon $W$, and reveal its edges one by one in a uniformly random order. We
+prove that if $W$ is connected and the lower tail of its degree distribution
+satisfies $g_W(t)/t\to 0$ as $t\to 0$, which is needed for the connectivity of
+$G(n,W)$, then the connectivity and minimum-degree-one hitting times coincide
+asymptotically almost surely. We also determine when this hitting time occurs
+at scale $\Theta(n\log n)$, as in the binomial random graph model. Moreover, we
+give a simple analytic criterion for the transition to be localized in a
+$(1+o(1))$-multiplicative window, and construct graphons with minimum degrees
+arbitrarily close to zero whose transition is nevertheless sharp. Our approach
+uses Laplace transforms and vague convergence of rescaled graphon degree
+measures to provide a unified framework for analyzing low-degree vertices and
+connectivity transitions. Along the way, we revisit the minimum degree
+of~$G(n,W)$, giving simplified proofs of results of Hladk\'y and
+Viswanathan~\cite{HV} and establishing the limiting distribution of
+$\delta(G(n,W))$ under a second-order decorrelation condition.
+\\ ( https://arxiv.org/abs/2611.33540 ,  42kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33548
+Date: Tue, 24 Nov 2026 23:48:13 GMT   (19kb)
+
+Title: Helly complexes are minimal fillings
+Authors: Mart\'in Blufstein, J\'er\'emie Chalopin and Victor Chepoi
+Categories: math.CO math.MG
+Comments: 13 pages, comments welcome!
+MSC-class: 51F99, 05C99, 52C99, 20F65
+\\
+  We show that Helly complexes are universal minimal fillings. More precisely,
+if $X$ is a Helly complex, and $Y$ is a simplicial complex whose boundary is
+isomorphic to that of $X$ and such that the distances between the boundary
+vertices induced by $Y$ are at least as large as those induced by $X$, then $Y$
+has at least as many vertices as $X$. The same type of inequalities hold for
+$i$-dimensional simplices of $X$ and $Y$ for all $i=0,1,\ldots$, i.e., for all
+coordinates of the $f$-vectors of $X$ and $Y$. When $Y$ is dismantlable, we
+show that the boundary isomorphism assumption can be weakened to a bijection
+between the vertex sets of both boundaries with an additional technical
+condition on boundary edges.
+\\ ( https://arxiv.org/abs/2611.33548 ,  19kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33572
+Date: Wed, 25 Nov 2026 00:36:04 GMT   (26kb)
+
+Title: Reflection subgroups and the Lookup Conjecture
+Authors: Christian Gaetz and Yibo Gao
+Categories: math.CO math.AG math.RT
+Comments: 19 pages
+\\
+  The Lookup Conjecture of Boe-Graham proposes a Bruhat graph criterion for
+rational smoothness of Schubert varieties in the flag variety
+$\mathcal{G}/\mathcal{B}$ of a complex reductive group. Its extension to
+Kac-Moody groups of affine type $\widetilde{A}_n$ was considered by Graham-Li.
+We prove the original conjecture as well as its extension to $\widetilde{A}_n$.
+Our method could be applied more generally to any Kac-Moody group after
+checking the rank-three reflection subgroups of its Weyl group.
+  We also prove a parabolic version of the Lookup Conjecture for the type $A$
+affine Grassmannian, where a stronger Bruhat graph degree monotonicity property
+in fact holds, and discuss the implication via the geometric Satake
+correspondence for weight multiplicities.
+\\ ( https://arxiv.org/abs/2611.33572 ,  26kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33575
+Date: Wed, 25 Nov 2026 00:40:45 GMT   (24kb)
+
+Title: Reflections in graphs
+Authors: Sean Mandrick, Bridget Eileen Tenner, Vincent Vatter
+Categories: math.CO
+\\
+  We introduce and study an operation on graphs, called edge reflection,
+modeled on the effect of a reflection on the inversion graph of a permutation.
+The edge reflection length of a graph counts the fewest edge reflections needed
+to reduce it to the edgeless graph. Emptying a graph one edge at a time, or one
+vertex at a time, gives two upper bounds on this length, and each holds with
+equality precisely when the graph is a forest. For the edge bound we say more:
+the cyclomatic number of the graph bounds, above and below, the difference
+between the graph's size and its edge reflection length. Returning to
+permutations, we show that the edge reflection length of an inversion graph is
+at most the reflection length of any permutation realizing it, with equality
+whenever each connected component of the inversion graph has cyclomatic number
+at most one.
+\\ ( https://arxiv.org/abs/2611.33575 ,  24kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33681
+Date: Wed, 25 Nov 2026 02:45:43 GMT   (24kb)
+
+Title: Generalized oriented chromatic numbers and directed generalized coloring
+  numbers of graphs
+Authors: Wenwen Li, Jaroslav Nesetril, Daqing Yang
+Categories: math.CO
+\\
+  For a graph $G$ and a positive integer $q$, we bound the $q$-transitive
+oriented chromatic number $\chi_o^q(G)$ in terms of the directed weak coloring
+number $\overrightarrow{wcol}_{2q}(G)$. For orientations with no directed cycle
+of length at most $2q$, we compare $q$-transitive oriented colorings with $\vec
+P_{2q}$-preserving oriented colorings. We also show that the directed strong
+coloring number at radius $2k-1$ bounds the density of every depth-$(k-1)$
+shallow topological minor of $G$. These results characterize bounded expansion
+in terms of directed coloring numbers, oriented colorings, and homomorphisms of
+acyclic orientations.
+\\ ( https://arxiv.org/abs/2611.33681 ,  24kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33685
+Date: Wed, 25 Nov 2026 02:52:38 GMT   (17kb)
+
+Title: The maximum number of triangles in a graph without pentagons
+Authors: Qing Cui, Ervin Gy\H{o}ri, Chenke Zhang, Xiutao Zhu
+Categories: math.CO
+\\
+  The generalized Tur\'an number $\ex(n,T,H)$ is the maximum number of $T$ in
+an $n$-vertex graph containing no $H$. Inspired by a conjecture of Erd\H{o}s on
+the function $\ex(n,C_5,K_3)$, Bollob\'as and Gy\H ori proposed the problem of
+$\ex(n,K_3,C_5)$. In this paper, we prove that
+$\ex(n,K_3,C_5)=(1/(3\sqrt3)+o(1))n^{3/2}$, finally solved this problem.
+  As applications, we determine the asymptotic value of
+$\ex(n,\{\text{ind-}C_4,C_{5}\})$ which answers a question of Ergemlidze,
+Gy\H{o}ri and Methuku, and the asymptotic value of 3-uniform hypergraph without
+Berge short cycle which solve a conjecture of Gy\H{o}ri and Salia.
+\\ ( https://arxiv.org/abs/2611.33685 ,  17kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33694
+Date: Wed, 25 Nov 2026 03:00:15 GMT   (14kb)
+
+Title: Topological Clique Exclusion in Positively Curved Graphs
+Authors: Linyuan Lu
+Categories: math.CO
+Comments: 13 pages
+MSC-class: 05C10, 05C83
+\\
+  We study locally finite graphs of positive Lin--Lu--Yau curvature and minimum
+degree at least $t-1$ under two exclusions: a topological $K_t$, denoted
+$TK_t$, and its locally topological version $TK^{(\leq2)}_t$, in which every
+replacement path has length at most two. The ordinary exclusion gives an
+$O(t^{7})$ maximum-degree bound by combining the classical density theorem for
+topological cliques with a curvature-driven rainbow-clique argument. For
+$K_t$-minor-free graphs, a Hall-matching refinement improves the maximum-degree
+bound to $O(t^3(\log t)^{3/2})$ and, for connected graphs, the order bound to
+$O(t^{19}(\log t)^9)$. For the weaker local exclusion, a codegree graph and
+Ramsey's theorem give the bound $\exp(O(t\log t))$. We also prove an
+exponential maximum-degree bound when the full 1-subdivision $K_t^{(2)}$ is
+forbidden as a subgraph, assuming minimum degree at least $t$.
+\\ ( https://arxiv.org/abs/2611.33694 ,  14kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33701
+Date: Wed, 25 Nov 2026 03:11:27 GMT   (13kb)
+
+Title: Low treebandwidth colorings, $p$-centred colorings and generalized
+  coloring numbers
+Authors: Wenwen Li, Daqing Yang
+Categories: math.CO
+\\
+  For a graph $G$ and a positive integer $p$, let $\chi^{tb}_p(G)$ be the
+minimum number of colors in a vertex coloring such that every subgraph induced
+by $i$ color classes has treebandwidth at most $i-1$, for $1\le i\le p$. We
+establish quantitative relationships between these coloring parameters and
+generalized coloring numbers. If $\operatorname{wcol}_{2p}(G)\le m$, then $G$
+admits a $p$-centred coloring with at most $[(p+1)m]^m$ colors; in particular,
+$\chi^{tb}_p(G)\le[(p+1)m]^m$. Conversely, if $\chi^{tb}_{k+1}(G)\le m$, then
+$\col_k(G) \le 1+4k^4\binom{m}{k+1}^{2}.$ Consequently, a graph class has
+bounded expansion if and only if its low treebandwidth coloring numbers are
+uniformly bounded for every fixed parameter. This gives a characterization of
+bounded expansion in terms of colorings defined by bounded ancestor distances
+in rooted forest layouts.
+\\ ( https://arxiv.org/abs/2611.33701 ,  13kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33921
+Date: Wed, 25 Nov 2026 07:40:19 GMT   (19kb)
+
+Title: A degree-stability method for the $p$-spectral Tur\'an-type problem for
+  disjoint color-critical graphs
+Authors: Jian Zheng, Ya-Lei Jin, Ming-Zhu Chen, Peng-Li Zhang
+Categories: math.CO
+\\
+  Let $F_1,\ldots,F_t$ be pairwise vertex-disjoint color-critical graphs with
+$\chi(F_i)=r+1$ for each $i\in[t]$. For $r\ge 2$ and sufficiently large $n$,
+Simonovits [Discrete Math. 7 (1974) 349--376] proved that the graph
+$K_{t-1}\vee T_{n-t+1,r}$ uniquely maximizes the number of edges among
+$n$-vertex graphs containing no copy of $\cup_{i=1}^tF_i$. In 2024, Lei and Li
+[Electron. J. Combin. 31 (2024), P1.25] established the corresponding result
+for the adjacency spectral radius. We prove that, for every fixed $p>1$ and all
+sufficiently large $n$, the same graph uniquely maximizes the $p$-spectral
+radius in this class. The proof reduces the problem to forbidding $t$ disjoint
+copies of a single color-critical graph and applies degree stability after
+deleting $t-1$ such copies.
+\\ ( https://arxiv.org/abs/2611.33921 ,  19kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34086
+Date: Wed, 25 Nov 2026 09:58:44 GMT   (15kb)
+
+Title: On canonical projections of the bipartite graph $D(k,q)$
+Authors: Chen Zhang, Xiaoyan Cheng, Yuansheng Tang and Ming Xu
+Categories: math.CO
+\\
+  The bipartite graphs $D(k,q)$, constructed by Lazebnik et al. in 1995, are
+$q$-regular, edge-transitive, and of large girth. In this paper, we primarily
+instigate the canonical projections of $D(k,q)$. First, as a generalization of
+$D(k,q)$, we define a bipartite graph $\Gamma(\Omega,q)$, where $\Omega$,
+referred to as a rooted binary tree, is a finite subset of binary sequences
+closed under the deletion of any suffix. We then derive several significant
+properties regarding the symmetry, connectivity and girth of
+$\Gamma(\Omega,q)$. For arbitrary nonnegative integers $m$ and $n$, we fully
+characterize the connected components of $\Gamma(\Omega_{m,n},q)$, which is
+isomorphic to a canonical projection of $D(k,q)$ with $k\geq 2m+2$. Our results
+demonstrate that the connected components of $\{\Gamma(\Omega_{m,n},q)\}_{2\leq
+|m-n|\leq 3}$ form a novel family of graphs with large girth in the sense of
+Biggs.
+\\ ( https://arxiv.org/abs/2611.34086 ,  15kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34167
+Date: Wed, 25 Nov 2026 10:58:42 GMT   (16kb)
+
+Title: A general upper bound on broadcast function ${{B(n)}}$ using Kn{\"o}del
+  graph
+Authors: Sirma Cagil Altay, Mohammadhossein Fakharan, Hovhannes A. Harutyunyan
+Categories: math.CO cs.DM
+\\
+  Broadcasting in a graph is the process of transmitting a message from one
+vertex, the originator, to all other vertices. We consider the classical model
+in which an informed vertex informs one of its uninformed neighbours during
+each time unit. A broadcast graph on ${n}$ vertices is a graph in which
+broadcasting can finish in ${\lceil \log_{2} n \rceil}$ time units from any
+originator. A minimum broadcast graph on ${n}$ vertices is a broadcast graph
+that has the least possible number of edges, ${B(n)}$, over all broadcast
+graphs on ${n}$ vertices. This paper presents a new general upper bound on
+${B(n)}$ for all odd ${n}$ except when ${n=2^{k}-1}$ for an integer $k$. In
+order to achieve this bound, a vertex deletion method is applied to Kn\"odel
+graphs on ${n+1}$ vertices. To prove our result, we characterize all informed
+vertices in a Kn\"odel graph after every time unit by applying the standard and
+reverse dimensional broadcast scheme with any cyclic shifts from an arbitrary
+originator. Furthermore, we completely resolve the open problem about the
+existence of minimum average time broadcast graphs.
+\\ ( https://arxiv.org/abs/2611.34167 ,  16kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34269
+Date: Wed, 25 Nov 2026 12:29:59 GMT   (9kb)
+
+Title: Degree-respecting labellings with ordered neighbour sums
+Authors: Toshio Ishikawa, Tomoki Uda
+Categories: math.CO
+Comments: 7 pages, 3 figures, 1 table. Lean 4 formalisation:
+  https://github.com/uda-lab/degree-labeling
+MSC-class: 05C78, 05C07
+\\
+  In an exhaustive enumeration of hydrocarbons with only single bonds, carbon
+skeletons are generated as adjacency matrices and pruned by two rules: a vertex
+of larger degree receives a smaller label, and among vertices of equal degree,
+a vertex whose adjacency row is the larger binary integer receives a smaller
+label. The pruning is sound only if every skeleton admits a labelling obeying
+both rules. We prove that such a labelling exists for every finite simple
+graph, connected or not and with no bound on the degrees, and that the same
+holds when the weights $2^i$ of the labels $i$ are replaced by any strictly
+increasing real weights. The proof takes, among the labellings that order
+vertices by non-increasing degree, one minimising the sum over edges of the
+products of the endpoint weights.
+\\ ( https://arxiv.org/abs/2611.34269 ,  9kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34295
+Date: Wed, 25 Nov 2026 12:48:31 GMT   (10kb)
+
+Title: The hitting time index: bounds, a sharp threshold, the proof of a
+  conjecture and the disproof of another conjecture
+Authors: Jos\'e Luis Palacios, Shunya Tamura, Jason Wiberg, Aleksandar
+  Petojevi\'c
+Categories: math.CO
+Comments: 12 pages, 1 table
+MSC-class: 05C09, 05C35, 60J10
+\\
+  We prove some new upper and lower bounds for the hitting time index ($HT$
+index) of an $n$-vertex graph, showing along the way that the largest order of
+the index is $n^5$ and the smallest is $n^3$. More specifically, we prove the
+conjecture that the smallest value of the index is $\frac{n(n-1)^2}{2}$, which
+is attained by the complete graph. We also find a sharp threshold for the
+minimal degree $\delta$ so that the $HT$ index goes from an $n^4$ order to an
+$n^3$ order if the threshold is surpassed. We disprove the conjecture that the
+largest value of the index is attained by the $n$-path, and look at the
+lollipop graphs, some of which attain the $n^5$ order, and seem to be the
+natural candidates among which the largest value of the index should be
+attained.
+\\ ( https://arxiv.org/abs/2611.34295 ,  10kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34299
+Date: Wed, 25 Nov 2026 12:50:51 GMT   (11kb)
+
+Title: Cooperative colorings of cycles and uniform cycle factors
+Authors: Xuqing Bai, Zhipeng Gao, Bi Li, Xin Zhang
+Categories: math.CO
+\\
+  A cooperative coloring of graphs on a common vertex set is a choice of one
+independent set in each graph such that their union covers the vertex set. We
+give a combinatorial proof that three cycles on a common vertex set always have
+a cooperative coloring. We also prove that, for every $\ell\geq4$ with
+$\ell\equiv1\pmod3$, there are three graphs on a common vertex set, each a
+disjoint union of cycles of length $\ell$, with no cooperative coloring.
+Together with known bounds, this determines, for every $\ell\geq3$, the least
+number $m$ such that every $m$ graphs on a common vertex set, each a disjoint
+union of cycles of length $\ell$, have a cooperative coloring. For $\ell\geq3$,
+this number is four when $\ell\equiv1\pmod3$ and three otherwise. These results
+answer two questions of Aharoni, Holzman, Howard, and Spr\"ussel.
+\\ ( https://arxiv.org/abs/2611.34299 ,  11kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34307
+Date: Wed, 25 Nov 2026 13:00:07 GMT   (53kb)
+
+Title: The $k$-disjoint paths problem for group-labelled graphs
+Authors: Tony Huynh
+Categories: math.CO cs.DM
+Comments: 37 pages, 3 figures
+MSC-class: 05C85, 05C38, 05C83, 05C10
+ACM-class: G.2.2; F.2.2
+\\
+  A $\Gamma$-labelled graph is an oriented graph with edge labels in a group
+$\Gamma$. Fix a finite abelian group $\Gamma$ and a positive integer $k$. We
+give a polynomial-time algorithm that finds $k$ vertex-disjoint paths joining
+prescribed pairs with a prescribed gain on each path, or determines that none
+exist. The result previously appeared only in the author's 2009 PhD thesis.
+This proof uses a reduction to unbreakable graphs and recent structure theorems
+for graphs drawn on a surface, and was found with the help of AI.
+\\ ( https://arxiv.org/abs/2611.34307 ,  53kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34336
+Date: Wed, 25 Nov 2026 13:12:26 GMT   (25kb)
+
+Title: Descartes' rule of signs for the topological degree
+Authors: Fr\'ed\'eric Bihan
+Categories: math.CO
+Comments: 20 pages. Companion paper to arXiv:2610.29808
+MSC-class: 14P05, 12D10, 14M25, 52B05, 55M25
+\\
+  We consider maps $F\colon\R^n_{>0}\to\R^n$ whose components are real
+polynomials, possibly with real exponents, with the same support of $N=n+k+1$
+monomials, and we study the topological degree of $F$ on the positive orthant.
+In a previous paper we computed this topological degree in terms of signs of
+maximal minors, under a half-space condition which holds for generic exponents
+and coefficients. Here we use these formulas, together with their translation
+on the Gale dual side, to bound the topological degree. Our main result is a
+Descartes' rule of signs for the topological degree, which is as simple as the
+classical one: for two variables, the absolute value of the topological degree
+is at most half the number of cyclic sign changes, at the vertices of the
+Newton polygon, of the coefficients of any linear combination of the two
+equations, and similar statements hold in any dimension and on the Gale dual
+side. Our second result is a fewnomial bound: for generic exponents and
+coefficients, we get $|\deg F|<\frac12\min(M(n,N),M(k,N))$, where $M(d,N)$ is
+the maximal number of facets of a $d$-dimensional polytope with $N$ vertices,
+and this bound is sharp when $n=2$ or $k=2$. Our third result is a symmetry:
+using the H-duality of Bihan, Dickenstein and Forsg\aa rd, we show that the set
+of possible values of the topological degree is the same for the parameters
+$(n,k)$ and $(k,n)$.
+\\ ( https://arxiv.org/abs/2611.34336 ,  25kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34348
+Date: Wed, 25 Nov 2026 13:18:33 GMT   (19kb)
+
+Title: List coloring degenerate graphs with requests
+Authors: Rajat Adak, L. Sunil Chandran, Shiwali Gupta, Tom\'a\v{s} Kaiser,
+  Subrahmanyam Kalyanasundaram, Rogers Mathew, Saraswati Girish Nanoti, Suraj
+  Kumar Sahoo, Umesh Shankar, Joel M. Thomas
+Categories: math.CO cs.DM
+Comments: 15 pages, 2 figures
+MSC-class: 05C15, 68R10
+ACM-class: G.2.2
+\\
+  We prove three results on the flexible list coloring of $d$-degenerate
+graphs. Following Dvo\v{r}\'{a}k, Norin and Postle [J. Graph Theory 2019], a
+graph $G$ is $(k,\epsilon)$-flexible if for any assignment $L$ of lists of size
+$k$ to its vertices and any choice of requested colors by a set $\widehat V$ of
+the vertices from their respective lists, there is an $L$-coloring satisfying
+at least $\epsilon|\widehat V|$ of the requests. The complete graph on $d+1$
+vertices shows that if all $d$-degenerate graphs are $(k,\epsilon)$-flexible
+for some list size $k$ and satisfaction ratio $\epsilon$, then $k \geq d+1$ and
+$\epsilon\leq\tfrac1{d+1}$.
+  Our results concern values at or near these extremes. For list size $d+2$, we
+improve the satisfaction ratio from an inverse exponential to an inverse
+polynomial function of $d$. For satisfaction ratio $\tfrac1{d+1}$, we prove
+that it is achievable for list size $2d$ as well as
+$\left\lfloor(d+2)\left(2-\tfrac1e\right)\right\rfloor$ (which is less than
+$2d$ for $d\geq 9$).
+\\ ( https://arxiv.org/abs/2611.34348 ,  19kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34386
+Date: Wed, 25 Nov 2026 13:48:42 GMT   (24kb)
+
+Title: Optimal bounds for $(n,t,w,w-2)$-constant-power error-correcting cooling
+  codes
+Authors: Shuangqing Liu, Qianfei Zhang, Shikang Yu, Menglong Zhang, Lijun Ji
+Categories: math.CO
+\\
+  High temperatures have dramatic negative effects on interconnect performance.
+In a bus, whenever a wire changes its state from ``0'' to ``1'' or from ``1''
+to ``0'', Joule heating causes the temperature to rise. Constant-power
+error-correcting cooling (CPECC) codes, introduced in [IEEE Trans. Inf. Theory,
+66 (2020), 4804--4818], are coding schemes that can simultaneously control the
+peak temperature and the average power consumption of on-chip buses while
+providing error-correction capability for transmitted information. This paper
+establishes a new upper bound for $(n,t,w,w-2)$-CPECC codes for $t<w-3$ by some
+graph-theoretic techniques and the probabilistic method, and constructs several
+new families of optimal CPECC codes using the asymptotic existence result for
+GDDs. For $t\geq w-3$, this paper also provides a new upper bound for
+$(n,t,w,w-2)$-CPECC codes by some hypergraph-theoretic techniques, and several
+new families of CPECC codes attaining the resulting upper bounds using RBIBDs.
+The previous upper bound for $(n,t,w,w-2)$-CPECC codes in [arXiv:2608.08742] is
+a special case of our upper bound.
+\\ ( https://arxiv.org/abs/2611.34386 ,  24kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34425
+Date: Wed, 25 Nov 2026 14:13:16 GMT   (1020kb,A)
+
+Title: Counting Classical Fullerenes I: Exact Enumeration and Generic Achiral
+  Symmetry
+Authors: Kerem Kat
+Categories: math.CO math.GT math.NT
+Comments: 72 pages; ancillary files: the exact calculator, the comparison
+  checker and the numerical tables of the ancillary package; series archive:
+  https://doi.org/10.5281/zenodo.24289727
+MSC-class: 05C30, 05C10, 11F27, 11H56, 92E10
+\\
+  We give an exact arithmetic formula for the number of classical fullerenes on
+$2m$ vertices. The oriented count is known; the new contribution counts achiral
+fullerenes, those admitting an orientation-reversing symmetry. We transport
+these symmetries to a lattice, classify eleven types, and express their
+contribution as seven weighted orbit counts. The complete formula is printed
+here, together with an exact algorithm producing all counts through index $M$
+in quasilinear bit time with fast integer multiplication. We also prove that
+the proportion of achiral fullerenes with a unique orientation-reversing
+symmetry tends to one as the size increases. That symmetry is either a
+reflection or a fixed-point-free involution, with cumulative proportions
+$527/529$ and $2/529$. Among all fullerenes on $2m$ vertices, the achiral
+proportion has order $m^{-5}$; the same order holds cumulatively. The
+exceptional achiral classes with nontrivial orientation-preserving symmetry
+number $O(m^2)$.
+\\ ( https://arxiv.org/abs/2611.34425 ,  1020kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34434
+Date: Wed, 25 Nov 2026 14:19:07 GMT   (811kb,A)
+
+Title: Counting Classical Fullerenes VII: Arithmetic Unranking of Fullerene
+  Isomers
+Authors: Kerem Kat
+Categories: math.CO cs.DM
+Comments: 23 pages; ancillary files: native fullerene rank constructor,
+  orthoscheme arithmetic check and build instructions; arithmetic unranking and
+  exact uniform sampling; series archive:
+  https://doi.org/10.5281/zenodo.24289727
+MSC-class: 05C30, 05C85, 05C10
+\\
+  Given a vertex number $2m$ and a rank, we construct the corresponding
+ordinary fullerene as a planar adjacency list. Choosing the rank uniformly
+therefore samples ordinary isomorphism classes exactly from the vertex number
+alone. We select an integral period by counting lattice points on a quadratic
+level in polytopes with fixed facet directions. For a fixed positive
+semidefinite integral form on a box of radius $H$, with a linear term of
+coefficients $O(H)$, the algorithm computes all level counts simultaneously in
+$O(H^2\operatorname{polylog}(2m))$ bit operations when $H=O(\sqrt m)$ and the
+facet offsets have $O(\log(2m))$ bits. A signed decomposition into orthogonal
+simplices gives this bound. For fullerenes we use deterministic
+$O(m^2\operatorname{polylog}(2m))$ bit work to construct an index of
+$O(m\log(2m))$ bits. With this index a rank costs
+$O(m\operatorname{polylog}(2m))$ bit work, uniformly in the rank. Two families
+of recuts let energy descent escape self-contacts in the slit polygon. The
+decoder then writes the graph from its selected period in $O(m)$ arithmetic
+word operations.
+\\ ( https://arxiv.org/abs/2611.34434 ,  811kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34537
+Date: Wed, 25 Nov 2026 15:19:16 GMT   (15kb)
+
+Title: Hall's condition between adjacent levels of the face lattice of the
+  permutohedron
+Authors: Giovanni Rossi
+Categories: math.CO cs.DM
+Comments: 8 pages
+MSC-class: 06A07, 05A18, 05C70, 05D05, 52B05, 60K05
+\\
+  Let $\OP$ be the poset of ordered set partitions of $[n]$, ordered by merging
+adjacent blocks; with a bottom element adjoined it is the face lattice of the
+permutohedron. Whether it has the Sperner property is open. We show that for
+every pair of adjacent levels, the smaller one can be matched into the larger
+one by parent--child pairs, except possibly for the pairs $(j,j+1)$ with
+$(28n-36)/39<j<(13n+5)/18$ (for small $n$ the window is slightly smaller
+still). This window has width about $n/234\approx0.0043\,n$. The largest level
+lies near $n/(2\ln2)\approx0.7213\,n$, which we prove using the law of the
+block sizes of a uniformly random ordered set partition of $[n]$, and for $n$
+large it falls inside the window. Since the level sizes are log-concave, Hall's
+condition for all pairs would make $\OP$ Sperner. The proofs use explicit
+weights on the parent--child pairs; they reduce to a finite inequality between
+pairs of adjacent blocks. We explain why the simplest weights fail exactly at
+the boundary of a much larger window, and report computations supporting Hall's
+condition inside the window: exactly for $n\le14$, and by equalizing flows for
+every window pair with $n\le25$.
+\\ ( https://arxiv.org/abs/2611.34537 ,  15kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34620
+Date: Wed, 25 Nov 2026 16:06:53 GMT   (45kb)
+
+Title: Induced Independence Levels and Signed Enumeration in Powers of Cycles
+Authors: Jing Zhang and Yuan Li
+Categories: math.CO cs.DM
+Comments: 41 pages
+\\
+  For a graph $G$ we study the distribution of the independence numbers
+$\alpha(G[S])$ over its vertex-induced subgraphs, together with signed
+Boolean-lattice sums over fixed independence-number levels. For the $r$th power
+$C_n^r$ of a cycle, we establish, in the range $n\ge 2rk+r+1$, a unique
+representation of each subset $S$ with $\alpha(C_n^r[S])=k$ by an independent
+$k$-set and its forward neighborhood. The resulting Boolean-interval partition
+gives exact enumeration by subset cardinality. We also prove reconstruction of
+partially deleted forward neighborhoods and determine the support, signs, and
+multiplicities of the corresponding upper M\"obius transform. For cycle squares
+we develop a complementary greedy-chain method for signed enumeration, with a
+five-transition classification and explicit staircase and two-gap cancellation
+identities.
+\\ ( https://arxiv.org/abs/2611.34620 ,  45kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34697
+Date: Wed, 25 Nov 2026 16:54:08 GMT   (49kb)
+
+Title: Symplectic bumpless pipe dreams
+Authors: Zachary Hamaker, Anna Weigandt
+Categories: math.CO
+Comments: 40 pages, many figures
+MSC-class: 05E14, 05E05, 14N15
+\\
+  Bumpless pipe dreams are combinatorial objects in bijection with alternating
+sign matrices. Double Grothendieck polynomials can be expressed as weighted
+sums over bumpless pipe dreams, a perspective that has led to many advances in
+the combinatorics of Schubert calculus and connections with integrable systems.
+We introduce symplectic bumpless pipe dreams and present an analogous formula
+for symplectic Grothendieck polynomials, which represent the equivariant
+K-theoretic classes of Sp(2n)-orbit closures in the flag variety. To prove this
+result, we construct an analogue of Lascoux's inflation on these objects,
+providing a combinatorial realization of the symplectic transition equations
+that appear in work of the first author, Marberg, and Pawlowski. We also show
+that certain marked symplectic bumpless pipe dreams correspond to set-valued
+reverse plane partitions. This allows us to give a tableau formula for a class
+of symplectic Grothendieck polynomials and to compute principal specializations
+of the corresponding symplectic Schubert polynomials, answering a question of
+Hamaker-Marberg-Pawlowski in the fixed-point-free case.
+\\ ( https://arxiv.org/abs/2611.34697 ,  49kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34710
+Date: Wed, 25 Nov 2026 17:04:08 GMT   (229kb)
+
+Title: Toward a human-friendly proof of a polynomial bound for the Directed
+  Grid Theorem
+Authors: Victor Campos, Allen Ibiapina, Raul Lopes, Rodrigo Nogueira, Ignasi
+  Sau
+Categories: math.CO cs.DM cs.DS
+MSC-class: 05C20
+ACM-class: G.2.2; F.2.2
+\\
+  The Directed Grid Theorem of Kawarabayashi and Kreutzer [STOC 2015] states
+that there is a function $f : \mathbb{N} \to \mathbb{N}$ such that every
+digraph of directed treewidth at least $f(k)$ contains a cylindrical grid of
+order $k$ as a butterfly minor. Their function is not elementary, and Hatzel,
+Kreutzer, Garlet Milani, and Muzi [FOCS 2024] improved it to a tower of
+exponentials of height $22$, by a proof in three stages through paths and
+cycles of well-linked sets. In this paper we prove each stage with a polynomial
+bound, so that $f$ can be chosen to be a polynomial of degree $20\,031\,568$.
+As a consequence, Younger's conjecture, proved by Reed, Robertson, Seymour, and
+Thomas [Combinatorica, 1996], holds with a polynomial bound: for the polynomial
+$f$ that we construct, every digraph without $k$ pairwise disjoint cycles has a
+feedback vertex set of size at most $(k-1)f(k)$. In fact, beyond cycles, we
+obtain polynomial packing-covering bounds for every strongly connected digraph
+that is a butterfly minor of a cylindrical grid.
+\\ ( https://arxiv.org/abs/2611.34710 ,  229kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34737
+Date: Wed, 25 Nov 2026 17:17:49 GMT   (1297kb,A)
+
+Title: Recursive Word Conditioning for Higher-Dimensional Partitions: Exact
+  Enumeration and Complexity
+Authors: Hartosh Singh Bal
+Categories: math.CO
+Comments: 34 pages, 4 figures, 5 tables. Ancillary files: the C++ program, a
+  Jupyter notebook, the coefficient tables and a computational certificate
+  recording every run
+MSC-class: 05A17 (Primary), 05A15, 11P81, 68Q25 (Secondary)
+\\
+  Let $p_d(n)$ denote the number of $d$-dimensional partitions of weight $n$.
+We develop an exact enumeration method operating on recursively parsed
+partition words (which are shown to encode $d$-dimensional partitions),
+beginning with an elementary interior-part decomposition of ordinary
+partitions. Conditioning on an interior word block separates the preceding and
+succeeding nested blocks. For higher-dimensional partitions, transversely
+re-parsing the preceding words permits the same conditioning operation to be
+iterated. Recursive containment and joins carry effective floors across the
+cuts, while a nonnegative excess permits exact truncation and pruning. The
+resulting procedure is a complete row-conditioning algorithm. For every fixed
+$d\ge3$, we prove that it computes $p_d(0),\ldots,p_d(N)$ using at most
+$\exp\!\bigl(O_d(N^{(d-1)/(d+1)}\log(N+2))\bigr)$ arithmetic operations. A
+diagonal refinement replaces the final row-conditioning stages by coupled
+interlacing chains of ordinary-partition words and sharpens the bound to
+$\exp\!\bigl(O_d(N^{(d-1)/(d+1)})\bigr)$. The algorithms count constrained
+completions through reusable weight-indexed coefficients rather than
+enumerating finished partitions. Exact computations with these algorithms reach
+weights 100, 50, 45, 40 and 35 in dimensions 3, 4, 5, 6 and 7, respectively. On
+a single 2.1\,GHz core the program computes $p_3(0),\ldots,p_3(100)$ in under
+four hours and each of the tables in dimensions 4--7 in under 30 minutes.
+\\ ( https://arxiv.org/abs/2611.34737 ,  1297kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34794
+Date: Wed, 25 Nov 2026 17:48:32 GMT   (11kb)
+
+Title: Monoid Representation of the Determinants of the Adjacency Matrices of
+  1-joined Path Graphs
+Authors: Daniel Pinzon, Daniel Pragel, Joshua Roberts, Zack Marshall and Olivia
+  Strain
+Categories: math.CO
+Comments: 9 pages
+MSC-class: 05C50, 05C25
+\\
+  Following previous work by these authors, this paper explores all labeled
+path graphs joined by 1 edge where the labeling contains the information on how
+to join that graph. The algebraic structure that this operation has on the
+determinant of the adjacency matrix of the graph gives a finite monoid of
+matrices under matrix multiplication. We completely characterize the monoid
+using the representation theory discussed in Khovanov et al(2024). Finally, we
+demonstrate how these results can be used to find general formulas for the
+determinants of chains of 1-joined labeled paths.
+\\ ( https://arxiv.org/abs/2611.34794 ,  11kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34837
+Date: Wed, 25 Nov 2026 18:17:48 GMT   (29kb)
+
+Title: The Vinogradov system in finite fields and two-source extractors with
+  arbitrarily small min-entropy rate
+Authors: Mark Lewko
+Categories: math.CO
+Comments: 24 pages, no figures
+\\
+  Fix $k\ge2$ and $1/(k+1)<\rho\le1$. Let $q=p^n$, where the prime $p$ is fixed
+and sufficiently large in terms of $k,\rho$, and $n$ tends to infinity through
+prime values. We show that for every $A\subseteq\F_q$ with $|A|\ge q^\rho$, the
+Vinogradov system of degree $k$ in $2s$ variables has at most
+$|A|^{2s}q^{-k/2-\eta}$ solutions in $A$. Here the integer $s$ and the saving
+$\eta>0$ depend only on $k,\rho,p$. At $\rho=1/(k+1)$ an example rules out
+every saving $\eta>0$ in this moment estimate. For $k=2$ the author previously
+proved the analogous estimate over prime fields. We deduce a power saving for
+the double sums of $e(xy+(xy)^2+\dots+(xy)^k)$ over any two sets of size at
+least $q^\rho$, where $e$ is any nontrivial additive character of $\F_q$.
+Choosing $k$ sufficiently large gives a polynomial two-source extractor with
+exponentially small error at every fixed positive min-entropy rate. The proof
+of the moment estimate uses the theorem of Gowers, Green, Manners and Tao on
+Marton's conjecture and a bound for the intersection of the moment curve with
+an affine subspace over $\F_p$.
+\\ ( https://arxiv.org/abs/2611.34837 ,  29kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34855
+Date: Wed, 25 Nov 2026 18:27:02 GMT   (97kb)
+
+Title: Real equiangular lines in dimensions 18-20 and sharp fixed-angle bounds
+Authors: Valjakas Djaljapayan, Zhen-Qi Liao, Wei-Hsuan Yu
+Categories: math.CO
+Comments: 71 pages. Verification code and certificates are available at
+  https://github.com/Wideep886/Equiangular_Lines_Maxima
+\\
+  In collaboration with OpenAI's GPT-6, we prove that the maximum numbers of
+real equiangular lines in dimensions 18, 19, and 20 are $N(18)=57$, $N(19)=72$,
+and $N(20)=90$, respectively. We reduce the upper bounds to paired lattice
+points in sections of even unimodular lattices of rank twenty-four. Root-system
+estimates, exact certificates, and Golay-code arguments bound the sections. In
+the Leech lattice, generalized Hamming weights of a binary evaluation code give
+sharp bounds attained by nested sections. At prescribed cosine $1/q$, we also
+show that $N_{1/q}(d)=d+7$ for explicit intervals of consecutive dimensions for
+each odd $q\ge319$, and $N_{1/q}(d)=d+23$ on such intervals for each odd
+$q\ge5599$. Regular graphs in repeated Seidel blocks vary the cosine while
+preserving nullity, and a coherence bound proves optimality. Symmetric
+conference matrices give a further sharp family at quadratic irrational
+cosines.
+\\ ( https://arxiv.org/abs/2611.34855 ,  97kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33430
+Date: Tue, 24 Nov 2026 20:59:38 GMT   (167kb)
+
+Title: Non-Amenability of Small Overlap Semigroups
+Authors: Margaret Shideler
+Categories: math.GR
+Comments: 14 pages, 2 figures
+\\
+  We prove that every semigroup admitting a presentation satisfying the small
+overlap condition $C(3)$ is neither left nor right reversible, unless it is the
+free semigroup on one generator. Consequently, all such semigroups outside this
+exception are both left and right non-amenable. We also show the optimality of
+this result, giving examples of $C(2)$ semigroups that are left and right
+amenable. Our proof makes use of semigroup diagrams, extending the results of
+Remmers who first introduced the methods as a means of studying small overlap
+semigroups. We also compare this to the known result that the $C(7)$ condition
+in groups implies hyperbolicity which then implies non-amenability (excluding
+the elementary cases). We establish that, for $m\geq 4$, a strongly $C(m)$
+semigroup presentation induces an enveloping group presentation satisfying the
+small cancellation condition $C(2m-6)$, and show that this bound is sharp.
+\\ ( https://arxiv.org/abs/2611.33430 ,  167kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33876
+Date: Wed, 25 Nov 2026 06:54:51 GMT   (27kb)
+
+Title: Fixed points for actions of automorphism groups of free products on
+  ${\rm CAT(0)}$ spaces
+Authors: Qian Chen, Qiang Zhang, Dongxiao Zhao
+Categories: math.GR math.GT
+Comments: 22 pages, 4 figures. Comments are welcome
+\\
+  We study fixed-point properties of automorphism groups of free products
+acting on complete ${\rm CAT(0)}$ spaces. Under the assumption of certain
+fixed-point properties of the free factors, we obtain lower bounds on the
+smallest dimension in which automorphism groups can act on a complete ${\rm
+CAT(0)}$ space without a global fixed point.
+\\ ( https://arxiv.org/abs/2611.33876 ,  27kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34180
+Date: Wed, 25 Nov 2026 11:09:26 GMT   (8kb)
+
+Title: A note on characterization of S4 x C2^n
+Authors: Tushar Halder and Sachin Ballal
+Categories: math.GR math.CO
+Comments: 7 pages, 1 figure
+MSC-class: 20B30, 20D10, 20D20, 20D30, etc
+\\
+  For every non-negative integer n, we characterize S4 x C2^n by its poset of
+isomorphic classes of subgroups. This provides an infinite family of
+counterexamples to the conjectures posed by Tarnauceanu in [8] and [9].
+\\ ( https://arxiv.org/abs/2611.34180 ,  8kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34205
+Date: Wed, 25 Nov 2026 11:31:19 GMT   (13kb)
+
+Title: Normal abelian subgroups of order 5^6 in finite 5-groups
+Authors: L\"u Gong, Jiaye Chen, Baojun Li
+Categories: math.GR
+\\
+  A finite 5-group containing an abelian subgroup of order 5^6 has a normal
+abelian subgroup of that order. If the given subgroup is elementary abelian,
+the normal subgroup can be chosen elementary abelian. This resolves n=6, the
+last open case of both parts of Problem~21.51 of the Kourovka Notebook for p=5.
+Together with earlier results, it follows that 1\le n\le 6 is the exact range
+in which each assertion holds for every finite 5-group at subgroup order 5^n.
+In a minimal counterexample, five conjugate abelian subgroups generate a group
+of class at most three. In class two we construct invariant isotropic subgroups
+for the commutator pairing. In class three the Jacobi identity produces a
+nonzero plane cubic over the field of five elements. The five conjugate
+subgroups give five distinct singular points spanning the plane, which forces
+the cubic to vanish.
+\\ ( https://arxiv.org/abs/2611.34205 ,  13kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34371
+Date: Wed, 25 Nov 2026 13:34:47 GMT   (10kb)
+
+Title: On some problems regarding a group-theoretical generalization of the
+  Gauss formula
+Authors: Marius T\u{a}rn\u{a}uceanu
+Categories: math.GR
+\\
+  In \cite{FT23}, we introduced the group-theoretical function $f(G) =
+\frac{1}{|G|}\sum_{H \le G} |\Aut(H)|$ for a finite group $G$ and posed three
+open problems concerning its values on noncyclic groups. In this note, we
+provide complete solutions to all three problems.
+\\ ( https://arxiv.org/abs/2611.34371 ,  10kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34571
+Date: Wed, 25 Nov 2026 15:37:50 GMT   (61kb)
+
+Title: Stable finiteness and combination theorems for Hughes-free embeddings
+Authors: Sam P. Fisher, Giles Gardam, Pablo S\'anchez-Peralta
+Categories: math.GR
+Comments: 14 pages
+MSC-class: 20F65, 16S34, 12E15
+\\
+  We show that all group algebras of Higman's group and Deligne's group are
+stably finite. We also study when the Hughes-free embeddability property is
+closed under taking graphs of groups, and give a positive answer when the edge
+maps are retractions or injective on Abelianisations. As a consequence we
+obtain that fundamental groups of graphs of torsion-free Abelian groups, graph
+products of locally indicable Hughes-free embeddable groups, and fundamental
+groups of graphs of free groups with cyclic edge groups are Hughes-free
+embeddable.
+\\ ( https://arxiv.org/abs/2611.34571 ,  61kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34651
+Date: Wed, 25 Nov 2026 16:25:55 GMT   (9kb)
+
+Title: A formula to construct all elements of finite order in Riordan matrix
+  groups
+Authors: Irina Ar\'evalo, Ismael G\'omez Garc\'ia, Ana Luz\'on, M. M.
+  Mart\'inez-Rico, L. F. Prieto-Mart\'inez
+Categories: math.GR
+\\
+  We characterize the elements of finite order in the Riordan group over the
+complex field by providing explicit conditions on their entries. Our main
+result generalizes a previous characterization of involutions to arbitrary
+finite orders and gives a constructive procedure to determine all Riordan
+matrices of a prescribed finite order from a suitable choice of parameters. The
+proof relies on an inductive analysis of the principal submatrices. We further
+derive consequences for the Lagrange subgroup and the group of formal power
+series under composition, obtaining a characterization of finite-order series
+and a constructive description of the solutions to associated functional
+equations.
+\\ ( https://arxiv.org/abs/2611.34651 ,  9kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34727
+Date: Wed, 25 Nov 2026 17:12:37 GMT   (8kb)
+
+Title: Tensor products of finite groups without compatibility conditions are
+  finite
+Authors: Sathasivam Kalithasan, Viji Zachariah Thomas
+Categories: math.GR
+MSC-class: 20F05, 20F24, 20F99, 20J99
+\\
+  It has been an open question whether Inassaridze's tensor product $G\otimes
+H$ is finite whenever $G$ and $H$ are finite. In this paper, we answer this
+question in the affirmative, and, as a consequence, we prove that the low
+dimensional nonabelian homology groups $H_i(G,A)$, $i=0,1$, are finite whenever
+$G$ and $A$ are finite. We achieve this by introducing a much more general
+tensor product $G\bt H$, defined for groups acting on themselves and on each
+other by arbitrary automorphisms, with no compatibility conditions, and subject
+only to the two defining relations of the nonabelian tensor product. We prove
+that $G\bt H$ is finite whenever $G$ and $H$ are finite. Since the nonabelian
+tensor product of Brown and Loday, Inassaridze's tensor product and the
+box-tensor product are all quotients or special cases of $G\bt H$, this brings
+the finiteness results for all these tensor products under one umbrella.
+\\ ( https://arxiv.org/abs/2611.34727 ,  8kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34773
+Date: Wed, 25 Nov 2026 17:36:43 GMT   (7kb)
+
+Title: On the theorem of Bryce and Cossey about hereditary Fitting formations
+  of finite soluble groups
+Authors: Liudmila V. Ivanova, Viachaslau I. Murashka, Alexander F. Vasil'ev
+Categories: math.GR
+MSC-class: 20F17
+\\
+  Recall that a class of groups $\mathfrak{F}$ is called
+$D_\mathfrak{X}$-closed if it contains every group $G = MN$ where $M$ and $N$
+are normal $\mathfrak{F}$-subgroups of $G$ and $M\cap N\in \mathfrak{X}$. We
+prove that a hereditary formation of $\omega$-soluble groups is an $n$-multiply
+$\omega$-local formation if and only if it is a
+$D_{\mathfrak{N}^n_\omega}$-closed formation. As corollaries we obtain the
+theorem of Bryce and Cossey about saturation of hereditary Fitting formations
+of finite soluble groups and its extension to the class of all $\pi$-soluble
+groups, as well as the criterion for a formation of soluble groups to be
+$n$-multiply local.
+\\ ( https://arxiv.org/abs/2611.34773 ,  7kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34793
+Date: Wed, 25 Nov 2026 17:47:07 GMT   (36kb)
+
+Title: The type I conjecture for locally compact groups acting on trees
+Authors: Cyril Houdayer and Basile Morando
+Categories: math.GR math.OA math.RT
+Comments: 38 pages. Comments welcome !
+\\
+  We prove that a closed group of automorphisms acting minimally on a locally
+finite tree and two-transitively on its boundary is uniformly admissible, hence
+of type I. This solves Nebbia's conjecture in a strong form. Together with the
+work of Caprace, Kalantar and Monod, this shows that for every closed
+nonamenable subgroup $G$ of $\mathrm{Aut}(T)$ acting minimally on a locally
+finite tree $T$, $G$ is of type I if and only if the action on $\partial T$ is
+two-transitive. The key ingredient is the following operator algebraic result:
+if the projections of two atomic von Neumann algebras $A_1, A_2$ have integer
+traces, then every amenable amalgamated free product $A_1 \ast_B A_2$ with $B$
+atomic is of type I.
+\\ ( https://arxiv.org/abs/2611.34793 ,  36kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34842
+Date: Wed, 25 Nov 2026 18:19:03 GMT   (10kb)
+
+Title: A non-Morse relatively Anosov group
+Authors: Tianqi Wang
+Categories: math.GR math.DG math.GT
+\\
+  We construct a relatively Anosov group that is not relatively Morse.
+\\ ( https://arxiv.org/abs/2611.34842 ,  10kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34851
+Date: Wed, 25 Nov 2026 18:25:03 GMT   (30kb)
+
+Title: On Zappa--Sz\'ep products of multiplicative racks
+Authors: Akihiro Takano
+Categories: math.GR math.RA
+Comments: 32 pages, 1 figure
+MSC-class: Primary 20M10, Secondary 20E22, 20M12
+\\
+  We study Zappa--Sz\'ep products of multiplicative racks, namely monoids
+equipped with compatible rack operations. We characterize multiplicative rack
+structures on Zappa--Sz\'ep products of monoids and prove that every exact
+factorization of multiplicative racks induces a canonical exact factorization
+of their universal groups. We also establish exact factorizations of groups of
+units and cancellative quotients, show that reduction modulo units yields a
+direct product, and obtain consequences for Ore localization. We then
+generalize Bianchi's construction using augmentations from partially
+multiplicative racks into arbitrary multiplicative racks and establish a
+reconstruction theorem for multiplicative racks with suitable unital ideals. We
+investigate the interaction between unital ideals and exact factorizations, and
+characterize Zappa--Sz\'ep factorizations of generalized Bianchi-type
+multiplicative racks. Finally, we use a layered central-quotient construction
+to obtain finite and infinite non-cancellative multiplicative quandles with
+non-group factors and nontrivial Zappa--Sz\'ep actions, all directly
+indecomposable as monoids.
+\\ ( https://arxiv.org/abs/2611.34851 ,  30kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34879
+Date: Wed, 25 Nov 2026 18:38:28 GMT   (23kb)
+
+Title: Extensions of congruent monotileable (and amenable) groups
+Authors: Paulina Cecchi-Bernales, Emir Molina, Crist\'obal Rivas
+Categories: math.GR
+MSC-class: 20E22, 20F65, 20F69, 20E25
+\\
+  A monotile of a countable group $G$ is a finite subset $F \subseteq G$ that
+tiles $G$, namely $G=\bigsqcup_{c\in C} c F$, for some set of centers
+$C\subseteq G$. The group $G$ is called congruent monotileable (CM) if it
+admits an exhaustive sequence of monotiles $(F_n)_{n\in\mathbb{N}}$ such that
+each $F_{n+1}$ is teselated by $F_n$. If moreover $G$ is amenable and the
+sequence $(F_n)_{n\in\mathbb{N}}$ is Folner, we say $G$ is congruent
+monotileable amenable (CMA).
+  In this work we observe that the classes of CM and CMA groups are stable
+under group extensions satisfying a certain technical condition, which we call
+$stepwise$ $monotileability$, and which is a weaker version of the notion of
+$X$-$monotileability$ introduced by Dikranjan $et al$. Our condition also
+includes central extensions previously considered by Gao, Jackson, Seward for
+CM groups, and by Cecchi Bernales, Cortez for CMA groups. We show that this
+condition is satisfied by semidirect products of the form $G\wr H$, provided
+$G$ and $H$ are CM/CMA groups, and also by extensions of locally finite groups
+by CM/CMA groups. This furnishes new examples of CM and CMA groups. In
+particular, we provide the first examples of finitely generated CMA groups
+which are neither solvable nor residually finite.
+\\ ( https://arxiv.org/abs/2611.34879 ,  23kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33320
+Date: Tue, 24 Nov 2026 19:07:54 GMT   (167kb)
+
+Title: The Transverse Finiteness Conjecture for pseudo-Anosov flows via
+  universal circles
+Authors: Michael P. Landry and Samuel J. Taylor
+Categories: math.GT math.DS
+Comments: The mathematics in this article was developed by the authors without
+  the use of AI
+\\
+  We prove Mosher's Transverse Finiteness Conjecture, posed in 1996. This
+states that every taut, finite depth foliation $\mathcal F$ of an atoroidal
+3-manifold is almost transverse to at most finitely many pseudo-Anosov flows,
+up to orbit equivalence. Our strategy is to organize the flows that are almost
+transverse to $\mathcal F$ using their associated universal circles. This
+technique also establishes the following rigidity result: if a finite depth
+foliation $\mathcal F$ is almost transverse to a pseudo-Anosov flow $\varphi$
+without perfect fits, then $\varphi$ is the unique pseudo-Anosov flow that is
+almost transverse to $\mathcal F$, up to orbit equivalence. In fact, in this
+setting, $\mathcal F$ has only one minimal universal circle.
+\\ ( https://arxiv.org/abs/2611.33320 ,  167kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33834
+Date: Wed, 25 Nov 2026 06:02:40 GMT   (49kb)
+
+Title: Size-preserving Cromwell equivalence for unknotted grid diagrams
+Authors: Austin Christian, James Rea, Matthew Stark
+Categories: math.GT
+Comments: 31 pages, 21 figures. Comments welcome!
+MSC-class: 57K10
+\\
+  We demonstrate that every grid diagram representing the unknot is equivalent,
+via Cromwell moves which preserve the grid number, to a grid diagram with no
+crossings, sharpening a monotonic-simplification result of Dynnikov. Moreover,
+we enumerate the equivalence classes of grid diagrams for the unknot,
+considered up to size-preserving Cromwell moves. As an application, we generate
+all grid diagrams for the unknot through grid number $8$ and identify the first
+examples of weakly Cromwell hard grid diagrams for the unknot.
+\\ ( https://arxiv.org/abs/2611.33834 ,  49kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34200
+Date: Wed, 25 Nov 2026 11:27:10 GMT   (72kb)
+
+Title: Norm groups of orders and the algebraic unknotting number
+Authors: Maciej Borodzik and Wojciech Politarczyk
+Categories: math.GT math.NT
+Comments: 10 pages, PARI/GP code included in the appendix
+\\
+  We use number-theoretic tools to find an explicit and effective obstruction
+for a knot to have algebraic unknotting number equal to $1$. As an example, we
+show that the connected sum of $T(2,5)$ (the cinquefoil) and $-T(2,3)$ (the
+negative trefoil) has algebraic unknotting number $1$, even though $T(2,5)$ has
+algebraic unknotting number $2$.
+\\ ( https://arxiv.org/abs/2611.34200 ,  72kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34289
+Date: Wed, 25 Nov 2026 12:42:23 GMT   (30kb)
+
+Title: A Short Proof of the Goldman--Parker Conjecture
+Authors: Krishnendu Gongopadhyay and Anna Pratoussevitch
+Categories: math.GT math.DS
+MSC-class: 22E40, 32M15, 51M10
+\\
+  Goldman and Parker conjectured that the three order-two complex side
+reflections of an ideal triangle with Cartan angular invariant $A$ define a
+discrete and faithful representation of $\mathbb Z/2 \ast \mathbb Z/2 \ast
+\mathbb Z/2$ in $PU(2,1)$ whenever $\tan^2 A\le 125/3$. Schwartz first proved
+the conjecture using rigorous computer-assisted estimates and later gave an
+analytic proof based on three loxodromic $\mathbb R$-spheres.
+  We give a substantially shorter proof of this conjecture using a simpler
+geometric construction. For parameters just below the critical value, we use
+the Cygan bisector of the two fixed points of the triple product of the
+reflections. This wall and one of its cusp translates bound a strip from which
+we construct a trapping region. At the critical value $\tan^2 A=125/3$, the two
+fixed points merge, and the same construction applies to the limiting wall.
+\\ ( https://arxiv.org/abs/2611.34289 ,  30kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34353
+Date: Wed, 25 Nov 2026 13:21:38 GMT   (41kb)
+
+Title: Ergodicity of the mapping class group action on components with small
+  nonzero Euler number
+Authors: Xueyuan Wan
+Categories: math.GT
+Comments: 27 pages
+\\
+  We study the action of the mapping class group on the
+$\mathrm{PSL}_2(\mathbb{R})$ character variety of a closed oriented surface of
+genus $g$. On the components considered here, the infimum of the translation
+lengths of essential simple closed curves is zero almost everywhere for every
+invariant positive Radon measure. For Goldman measure we show that almost every
+character sends some such curve to a non-hyperbolic element. By the criterion
+of Marche and Wolff, this proves Goldman's ergodicity conjecture for $g\ge 3$
+and Euler numbers $e$ with $0<|e|\leq g-1$.
+\\ ( https://arxiv.org/abs/2611.34353 ,  41kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34846
+Date: Wed, 25 Nov 2026 18:22:19 GMT   (1347kb)
+
+Title: Miyazawa invariants of satellite surfaces
+Authors: Remy Bohm and Imogen Montague
+Categories: math.GT
+Comments: 60 pages, 13 figures. Comments welcome!
+MSC-class: 57
+\\
+  We prove formulas describing the behavior of Miyazawa's degree invariant of
+knotted spheres and real projective planes in the 4-sphere under satellite
+operations. As an application, we show that every deform-spun real projective
+plane admits infinitely many topologically but not smoothly isotopic copies. In
+particular, we produce an infinite exotic family of irreducible real projective
+planes containing Hughes-Kim-Miller-Nahm's counterexample to the Kinoshita
+conjecture.
+\\ ( https://arxiv.org/abs/2611.34846 ,  1347kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33310
+Date: Tue, 24 Nov 2026 19:02:44 GMT   (28kb)
+
+Title: Nonzero central quotients of the Virasoro enveloping algebra are simple
+Authors: Tuan Anh Pham and Haijun Tan
+Categories: math.RA math.QA math.RT
+Comments: 20 pages; Comments welcomed!
+MSC-class: 17B68, 17B35, 16D30, 16R10
+\\
+  We prove a conjecture of Petukhov and Sierra that the central quotient
+$\mathrm{U}(\mathrm{Vir})/(z-c)$ of the universal enveloping algebra of the
+Virasoro algebra is simple for all $c \neq 0$. We extend the result to the
+$N=1$ super-Virasoro algebras.
+  Our proof reveals a new connection between enveloping algebras and polynomial
+identity algebras. Although the enveloping algebra itself does not satisfy a
+polynomial identity, the adjoint action on each filtered piece does satisfy a
+standard identity. In particular, the Witt algebra $W$, as an adjoint module
+over itself, satisfies the standard identity $\mathrm{St}_4$, whereas
+$\mathrm{Vir}$ fails by a nonzero multiple of the central charge. Propagating
+this gap through the PBW filtration of $\mathrm{U}(\mathrm{Vir})/(z-c)$, for
+every nonscalar element, we construct an alternating adjoint operator that
+lowers its order by exactly one.
+  As applications, we compute the annihilators of all representations with
+nonzero central character, prove a strengthened form of Etingof's conjecture on
+nonsplit extensions of $W$-modules, and reduce the classification of prime
+ideals of $\mathrm{U}(\mathrm{Vir})$ to those of $\mathrm{U}(W)$.
+\\ ( https://arxiv.org/abs/2611.33310 ,  28kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33877
+Date: Wed, 25 Nov 2026 06:55:39 GMT   (46kb)
+
+Title: Parallel sums of nilpotent elements: exact realization and structured
+  eigenvalue splitting
+Authors: Yaashaa Golovanov
+Categories: math.RA math.FA
+Comments: 38 pages
+MSC-class: Primary 15A18, Secondary 15A09, 47A10, 47A55, 46H05
+\\
+  We prove that, over every infinite field and for $m\ge2$, the parallel sums
+$N(N+C)^{-1}C$ of nilpotent $m\times m$ inputs with invertible sum are exactly
+the matrices of nullity at least two. Every positive split of the target
+nullity between the input kernels is realizable. Over $\mathbb{C}$, we
+determine the paired derivative image and characterize universal full matrix
+cancellation at nonzero residues. For analytic input paths, nilpotence is
+required only at the base. An adjugate identity forces the last two
+characteristic coefficients to be $O(\varepsilon^2)$, yielding sharp bounds
+$O(|\varepsilon|^{2/3})$ at nonzero three-dimensional nilpotent residues and
+$O(|\varepsilon|^{1/(m-2)})$ at nilpotent residues for $m\ge4$. At every base
+with residue of type $[m-1,1]$, $m\ge4$, we prove a generic splitting law, also
+with fixed input sum. For $m\ge5$, it has $m-2$ roots on the scale
+$|\varepsilon|^{1/(m-2)}$ and two on the scale $|\varepsilon|^{1/2}$,
+separating the largest-root and spectral-gap scales. A separate sharpness
+family keeps both inputs nilpotent and two roots zero. At the nonzero nilpotent
+three-dimensional boundary, a finite coefficient criterion computes the
+splitting orders for each exceptional affine fixed-sum direction. For each such
+path, the punctured spectral gap is at least $c|\varepsilon|^3$ near zero for
+some $c>0$, and the exponent is optimal over this class. Over a nonzero unital
+ring with $2$ invertible, we construct two $3\times3$ matrix inputs, each of
+nilpotency index exactly three, with invertible sum. In the complex unital
+Banach case, the residue has spectrum ${0}\cup\tfrac12\sigma(Q)$ for every
+coefficient $Q$. With the common core allowed to vary, a complex matrix is a
+finite-Drazin Hua output if and only if its nullity is not one.
+\\ ( https://arxiv.org/abs/2611.33877 ,  46kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33910
+Date: Wed, 25 Nov 2026 07:28:56 GMT   (41kb)
+
+Title: A Sweedler dual seen as a terminal object in a category of bialgebras
+Authors: Lo{\"i}c Foissy (LMPA)
+Categories: math.RA
+\\
+  We study the Sweedler dual of the polynomial algebra $\mathbb{K}[X]$ equipped
+with the multiplicative coproduct $\delta(X) = X \otimes X$, and show that the
+resulting bialgebra $\mathbb{K}[X]^\star$ is the terminal object in the
+category of pairs $(B, \lambda)$, where $B$ is a bialgebra and $\lambda$ is a
+character of $B$. This generalizes a result of Aguiar, Bergeron, and Sottile on
+combinatorial Hopf algebras in the graded and connected setting. We describe
+the subcoalgebras and subbialgebras of $\mathbb{K}[X]^\star$, which lead to the
+introduction of the spectrum of a bialgebra. We also study the particular cases
+double bialgebras (bialgebras equipped with two compatible coproducts), firstly
+examining their connection to unital near-semirings or near-rings. Introducing
+a subbialgebra of $\mathbb{K}[X]^\star$ obtained from the intersection with
+another Sweedler dual, we prove it is the terminal object in the category of
+double bialgebras. As a consequence, we show that the spectrum of any double
+Hopf algebra is a subgroup of the group of roots of unity. This imply that not
+any bialgebra can become double. We finally apply this framework to a bialgebra
+of graphs with a coproduct given by contraction and deletion of edges, relating
+its invariants to Bergman colorations of edges arising from graphical matroids.
+\\ ( https://arxiv.org/abs/2611.33910 ,  41kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34245
+Date: Wed, 25 Nov 2026 12:08:59 GMT   (26kb)
+
+Title: A square analogue of the diamond order and a unified approach to the
+  plus order
+Authors: Dragan S. Raki\'c
+Categories: math.RA
+Comments: 36 pages, 1 figure, 2 tables
+MSC-class: 15A09, 06A06
+\\
+  We introduce the square order $\le^\square$ on group invertible matrices,
+defined by $A^3=ABA$ and $A\le^s B$, where $\le^s$ is the space pre-order. It
+is the group inverse analogue of the diamond order: $A\le^\square B$ if and
+only if $A^\#\le^- B^\#$. Using its block representation, we characterize the
+reverse order law $(AB)^\#=B^\#A^\#$ for $A\le^\square B$. In contrast to the
+Moore--Penrose case, the conditions $A\le^- B$ and $(B-A)^\#=B^\#-A^\#$ do not
+characterize the sharp order; instead, they lead to new partial orders between
+the sharp and square orders. We also develop a framework where the plus order
+replaces the minus order in Mitra's unified theory. For a map $\mathcal G$
+assigning to each matrix $A$ a subset of its inner inverses, we define
+$A\le^{\mathcal G}_{+}B$ if $A\le^s B$ and $A=PBQ$ for some pair
+$(P,Q)=(AA^-,A^-A)$, $A^-\in\mathcal G(A)$, whereas Mitra's relation requires
+$A=PB=BQ$, and $A\preceq^{\mathcal G}_{+}B$ if $A\le^s B$ and $A^-\le^-B^-$ for
+some reflexive $A^-\in\mathcal G(A)$ and $B^-\in\mathcal G(B)$. When $\mathcal
+G(A)$ consists of a single reflexive inverse, we characterize the transitivity
+of $\le^{\mathcal G}_{+}$ in terms of $\preceq^{\mathcal G}_{+}$, and in
+general we give a sufficient condition for both to be partial orders. For maps
+defined by the equations of the Moore--Penrose, group, core and dual core
+inverses, both relations coincide and only nine arise: the plus, diamond and
+square orders, two new orders based on core inverses, and four further
+relations. In Mitra's theory, they yield exactly the minus, star, sharp, core
+and dual core orders and the one-sided star and sharp orders.
+\\ ( https://arxiv.org/abs/2611.34245 ,  26kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34294
+Date: Wed, 25 Nov 2026 12:48:05 GMT   (24kb)
+
+Title: Separation formulas for non-normalized generalized cluster algebras
+Authors: Koji Amagai
+Categories: math.RA
+Comments: 29 pages
+\\
+  We study a class of not necessarily normalized generalized cluster patterns
+which are uniquely determined by the initial seed and mutations. For such
+generalized cluster patterns, we provide the separation formulas for cluster
+variables and coefficients.
+\\ ( https://arxiv.org/abs/2611.34294 ,  24kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34374
+Date: Wed, 25 Nov 2026 13:37:16 GMT   (45kb)
+
+Title: Polynomial identities and primitivity in double extension regular
+  algebras of type (14641)
+Authors: James G\'omez and Helbert Venegas
+Categories: math.RA
+MSC-class: 16R20, 16S36 (Primary) 16S35, 16D60, 16E65 (Secondary)
+\\
+  We determine which members of the twenty-six families of double extension
+regular algebras of type $(14641)$ in the Zhang--Zhang classification satisfy a
+polynomial identity. Retaining the scalar twist parameter, we compute the PI
+degree for twenty-one of the twenty-two families with PI members and give three
+possibilities for the remaining family. We establish exact primitivity criteria
+for the nondegenerate members of eight families and show that sixteen families
+have no primitive members. The proofs use monomial data, normal subalgebras and
+crossed products of quantum tori. Twisting by a root of unity preserves the PI
+property, whereas finite order of the double-extension determinant is necessary
+but not sufficient for an algebra in the list to be PI.
+\\ ( https://arxiv.org/abs/2611.34374 ,  45kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34409
+Date: Wed, 25 Nov 2026 14:04:41 GMT   (29kb)
+
+Title: Galois scalar extension of simple Lie algebras
+Authors: Alfonso Di Bartolo, Francesco Paolo Di Fatta, Gianmarco La Rosa
+Categories: math.RA
+\\
+  We investigate the behaviour of simple finite-dimensional Lie algebras under
+finite Galois field extensions. Given a simple Lie algebra $L$ over a field
+$\mathbb{F}$ and a finite Galois extension $\mathbb{K}/\mathbb{F}$ of degree $n
+= [\mathbb{K}:\mathbb{F}]$, we prove that if $L$ is isomorphic to a
+$\mathbb{K}$-Lie algebra $S$ viewed as an $\mathbb{F}$-algebra, then the scalar
+extension $L \otimes_{\mathbb{F}} \mathbb{K}$ is isomorphic to the direct sum
+of $n$ copies of $S$. Furthermore, for cyclic extensions of order a prime
+number, we show that if no such $\mathbb{K}$-Lie algebra $S$ exists, the
+extended algebra $L \otimes_{\mathbb{F}} \mathbb{K}$ remains simple. This
+framework provides a general mechanism to transfer structural and
+classification results across different ground fields. In addition, we examine
+the centroids of simple Lie algebras, proving that the dimension of the space
+of centroids is invariant under finite field extensions. As an application, we
+explicitly determine the structure of the spaces of centroids for simple Lie
+algebras over finite fields.
+\\ ( https://arxiv.org/abs/2611.34409 ,  29kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33675
+Date: Wed, 25 Nov 2026 02:42:51 GMT   (20kb)
+
+Title: Enhanced Helgason-Johnson bounds for classical groups of type $B$
+Authors: Zhan Ying, Chao-Ping Dong
+Categories: math.RT math.GR
+Comments: 30 pages, no figure
+\\
+  This paper improves the Helgason-Johnson bound in 1969 for non-Hermitian real
+classical groups of type $B$.
+\\ ( https://arxiv.org/abs/2611.33675 ,  20kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33845
+Date: Wed, 25 Nov 2026 06:17:08 GMT   (16kb)
+
+Title: On a new resolution of the identity for coherent states of the Euclidean
+  group E(2)
+Authors: Julio Guerrero
+Categories: math.RT math-ph math.MP
+Comments: 16 pages, no figures
+\\
+  We provide a non-divergent resolution of the identity for coherent states of
+the Euclidean group $E(2)$, replacing the integral on the whole group with the
+Haar measure by an invariant integration with non local kernels constructed by
+Steinberg and Wolf in 1981, valid for solutions of Helmholtz equation, that
+appears in natural way as the eigenvalue equation of the Casimir operator of
+$E(2)$. With this construction, all properties of Perelomov coherent states are
+preserved, in particular covariance, and all square-integrable functions are
+addmissible, improving previous results like those of de Bi\`evre and
+Torr\'esani.
+\\ ( https://arxiv.org/abs/2611.33845 ,  16kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34177
+Date: Wed, 25 Nov 2026 11:06:56 GMT   (80kb)
+
+Title: On generalized linear periods for inner forms of GLn
+Authors: Hariom Sharma
+Categories: math.RT
+Comments: Comments are welcome; 72 pages
+MSC-class: Primary: 22E50, Secondary: 22E35, 11F70
+\\
+  Let $\mathrm{D}$ be a central division algebra of index $e$ over a
+non-Archimedean local field $\mathrm{F}$ of characteristic zero. For every
+integer $n\ge 1$ and every $s\in \mathbb{R}$, we classify the irreducible
+smooth representations of $\mathrm{GL}_n(\mathrm{D})$ that admit a nonzero
+linear form transforming under the subgroup
+$\mathrm{GL}_1(\mathrm{D})\times\mathrm{GL}_{n-1}(\mathrm{D})$ by the character
+$\nu^{es}\otimes\nu^{-es}$. We further show that such a linear form is unique
+up to scalars, and we characterize its existence in terms of Langlands
+parameters.
+\\ ( https://arxiv.org/abs/2611.34177 ,  80kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34187
+Date: Wed, 25 Nov 2026 11:16:25 GMT   (68kb)
+
+Title: Tensor ideals of oligomorphic permutation categories
+Authors: Inna Entova-Aizenbud, Thorsten Heidersdorf
+Categories: math.RT
+Comments: 52 pages, comments welcome
+\\
+  We classify tensor ideals for oligomorphic permutation categories
+$Perm(G,\mu)$. To this end we define an equivalence relation on the class of
+transitive smooth $G$-sets. We show that there is a bijection between the
+tensor ideals of $Perm(G,\mu)$ and the downward-closed subsets of the poset of
+equivalence classes. As a corollary we obtain that there is a bijection between
+tensor ideals and thick tensor ideals. We determine the poset in many cases
+(mostly in characteristic $0$): the infinite symmetric group, wreath products,
+products of oligomorphic groups, equivariantizations, finite groups in positive
+characteristic and the classical groups $GL, O, Sp, U$ over a finite field.
+\\ ( https://arxiv.org/abs/2611.34187 ,  68kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34318
+Date: Wed, 25 Nov 2026 13:05:19 GMT   (15kb)
+
+Title: Splitting of multiplicity spaces into symmetric and alternating parts
+Authors: Manika Gupta
+Categories: math.RT math.CO
+Comments: 13 pages
+MSC-class: 17B10
+\\
+  For a finite dimensional semisimple Lie algebra $\mathfrak{g}$, the
+multiplicity $c_{\lambda\mu}^{\nu}$ of an irreducible $V(\nu),$ inside the
+tensor product $V(\lambda)\otimes V(\mu),$ of two highest weight irreducible
+representations can be realised as the dimension of the
+Kostant--Parthasarathy--Ranga Rao--Varadarajan multiplicity space inside
+$V(\lambda)$, $V(\mu)$ or $V(\nu)$. A result of Panyushev and Yakimova shows
+how to split the multiplicity space for $c_{\lambda\lambda}^{\nu}$ inside
+$V(\nu)$ into symmetric and alternating parts when $V(\lambda)$ is self-dual.
+For finite-dimensional semisimple or symmetric Kac--Moody, we extend this to
+Kostant--Kumar modules $K(\lambda,w,\lambda)=\mathfrak{Ug}(v_\lambda\otimes
+v_{w\lambda})$ when $w=w^{-1},$ and for all dominant weights $\lambda.$ We show
+that the multiplicities of an irreducible in the symmetric and alternating
+parts of $K(\lambda,w,\lambda)$ are given by the dimensions of the eigenspaces
+of the Tits lift $\widetilde w$ of $w$ on the multiplicity space corresponding
+to eigenvalues $\pm 1$. This recovers the result for the full tensor product by
+letting $w=w_0,$ the longest element of the Weyl group. In type A, we also
+discuss connections to a combinatorial interpretation due to Carr\'e and
+Leclerc in terms of domino tableaux.
+\\ ( https://arxiv.org/abs/2611.34318 ,  15kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34497
+Date: Wed, 25 Nov 2026 14:53:41 GMT   (42kb)
+
+Title: The inductive Galois-McKay conjecture for groups of Lie type C
+Authors: Lucas Ruhstorfer
+Categories: math.RT math.GR
+MSC-class: 20C15, 20C33, 20C20
+\\
+  We prove the inductive Galois-McKay conjecture for the symplectic groups. A
+key result is the determination of the character fields of the irreducible
+characters of the extensions of the symplectic group by field automorphisms.
+Two main ingredients for this are the theory of Brauer trees and the
+generalized Gelfand-Graev characters.
+\\ ( https://arxiv.org/abs/2611.34497 ,  42kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34633
+Date: Wed, 25 Nov 2026 16:18:59 GMT   (72kb)
+
+Title: Spectral reciprocity for reductive groups
+Authors: Baizhou Jin, Zichang Wang
+Categories: math.RT hep-th math.GR
+Comments: 61 pages, 1 figure
+MSC-class: 20G20, 22E46 (Primary) 14D24, 20C25 (Secondary)
+\\
+  For every finite subgroup $\Gamma\subset\operatorname{SU}(2)$, every
+connected compact or connected complex reductive group $G$, and every finite
+central subgroup $B\subset Z(G)$, we construct a degree-preserving linear
+Fourier isomorphism between the polynomial class modules of $(G,B)$ and
+$((G/B)^\vee,\widehat B)$. The transform exchanges central twists with
+characters of the actual grades and preserves the invariant polynomial
+contributions of the full centralizers. In degree zero it yields
+central-coefficient reciprocity under the Poincar\'e pairing on $S^3/\Gamma$.
+  In particular, $\Gamma$ admits equally many conjugacy classes of
+homomorphisms into $G$ and its Langlands dual, which verifies a conjecture of
+Kojima and Tachikawa.
+\\ ( https://arxiv.org/abs/2611.34633 ,  72kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34918
+Date: Wed, 25 Nov 2026 18:57:58 GMT   (52kb)
+
+Title: Monoidal analog of cluster-tilting theory and monoidal reachability of
+  acyclic cluster algebras
+Authors: Heizo Sakamoto
+Categories: math.RT
+Comments: 54 pages, introduction is a preliminary draft
+\\
+  In this paper, we prove that many analogous facts of cluster-tilting theory
+holds in monoidal categories from quantum affine algebras or quiver Hecke
+algebras. We show that a maximal commuting family of real prime modules, which
+is an analogous object of a cluster-tilting object, is always a laurent family
+introduced by Kashiwara-Kim-Oh-Park. By using $\widetilde{\Lambda}$-invariants,
+we construct an exchange matrix of each laurent family and show that a laurent
+family is always completely $\Lambda$-admissible monoidal seed. We obtain that
+a pair of real prime modules is an exchange pair if and only if
+$\mathfrak{d}$-invariant is $1$.
+  When the category is a monoidal categorification of a cluster algebra of
+acyclic type, we prove that $\mathfrak{d}$-invariant is not less than generic
+Ext invariant by using tropical $F$-invariant introduced by Cao and Fei.
+Moreover, we show that, the conjecture asserting that real simple modules
+correspond exactly to cluster monomials holds in these cases.
+\\ ( https://arxiv.org/abs/2611.34918 ,  52kb)
+%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-%-
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33697 (*cross-listing*)
+Date: Wed, 25 Nov 2026 03:06:29 GMT   (578kb)
+
+Title: Singularities in global pluripotential theory
+Authors: Mingchen Xia
+Categories: math.CV math.AG math.DG
+Comments: Pre-AI research monograph expanded from the author's lectures at
+  Zhejiang university in 2024. All 849 statements in the book are formalised in
+  Lean 4. Accepted by Springer's LNM
+\\
+  This book is an expanded version of the author's lecture notes at the
+Institute for Advanced Study in Mathematics (IASM) at Zhejiang University. We
+systematically develop the theory of plurisubharmonic singularities on compact
+K\"ahler manifolds and relate it to the non-Archimedean pluripotential theory
+and toric pluripotential theory.
+\\ ( https://arxiv.org/abs/2611.33697 ,  578kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34110 (*cross-listing*)
+Date: Wed, 25 Nov 2026 10:13:46 GMT   (61kb)
+
+Title: Colored Jones polynomial of figure eight knot and non-perturbative
+  topological recursion
+Authors: Alexander Hock and Sergey Shadrin
+Categories: math-ph hep-th math.AG math.GT math.MP nlin.SI
+Comments: 35 pages, 5 figures
+MSC-class: 14H70, 30F30, 41A60, 57K14
+\\
+  The asymptotic expansion of the colored Jones polynomial of the figure eight
+knot is proved to be connected with non-perturbative topological recursion on
+the underlying elliptic spectral curve, following the proposal of Borot and
+Eynard.
+\\ ( https://arxiv.org/abs/2611.34110 ,  61kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34282 (*cross-listing*)
+Date: Wed, 25 Nov 2026 12:37:10 GMT   (17kb)
+
+Title: Irreducible trinomials over the binary field: an elliptic-curve
+  criterion and explicit families
+Authors: Siyuan Fu, Zhiming Li, and Huaiqing Zuo
+Categories: math.NT math.AG
+\\
+  We study irreducible trinomials over $\mathbb{F}_2$. Using an elliptic curve
+and reciprocity laws, we prove that, for $k \ge 2$, $X^{(4^k+2)/3}+X+1$ is
+irreducible if and only if $4^k+3$ is prime and $2$ is a primitive root modulo
+that prime. By power substitution and linearization, we also assemble explicit
+infinite families of irreducible trinomials $X^m+X^n+1$ in fourteen distinct
+reduced exponent classes.
+\\ ( https://arxiv.org/abs/2611.34282 ,  17kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34342 (*cross-listing*)
+Date: Wed, 25 Nov 2026 13:14:43 GMT   (31kb)
+
+Title: Numerical algorithm for finding balanced metrics on polarized manifolds
+Authors: Reza Seyyedali
+Categories: math.DG math.AG
+MSC-class: 53C55, 32Q15
+\\
+  In \cite{D3}, Donaldson defines a dynamical system $T$ on the space of
+Fubini--Study metrics of a polarized manifold $(X,L)$, whose fixed points are
+the balanced metrics. In \cite{S}, Sano proves that the iterates of $T$
+converge to a balanced metric, provided that a balanced metric exists and the
+automorphism group of $(X,L)$ is discrete modulo scalars. We remove the
+assumption on the automorphism group. Moreover, we show that the convergence is
+exponential with the optimal rate $\rho_*$ given by the linearization of $T$ at
+a balanced metric, which extends a result of Ioos and Polterovich (\cite{IP})
+for discrete automorphism groups. We compute $\rho_*$ for
+$(\CP^n,\mathcal{O}(d))$ and $(\CP^1\times\CP^1,\mathcal{O}(d,d))$; for $\CP^1$
+this confirms the rate obtained numerically by Sherman (\cite{Sh}).
+\\ ( https://arxiv.org/abs/2611.34342 ,  31kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34570 (*cross-listing*)
+Date: Wed, 25 Nov 2026 15:37:04 GMT   (22kb)
+
+Title: Cohomology of pseudo-reductive groups over local function fields
+Authors: Zev Rosengarten
+Categories: math.NT math.AG
+Comments: 17 pages
+\\
+  We give a pairing which describes the first Galois cohomology of a
+pseudo-reductive group $G$ over a local function field $K$ as the Pontryagin
+dual of the group $\Ext^1(G, \Gm)$ of translation-invariant line bundles on
+$G$. In order to accomplish this, we endow the Picard group of a scheme $X$
+over a (Hausdorff) topological field with a topology, and prove that this
+topology enjoys favorable properties under certain mild conditions on $X$ and
+on the field.
+\\ ( https://arxiv.org/abs/2611.34570 ,  22kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33191 (*cross-listing*)
+Date: Sun, 15 Nov 2026 15:45:23 GMT   (12kb)
+
+Title: On a Problem of Erd\H{o}s and Graham Related to Restricted Order
+Authors: Shi-Qiang Chen, Quan-Hui Yang, Lilu Zhao
+Categories: math.GM math.CO
+Comments: 18 pages
+MSC-class: 11B13, 11B05
+\\
+  Let $A$ be a set of nonnegative integers. We prove that if $A\setminus F$ has
+a finite order for every finite subset $F\subseteq A$, then $A$ has finite
+restricted order. This resolves a problem posed by Erd\H{o}s and Graham in
+1980. We also establish a local to global principle to characterize restricted
+asymptotic bases of finite order.
+\\ ( https://arxiv.org/abs/2611.33191 ,  12kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33216 (*cross-listing*)
+Date: Mon, 23 Nov 2026 22:54:32 GMT   (731kb)
+
+Title: Semisimple-Unipotent Decomposition and the Exact Order of a Linear
+  Cellular Automaton over F_2
+Authors: Ana Boji\'c
+Categories: nlin.CG math.CO
+Comments: 34 pages, 4 figures
+MSC-class: 37B15 (Primary), 11T30, 68Q80 (Secondary)
+\\
+  We study the linear cellular automaton on the cyclic graph $C_n$ over
+$\mathbb{F}_2$ defined by the local rule $v_i(t+1)=v_{i-1}(t)\oplus
+v_i(t)\oplus v_{i+1}(t)$ (Wolfram's Rule 150 under periodic boundary
+conditions). Identifying the configuration space $V_n=\mathbb{F}_2^n$ with $R_n
+= \mathbb{F}_2[x] / \langle x^n - 1 \rangle$, the evolution operator
+corresponds to multiplication by $G(x)=1+x+x^{n-1}$. We re-derive the
+invertibility criterion $3\nmid n$, classify periodic and transient behaviour,
+and prove that Hamming weight is non-monotone for every $n\ge3$. We then factor
+$x^n-1$ via the Chinese Remainder Theorem and separate semisimple contributions
+governed by finite-field multiplicative orders from unipotent contributions
+governed by Frobenius squaring. We determine the exact local unipotent orders
+and obtain a closed-form global order $r(A)$: $r(A)=2^{m-1}$ for $n=2^m$ with
+$m\ge2$, while for $n=2^m q$, $q>1$ odd and $3\nmid n$,
+$r(A)=2^m\operatorname{lcm}(m_2,\ldots,m_r)$. The theory is illustrated by
+$n=5,7,8,16$ and computationally verified for small dimensions.
+\\ ( https://arxiv.org/abs/2611.33216 ,  731kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33233 (*cross-listing*)
+Date: Tue, 24 Nov 2026 11:22:43 GMT   (26kb)
+
+Title: The smallest vertex triangle in a fixed polygon
+Authors: Dawid Trela
+Categories: math.MG math.CO
+Comments: 7 pages, 2 figures. Supplementary note, Lean formalization, and
+  reproducibility files: https://doi.org/10.5281/zenodo.24497708
+MSC-class: 52C10, 52A40
+\\
+  Among the triangles determined by $n$ points in convex position in the unit
+square, one has area at most $32/n^3$. Equality is possible exactly when $4$
+divides $n$, and then the maximizing point set is unique. We prove a
+fixed-container theorem for a class of convex $s$-gons that includes affinely
+regular polygons and a one-parameter family of pairwise affinely inequivalent
+hexagons without a centre of symmetry. If the container has equal ears of area
+$a$ and the tips of its directed side vectors are in convex position, the sharp
+bound at $n=sk$ is $a/k^3$. Its equality conditions determine every side vector
+of the maximizing polygon. The proof uses the area enclosed by the normalized
+side directions. We compare the result with the area-normalized smallest-ear
+theorem of Gronchi and Longinetti and give consequences for unrestricted
+Heilbronn configurations with 13 and 15 points.
+\\ ( https://arxiv.org/abs/2611.33233 ,  26kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33253 (*cross-listing*)
+Date: Tue, 24 Nov 2026 16:31:25 GMT   (33kb)
+
+Title: The regular polygon maximizes the first positive Steklov eigenvalue
+  among simple polygons at fixed area
+Authors: Senping Luo and Bingbing Xie
+Categories: math.AP math-ph math.CO math.MP math.SP
+\\
+  For $N\ge5$ and every simple planar polygon $P$ with at most $N$ sides,
+$\sqrt{|P|}\,\sigma_1(P)\le\sqrt{|R_N|}\,\sigma_1(R_N)$, where $\sigma_1$ is
+the first positive Steklov eigenvalue and $R_N$ is a regular $N$-gon. Equality
+holds precisely for polygons similar to $R_N$. This answers Oudet's fixed-area
+open problem \cite{AIM} for all $N\ge5$.
+\\ ( https://arxiv.org/abs/2611.33253 ,  33kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33423 (*cross-listing*)
+Date: Tue, 24 Nov 2026 20:46:54 GMT   (42kb)
+
+Title: From random intersection to spatial graphs: a unified asymptotic
+  framework
+Authors: Alessandra Bianchi, Alberto De Nicol\`o, Riccardo Michielan
+Categories: math.PR math.CO
+Comments: 35 pages, 1 figure
+MSC-class: 05C80, 05C30, 60C05
+\\
+  Random intersection graphs and spatial random graphs provide different
+mechanisms for generating edges and clustering. We investigate their interplay
+through geometric random intersection graphs, where vertices are adjacent
+whenever they share a spatially located group. First, a Poisson decomposition
+by attachment sets yields exact subgraph probabilities and laws of large
+numbers for connected subgraph densities. It distinguishes triangles supported
+by a common group from those requiring three distinct groups. Second, explicit
+representations of global and average local clustering reveal their different
+dependence on model parameters and the role of shared groups in edge
+correlations. Finally, by varying the strength and spatial range of group
+memberships, we establish convergence to random connection, random geometric,
+random intersection, Erd\H{o}s--R\'enyi, and complete graphs. We characterize
+the corresponding clustering limits and show that clustering need not converge
+to that of the limiting graph, highlighting the distinction between spatially
+local convergence and global graph statistics.
+\\ ( https://arxiv.org/abs/2611.33423 ,  42kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33485 (*cross-listing*)
+Date: Tue, 24 Nov 2026 22:02:54 GMT   (12kb)
+
+Title: Fast Algorithms for Permanents of Permutationally-Dominant Matrices
+Authors: Ryan L. Mann
+Categories: cs.DS cs.CC cs.DM math.CO
+Comments: 9 pages, 0 figures
+\\
+  We establish a fast algorithm for approximating the permanent of
+permutationally-dominant matrices. In particular, we obtain a fully polynomial
+randomised approximation scheme whose runtime is quadratic in both the
+dimension of the matrix and the inverse of the approximation error. Our
+approach is based on a polymer model representation of the permanent and
+importance sampling of the logarithm of its partition function via the theory
+of heaps of pieces of Viennot.
+\\ ( https://arxiv.org/abs/2611.33485 ,  12kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33494 (*cross-listing*)
+Date: Tue, 24 Nov 2026 22:16:27 GMT   (151kb)
+
+Title: On the Cluster Duration Distribution of the Markovian Hawkes Process
+Authors: Andrew Daw and Amer Goel
+Categories: math.PR math.CO
+MSC-class: 60G55, 05A19
+\\
+  The duration of a Hawkes process cluster, meaning the time from first point
+to last point in an entirely endogenously generated progeny stream, has been
+stubbornly resistant to analysis; even the mean has not been known in closed
+form. Recently, uniformly random parking functions have been found to be hidden
+spines of these history-driven clusters, offering a probabilistic combinatorial
+structure within self-excitement that has opened new avenues for analysis.
+Here, we leverage and refine this decomposition to provide a closed-form
+expression for the mean cluster duration in the case of an exponential
+excitation kernel. Specifically, we reduce from uniformly random parking
+functions to non-uniform preference counts. This change of probabilistic
+combinatorial structure in the decomposition leads us to both a Borel-based
+identity and an explicit integral-based expression for the mean duration.
+\\ ( https://arxiv.org/abs/2611.33494 ,  151kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33631 (*cross-listing*)
+Date: Wed, 25 Nov 2026 02:00:23 GMT   (49kb,A)
+
+Title: Extension complexity is not additive under Cartesian products
+Authors: Minhao Liu
+Categories: cs.DM math.CO
+Comments: 22 pages, 3 figures, 1 table; verification code and data in ancillary
+  files
+MSC-class: 52B12 (Primary) 15A23, 90C05, 90C57 (Secondary)
+\\
+  We prove that the linear extension complexity of a Cartesian product of
+polytopes can be strictly smaller than the sum of the extension complexities of
+its factors. This disproves Conjecture 1.2 of Grande, Padrol and Sanyal. We
+construct a rational 24-dimensional polytope $P$ with 50 facets and 150
+vertices such that $P$ has extension complexity 40 and $P \times P$ has
+extension complexity exactly 79. We also prove that the saving can be
+arbitrarily large, even in a Cartesian square: for every $t$ there is a
+rational polytope $R_t$ whose square needs at least $t$ fewer inequalities than
+two separate copies of $R_t$. For two different factors, we construct a family
+whose product saves at least $\lceil 5n/27 \rceil$ inequalities while the two
+separate complexities sum to $O(n)$, so that the saving is a constant fraction
+of the total. The proofs rest on a transfer theorem: wedging over the omitted
+facets of a polytope turns a gap between the nonnegative ranks of partial slack
+matrices into a gap between extension complexities. The unbounded squares come
+from intersecting families of sets on successively larger alphabets. In the
+square the two copies of each coordinate share generators, while a counting
+lemma determines the exact cost of a single factor.
+\\ ( https://arxiv.org/abs/2611.33631 ,  49kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33804 (*cross-listing*)
+Date: Wed, 25 Nov 2026 05:34:29 GMT   (30kb)
+
+Title: Explicit covers and rigid obstructions for simplicial complexity: from
+  spheres to surfaces
+Authors: M. Perez, J. Flores
+Categories: math.AT cs.RO math.CO
+Comments: 22 pages, 6 tables, 1 algorithm. Code:
+  https://github.com/MiguelPerezI/chain-first-annealer ; certificates:
+  https://github.com/MiguelPerezI/simplicial-complexity-certificates (tag
+  arxiv-v1)
+MSC-class: 55M30 (Primary) 68W20, 68T40, 55U10, 90C27 (Secondary)
+\\
+  The strict simplicial complexity $SC_{\rm strict}(K)$, Gonz\'alez's
+simplicial complexity at subdivision level zero, is one less than the least
+number of contiguity domains covering the ordered product $K\times K$. We bound
+it from both sides. For upper bounds, every product of two vertex stars is a
+domain, which gives $SC_{\rm strict}(K)\le\rho(K)-1$ for an exactly computable
+set-cover number $\rho(K)$; the bound is sharp on every even-dimensional
+simplex boundary. A GPU annealer that evolves whole systems of contiguity
+chains finds three-domain covers of $\partial\Delta^3,\dots,\partial\Delta^7$
+and of the cube boundary. Seeded by star covers, it descends from $24$ to $5$
+domains on the icosahedron boundary, and an exact SAT completion of its stalled
+state gives $SC_{\rm strict}\le3$ there. For lower bounds, a subcomplex of
+$K\times K$ is rigid if its two projections are joined by no contiguity chain
+of any length; $k$ domains can cover $K\times K$ only if $k$ classes of facets
+avoid every rigid subcomplex, a finite SAT problem. Rigid subcomplexes arise
+from hollow triangles over essential empty triangles and, on complexes without
+dominated vertices, from the graph of every order-preserving simplicial
+self-map other than the identity. The resultingchain-length-free bounds give
+$SC_{\rm strict}(\partial\Delta^{n+1})=2>1=TC(S^n)$ for $n=3,5,7,9$, $SC_{\rm
+strict}=2>1$ for the five-vertex M\"obius band, $SC_{\rm strict}\ge3>2$ for the
+seven-vertex torus, and $4\le SC_{\rm strict}\le5$ and $4\le SC_{\rm
+strict}\le6$ for two triangulations of $\mathbb{RP}^2$. They also sort the
+annealer's stalls: on these two triangulations of $\mathbb{RP}^2$, the Klein
+bottle and $\partial\Delta^4$, almost every uncovered
+  facet closes a rigid subcomplex in every domain, while the icosahedron stall
+was a search failure.
+\\ ( https://arxiv.org/abs/2611.33804 ,  30kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33966 (*cross-listing*)
+Date: Wed, 25 Nov 2026 08:30:13 GMT   (378kb)
+
+Title: PatternMiner: Automated Mathematical Discovery Through LLM-Guided
+  Training and Interpretation of Small Models
+Authors: Michael Ruofan Zeng, Junaid Hasan, Xuanyu Yang, Emily Xia Meng, Henry
+  Kvinge
+Categories: cs.AI math.CO
+Comments: 46 pages. Code and experiment records are available at
+  https://github.com/uw-math-ai/PatternMiner. Comments welcome!
+MSC-class: 05-08
+ACM-class: I.2.6
+\\
+  There are several approaches to AI-driven mathematical discovery. One of
+these involves the use of large language models (LLMs) to resolve
+well-specified conjectures via text-based reasoning, while another uses narrow
+models and interpretability for more open-ended, human-in-the-loop exploration
+using object-based mathematical data. The latter is limited in its ability to
+move beyond simple empirical pattern detection while the former is not
+well-designed for direct, open-ended exploration of large mathematical
+datasets. In this paper we introduce PatternMiner, a system that combines these
+two paradigms. In PatternMiner, an LLM agent generates mathematical datasets
+based on an initial broad question, trains narrow machine learning models on
+them, uses interpretability techniques to extract patterns from these trained
+models, and uses these patterns to formulate conjectures. Once an initial
+conjecture has been formulated, PatternMiner instructs the agent to search for
+counterexamples using calls to mathematical software. If a set of
+counterexamples can be found, these are used as feedback for conjecture
+refinement or another round of training and interpretability. The conjecture
+progressively evolves through this iterative sequence with the agent allowed to
+try to prove it at any point. We describe the results of applying PatternMiner
+to five well-known positivity problems in algebraic combinatorics. PatternMiner
+proves several new theorems related to Schubert positivity and projection, a
+character-row evaluation formula, a restricted version of the Kazhdan--Lusztig
+combinatorial invariance conjecture, and Schur positivity for a family of
+immanant coefficients. We end by analyzing the most common routes to conjecture
+generation that are used by PatternMiner in our case studies as well as
+documenting the most common failure modes.
+\\ ( https://arxiv.org/abs/2611.33966 ,  378kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34114 (*cross-listing*)
+Date: Wed, 25 Nov 2026 10:17:13 GMT   (29kb)
+
+Title: Schwinger-Dyson recursion, Gr\"obner elimination and graph combinatorics
+Authors: Oleg Evnin
+Categories: math-ph hep-th math.CO math.MP
+\\
+  Schwinger-Dyson equations are a cornerstone of quantum field theory (QFT).
+Derived using integration by parts, they capture relations between correlators
+of different orders, forming an open, infinite-dimensional system. In
+zero-dimensional QFTs with polynomial actions, which is just a physical
+interpretation for multivariate Gaussian integrals with polynomial insertions,
+conventional Gr\"obner elimination can be used to express all higher-order
+correlators (moments) in terms of a fixed basis set. One consequence is a
+closed finite-dimensional system of differential equations for the coupling
+dependence of these `master' correlators.
+  An important application of zero-dimensional QFTs is in counting discrete
+geometric structures (as in simplicial approaches to quantum gravity). For the
+problem of counting labelled regular graphs, applying this Schwinger-Dyson
+closure results in a computational breakthrough relative to the existing
+state-of-the-art: for 9- and 10-regular graphs on $n$ vertices, a finite-depth,
+finite-width recursive formulation is obtained, making it possible to compute
+the total graph counts in $O(n)$ arithmetic operations.
+\\ ( https://arxiv.org/abs/2611.34114 ,  29kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34736 (*cross-listing*)
+Date: Wed, 25 Nov 2026 17:17:43 GMT   (14kb)
+
+Title: On the Density of Repeated Entries in Pascal's Triangle
+Authors: Amir Leshem and Eitan Sayag
+Categories: math.NT math.CO
+\\
+  Let $N(a)$ denote the number of occurrences of the integer $a>1$ in Pascal's
+triangle, and set ${\mathcal E}_H=\{a\geq3:N(a)>2H\}$, $A_H(x)=|{\mathcal
+E}_H\cap[1,x]|.$ For every fixed $K\geq2$ we prove the expansion
+$A_1(x)=\sum_{k=2}^{K}(k!x)^{1/k}+O_K\!\left(x^{1/(K+1)}\right).$
+  Consequently, the Dirichlet series ${D}_1(s)=\sum_{a\in{\mathcal E}_1}a^{-s}$
+extends meromorphically to $\Re s>0$, with simple poles precisely at $s=1/k$,
+$k\geq2$, of residue $(k!)^{1/k}/k$.
+  For every $H\geq2$, $x\ge 3$ and every $\varepsilon>0$, we prove $A_H(x)\le
+A_2(x)\leq\exp\left(\frac{2\log x}{(\log\log x)^{1/4}}\right)\ll_{\varepsilon}
+x^{\varepsilon}.$
+  Hence $D_H(s)=\sum_{a\in{\mathcal E}_H}a^{-s}$ is holomorphic for $\Re s>0$
+when $H\geq2$, and $\lambda({\mathcal E}_1)=1/2, \lambda({\mathcal
+E}_H)=0\quad(H\geq2).$
+  Here, for a set $S\subseteq {\mathbb N}$, its exponent of convergence is
+$\lambda(S)=\inf\left\{\sigma>0:
+  \sum_{n\in S}n^{-\sigma}<\infty\right\}.$ We also determine the
+logarithmic-order counting law for the classical Lind--Singmaster family of
+coefficients of multiplicity at least six.
+\\ ( https://arxiv.org/abs/2611.34736 ,  14kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34835 (*cross-listing*)
+Date: Wed, 25 Nov 2026 18:14:13 GMT   (29kb)
+
+Title: Full Structure Recovery of Linearized Reed-Solomon Codes
+Authors: Valentina Astore, Martino Borello, Alain Couvreur
+Categories: cs.CR cs.IT math.CO math.IT
+Comments: 32 pages
+\\
+  Linearized Reed-Solomon codes (LRS) are optimal sum-rank-metric codes that
+generalize both Reed-Solomon and Gabidulin codes, and benefit from excellent
+decoding capabilities, making them potentially interesting candidates for
+post-quantum code-based cryptography. Previous works have investigated the
+underlying geometric structure of LRS codes, identifying geometric invariants
+that distinguish them from random codes. Other works have proposed approaches
+to recovering the LRS structure from an arbitrary generator matrix, together
+with additional data. However, both the distinguishers and the recovery
+techniques proposed so far are either not fully general, or have a prohibitive
+computational complexity. In this paper, we propose a polynomial-time procedure
+for the full structure recovery of LRS codes from the sole knowledge of an
+arbitrary generator matrix. Our results show that, like their Hamming and rank
+metric counterparts, LRS codes cannot be used as they are for McEliece-like
+encryption. Our approach combines Overbeck-type attacks with suitable matrix
+manipulations and shortening techniques to recover the evaluation parameters
+across different ranges of code dimensions.
+\\ ( https://arxiv.org/abs/2611.34835 ,  29kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34308 (*cross-listing*)
+Date: Wed, 25 Nov 2026 13:00:20 GMT   (23kb)
+
+Title: Measurable equidecomposability and the Banach--Ruziewicz problem over
+  locally compact non-Archimedean valued fields
+Authors: Kamil Orzechowski
+Categories: math.NT math.DS math.FA math.GR
+Comments: 21 pages
+MSC-class: Primary 12J25, 28D15, Secondary 03E25, 20G30, 46S10
+\\
+  We prove a measurable analogue of the Banach--Tarski paradox over locally
+compact non-Archimedean valued fields. Let $\mathbb K$ be the completion of a
+number field at a non-Archimedean place (e.g., $\mathbb K=\mathbb Q_p$) and
+$n\ge 2$. Then any two bounded Haar measurable subsets of $\mathbb K^n$ with
+nonempty interior and equal Haar measure can be cut into finitely many Haar
+measurable pieces and rearranged into each other by elements of a certain
+countable group $\Gamma$ of affine isometries. We also show that the Haar
+measure is, up to a constant factor, the unique nonzero finitely additive
+$\Gamma$-invariant measure on the bounded Haar measurable subsets of $\mathbb
+K^n$, which solves a $p$-adic version of the Banach--Ruziewicz problem. Both
+results follow from the fact that the action of $\Gamma$ on $\mathbb K^n$ is
+expanding, a property closely related to the spectral gap. For $n=1$ and
+arbitrary characteristic, we obtain analogous results when the residue field is
+not prime, using a countable group of isometries that are not necessarily
+affine.
+\\ ( https://arxiv.org/abs/2611.34308 ,  23kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34528 (*cross-listing*)
+Date: Wed, 25 Nov 2026 15:14:47 GMT   (24kb)
+
+Title: On infinite torsion of abelian varieties over large algebraic fields of
+  positive characteristic
+Authors: Chun-Yin Hui and Zhengyu Zhou
+Categories: math.NT math.GR
+\\
+  Let $A$ be a non-zero abelian variety defined over a finitely generated field
+$F$. A conjecture of Geyer and Jarden [GJ78] asserts that for every $\sigma\in
+\mathrm{Gal}(F^{sep}/F)$ outside a set of Haar measure zero, there exist
+infinitely many primes $\ell$ such that the $\ell$-torsion subgroup of
+$A(F^{sep}(\sigma))$ is non-zero (or equivalently, the torsion subgroup of
+$A(F^{sep}(\sigma))$ is infinite), where $F^{sep}(\sigma)$ denotes the subfield
+of $F^{sep}$ fixed by $\sigma$. While this conjecture remains open when
+$\mathrm{Char}(F)>0$, we establish a new case under the assumptions of
+$\mathrm{End}(A)=\mathbb{Z}$ and the connectedness of the algebraic monodromy
+groups attached to $A/F$.
+\\ ( https://arxiv.org/abs/2611.34528 ,  24kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34787 (*cross-listing*)
+Date: Wed, 25 Nov 2026 17:42:49 GMT   (61kb)
+
+Title: On the Orthogonal Group of Quadratic Modules
+Authors: Hannes Kn\"otzele, Sven M\"oller
+Categories: math.NT math.GR math.QA
+Comments: 59 pages, LaTeX
+MSC-class: 11E08, 11E57, 20E45, 11E39, 18M20
+\\
+  We classify the conjugacy classes of isometries in the orthogonal group of
+regular quadratic modules over Artinian local rings with finite residue fields,
+provided that the characteristic is odd and coprime to the order of the
+isometry. (More generally, the same classification holds over Henselian local
+rings with finite residue fields, such as the ring of $p$-adic integers.) The
+main idea is to lift results over finite fields to local rings by using the
+Henselian property.
+  By applying these results to the residue class rings $\mathbb{Z}/(p^l)$, we
+also obtain a classification of the conjugacy classes of isometries of
+discriminant forms, under the condition that the order of the discriminant form
+is odd and coprime to the order of the isometry.
+\\ ( https://arxiv.org/abs/2611.34787 ,  61kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.33530 (*cross-listing*)
+Date: Tue, 24 Nov 2026 23:16:05 GMT   (30kb)
+
+Title: Stability in abstract classes via set theoretic techniques
+Authors: Jeremy Beard, Marcos Mazari-Armida
+Categories: math.LO math.CT math.RA
+Comments: 24 pages. Key words and phrases: Abstract Classes; Stability;
+  Abstract Elementary Classes of Modules; Independence Relations; Categories of
+  Models
+MSC-class: Primary: 03C45, 03C60. Secondary: 03C48, 16D90, 13L05
+\\
+  We prove that all abstract classes equipped with an independence relation
+satisfying a mild local character condition are stable. We obtain the result by
+using methods from model theory and set theory.
+  We have several applications in the context of abstract classes of modules.
+In particular, we prove that if $K$ is a class of $R$-modules closed under
+isomorphisms and pure submodules and $\lambda^{\operatorname{card}(R) +
+\aleph_0} = \lambda$, then $K$ equipped with pure embeddings is stable in
+$\lambda$.
+\\ ( https://arxiv.org/abs/2611.33530 ,  30kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.34664 (*cross-listing*)
+Date: Wed, 25 Nov 2026 16:35:00 GMT   (81kb)
+
+Title: The asymptotic spectrum of tensors is connected
+Authors: P\'eter Vrana and Jeroen Zuiddam
+Categories: cs.CC math.RT quant-ph
+\\
+  We prove path-connectedness of the asymptotic spectrum of complex tensors of
+every fixed order $k \geq 3$: every spectral point is connected by a path to
+every "one leg versus the rest" flattening rank. In particular, the asymptotic
+spectrum evaluated at any fixed tensor is a closed interval, answering a
+question of Strassen. This was previously known only on specific families of
+tensors (Strassen, FOCS 1986, Crelle 1987-1991; Wigderson and Zuiddam, Bull.
+AMS 2026) or for specific families of spectral points (Christandl, Vrana and
+Zuiddam, STOC 2018; Sakabe, Do\u{g}an and Walter, FOCS 2026; Alman, Li and
+Pratt, FOCS 2026).
+  To obtain our path-connectedness theorem we develop a general method for
+"interpolating" between spectral points, which applies to Strassen semirings
+that are appropriately decomposable (in the sense of an information-theoretic
+"method of types" on the semiring) and whose spectral points satisfy a cover
+property (inspired by slice rank). This covers tensors and asymptotic rank
+(with "types" given by decomposition into symmetric group irreps), as well as
+other objects and asymptotic problems, like graphs and Shannon capacity, where
+it matches the interpolation of Vrana (2019).
+  Using our interpolation methods we furthermore obtain new results and simpler
+proofs of previous results regarding the asymptotic spectrum of rectangular
+matrix multiplication, polynomial multiplication and non-crossing (laminar)
+quantum functionals.
+\\ ( https://arxiv.org/abs/2611.34664 ,  81kb)
+%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%
+------------------------------------------------------------------------------
+\\
+arXiv:2505.14812
+replaced with revised version Tue, 24 Nov 2026 19:42:13 GMT   (13kb)
+
+Title: A lower bound on levels with applications to Koszul complexes
+Authors: Antonia Kekkou
+Categories: math.AC
+Comments: 12 pages; minor revision. To appear in the Journal of Commutative
+  Algebra
+MSC-class: 13D09
+\\ ( https://arxiv.org/abs/2505.14812 ,  13kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2605.05237
+replaced with revised version Wed, 25 Nov 2026 07:32:51 GMT   (7kb)
+
+Title: The $i$-extended ideal-based cozero-divisor graph of a commutative ring
+Authors: Faranak Farshadifar
+Categories: math.AC
+\\ ( https://arxiv.org/abs/2605.05237 ,  7kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2607.09028
+replaced with revised version Tue, 24 Nov 2026 22:18:20 GMT   (10kb)
+
+Title: On $F$-thresholds of differential power filtrations
+Authors: W\'agner Badilla-C\'espedes
+Categories: math.AC math.AG
+Comments: Accepted in Communications in Algebra
+MSC-class: Primary 13A35, 13N10, 16S32, Secondary 14B05
+\\ ( https://arxiv.org/abs/2607.09028 ,  10kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.26813
+replaced with revised version Wed, 25 Nov 2026 04:57:49 GMT   (597kb)
+
+Title: Persistent Bass and Lyubeznik Numbers of Stanley Reisner Rings
+Authors: Kaiyue He, Faisal Suwayyid, Guo-Wei Wei
+Categories: math.AC
+MSC-class: 13D45, 13F55
+\\ ( https://arxiv.org/abs/2611.26813 ,  597kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2406.05674
+replaced with revised version Tue, 24 Nov 2026 21:18:32 GMT   (38kb)
+
+Title: Splitting of abelian varieties in motivic stable homotopy category
+Authors: Haoyang Liu
+Categories: math.AG math.AT
+DOI: 10.1016/j.jalgebra.2026.11.015
+\\ ( https://arxiv.org/abs/2406.05674 ,  38kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2406.11922
+replaced with revised version Tue, 24 Nov 2026 19:10:41 GMT   (35kb)
+
+Title: On the splitting of surfaces in motivic stable homotopy category
+Authors: Haoyang Liu
+Categories: math.AG math.AT
+\\ ( https://arxiv.org/abs/2406.11922 ,  35kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2410.09899
+replaced with revised version Wed, 25 Nov 2026 02:51:30 GMT   (39kb)
+
+Title: On the Hodge theory of toroidal embeddings and corresponding vanishings
+Authors: Chuanhao Wei
+Categories: math.AG
+Comments: 23pages with refined results
+MSC-class: 14C30, 14F17, 14M25
+\\ ( https://arxiv.org/abs/2410.09899 ,  39kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2410.12821
+replaced with revised version Tue, 24 Nov 2026 23:23:44 GMT   (75kb)
+
+Title: Uniform lower bound of arithmetic Hilbert--Samuel function of
+  hypersurfaces
+Authors: Chunhui Liu
+Categories: math.AG
+Comments: 70 pages
+\\ ( https://arxiv.org/abs/2410.12821 ,  75kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2508.13395
+replaced with revised version Tue, 24 Nov 2026 23:41:25 GMT   (1005kb)
+
+Title: Moduli of non-pure sheaves and contractions of Hilbert schemes
+Authors: Andres Fernandez Herrero, Svetlana Makarova
+Categories: math.AG
+Comments: 49 pages, accepted version
+MSC-class: 14D23 (Primary) 14D20, 14E05, 14F08 (Secondary)
+\\ ( https://arxiv.org/abs/2508.13395 ,  1005kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2509.12186
+replaced with revised version Wed, 25 Nov 2026 15:46:05 GMT   (43kb)
+
+Title: Algebraic cycles on some Fano varieties. Part I: Quartic double
+  fivefolds
+Authors: Pedro Montero, Iv\'an Rosas-Soto
+Categories: math.AG
+Comments: 32 pages. v4: Following the referees' suggestions, the original
+  article has been split into two parts. This preprint is Part I, and Part II
+  concerns Hodge structures of level one. Comments are very welcome!
+MSC-class: 14C25, 14F20, 14J45, 19E15
+\\ ( https://arxiv.org/abs/2509.12186 ,  43kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2510.20732
+replaced with revised version Wed, 25 Nov 2026 15:43:54 GMT   (42kb)
+
+Title: On Casagrande-Druel Fano varieties with Lefschetz defect 2
+Authors: Pier Roberto Pastorino
+Categories: math.AG
+Comments: 49 pages, to appear in Nagoya Mathematical Journal. The number of
+  Fano 4-folds that we classify is 145, not 147 as stated in the old version.
+  Moreover, minor mistakes in the computation of numerical invariants have been
+  corrected
+MSC-class: 14J45, 14J35, 14E30
+\\ ( https://arxiv.org/abs/2510.20732 ,  42kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2601.10895
+replaced with revised version Wed, 25 Nov 2026 15:27:51 GMT   (79kb)
+
+Title: Conics and rational points of bounded height on cubic surfaces
+Authors: Chunhui Liu
+Categories: math.AG math.NT
+Comments: 61 pages
+\\ ( https://arxiv.org/abs/2601.10895 ,  79kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2604.18054
+replaced with revised version Tue, 24 Nov 2026 23:20:51 GMT   (41kb)
+
+Title: Birational $\mathbb P^2$-bundle structures and toric 2-Fano manifolds
+Authors: Carolina Araujo, Roya Beheshti, Ana-Maria Castravet, Kelly Jabbusch,
+  Svetlana Makarova, Enrica Mazzon, Nivedita Viswanathan
+Categories: math.AG
+Comments: 33 pages, 1 table. Comments welcome
+MSC-class: 14J45, 14M25 (Primary) 14H10, 14E05 (Secondary)
+\\ ( https://arxiv.org/abs/2604.18054 ,  41kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2609.30242
+replaced with revised version Tue, 24 Nov 2026 23:41:32 GMT   (63kb)
+
+Title: A Peterson program for general Schubert varieties and mirror symmetry
+Authors: Changzheng Li, Konstanze Rietsch and Mingzhi Yang
+Categories: math.AG
+Comments: Minor editing and further examples added
+MSC-class: 14J33 (Primary), 14M15, 14N15, 14N35 (Secondary)
+\\ ( https://arxiv.org/abs/2609.30242 ,  63kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2610.16760
+replaced with revised version Wed, 25 Nov 2026 09:08:28 GMT   (20kb)
+
+Title: Galois coinvariants and fundamental groups of arithmetic schemes
+Authors: Benjamin Steklov
+Categories: math.AG math.NT
+Comments: 17 pages, introduction rewritten
+MSC-class: 14F35 (Primary) 14G40, 14F20 (Secondary)
+\\ ( https://arxiv.org/abs/2610.16760 ,  20kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2610.23024
+replaced with revised version Wed, 25 Nov 2026 04:33:08 GMT   (54kb)
+
+Title: The geometric exceptional set for Fano threefolds
+Authors: Runxuan Gao
+Categories: math.AG
+Comments: minor revision, 52 pages
+\\ ( https://arxiv.org/abs/2610.23024 ,  54kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2610.33971
+replaced with revised version Wed, 25 Nov 2026 02:14:35 GMT   (41kb)
+
+Title: Hodge--Deligne polynomials and $S_n$-representations on the cohomology
+  of $\overline{\mathcal M}_{2,n}$
+Authors: Young-Hoon Kiem
+Categories: math.AG
+Comments: 29 pages, Remark 4.3 about a related work is added
+\\ ( https://arxiv.org/abs/2610.33971 ,  41kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.14283
+replaced with revised version Tue, 24 Nov 2026 20:02:05 GMT   (74kb)
+
+Title: Virtual Two-Step Nilpotency of the Fundamental Groups of Special
+  Quasi-Projective Varieties
+Authors: Tianshu Jiang, Jiayu Li
+Categories: math.AG
+Comments: 56 pages
+MSC-class: 14F35 (Primary), 14E30, 20F18 (Secondary)
+\\ ( https://arxiv.org/abs/2611.14283 ,  74kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.24361
+replaced with revised version Wed, 25 Nov 2026 14:14:52 GMT   (18kb)
+
+Title: Generic vanishing and singularities of theta divisors
+Authors: Fanjun Meng and Mihnea Popa
+Categories: math.AG
+Comments: 15 pages; a few improvements, including the statement of Thm.D and
+  the results in \S10; comments still welcome
+MSC-class: 14K12, 14B05, 14F17
+\\ ( https://arxiv.org/abs/2611.24361 ,  18kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.27800
+replaced with revised version Wed, 25 Nov 2026 09:30:24 GMT   (0kb,I)
+
+Title: Incidence Correspondences and Chow Motives in the Symplectic (Z/2Z)4-K3
+  Locus
+Authors: Sixuan Gu
+Categories: math.AG
+Comments: Needs substantial edit before being readable
+MSC-class: Primary 14C15, Secondary 14C25, 14J28, 14D22, 14K99
+\\ ( https://arxiv.org/abs/2611.27800 ,  0kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.29033
+replaced with revised version Wed, 25 Nov 2026 12:55:23 GMT   (8kb)
+
+Title: Automorphism groups of Severi--Brauer varieties of odd prime degree over
+  $\mathbb{Q}$
+Authors: Raisa V. Serova, Anastasia V. Vikulova
+Categories: math.AG
+\\ ( https://arxiv.org/abs/2611.29033 ,  8kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.32354
+replaced with revised version Wed, 25 Nov 2026 07:53:29 GMT   (114kb)
+
+Title: Boundedness and Kawamata-Viehweg vanishing for threefolds of Fano type
+  in large characteristics
+Authors: Xintong Jiang
+Categories: math.AG
+Comments: Clarify the credit distributions in this version. 97 pages, comments
+  are welcome!
+\\ ( https://arxiv.org/abs/2611.32354 ,  114kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2012.06768
+replaced with revised version Wed, 25 Nov 2026 17:57:26 GMT   (22kb)
+
+Title: Playing through a noisy channel (and knowing it)
+Authors: Nicolas Capitelli and Melina Privitelli
+Categories: math.CO
+Comments: 21 pages
+MSC-class: 91A46 (Primary) 91A05, 91A60 (Secondary)
+\\ ( https://arxiv.org/abs/2012.06768 ,  22kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2408.01478
+replaced with revised version Wed, 25 Nov 2026 13:51:25 GMT   (6kb)
+
+Title: A very short proof of Sidorenko's inequality for counts of homomorphism
+  between graphs
+Authors: Lukas L\"uchtrath and Christian M\"onch
+Categories: math.CO math.PR
+Comments: 5 pages. v3: corrected minor mistake in statement and proof of
+  Corollary 2 as well as some typographical errors. Main theorem unchanged
+MSC-class: 05C35 (Primary) 60C05 (Secondary)
+Journal-ref: Bull. Aust. Math. Soc. 113(1) (2026), 10--14
+DOI: 10.1017/S000497272500019X
+\\ ( https://arxiv.org/abs/2408.01478 ,  6kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2412.09969
+replaced with revised version Tue, 24 Nov 2026 20:47:16 GMT   (34kb)
+
+Title: Infinite families of planar graphs of a given injective chromatic number
+Authors: Matias Daneels, Jan Goedgebeur and Jarne Renders
+Categories: math.CO cs.DM
+Comments: 15 pages
+MSC-class: 05C10, 05C15, 05C85, 68R10, 90C35
+\\ ( https://arxiv.org/abs/2412.09969 ,  34kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2511.15877
+replaced with revised version Tue, 24 Nov 2026 19:35:57 GMT   (53kb)
+
+Title: On fractional triangle decompositions of random graphs
+Authors: Ghaura Mahabaduge and Michael Simkin
+Categories: math.CO
+Comments: 36 pages, 9 figures
+MSC-class: 05C80
+\\ ( https://arxiv.org/abs/2511.15877 ,  53kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2511.20805
+replaced with revised version Wed, 25 Nov 2026 01:34:30 GMT   (517kb)
+
+Title: The $d$-gonal locus in the moduli space of tropical plane curves
+Authors: Desmond Leitz, Ralph Morrison, S{\o}ren Newman-Taylor, Vincent X. Wang
+Categories: math.CO math.AG
+Comments: 38 pages, 25 figures
+MSC-class: 14T05, 52B20, 14H10
+\\ ( https://arxiv.org/abs/2511.20805 ,  517kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2601.20216
+replaced with revised version Wed, 25 Nov 2026 00:09:30 GMT   (403kb)
+
+Title: An asymptotically tight upper bound for the domination number of the
+  $2$-token graph of path graphs
+Authors: E. Acosta Troncoso, J. Lea\~nos and L. M. Rivera
+Categories: math.CO
+Comments: 10 pages. 17 pages. Revised version with one additional section and
+  further details in the proof
+MSC-class: 05C69, 05C76
+Journal-ref: Bol. Soc. Mat. Mex. 32(152) (2026)
+DOI: 10.1007/s40590-026-00951-9
+\\ ( https://arxiv.org/abs/2601.20216 ,  403kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2602.16355
+replaced with revised version Wed, 25 Nov 2026 00:35:18 GMT   (58kb)
+
+Title: An assortment of problems in permutation patterns: unimodality,
+  equivalence, derangements, and sorting
+Authors: Vincent Vatter
+Categories: math.CO
+\\ ( https://arxiv.org/abs/2602.16355 ,  58kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2603.29622
+replaced with revised version Wed, 25 Nov 2026 11:52:22 GMT   (44kb)
+
+Title: Certified Return-Word Induction for a Perturbed Hofstadter Recursion:
+  Global well-definedness, local frequencies and nonautomaticity
+Authors: Marco Mantovanelli
+Categories: math.CO math.NT
+Comments: 40 pages, 3 figures. V4 corrects the bridge and epoch proofs and
+  establishes all four ordered source projections by simultaneous induction. It
+  gives the limiting frequency profile of 001100, with subsequential limits
+  filling [1/96, 1/48], and proves that the step word and Q mod 4 are
+  nonautomatic in every integer base k >= 2. Code and certificate at
+  https://doi.org/10.5281/zenodo.24441831
+MSC-class: Primary 11B37, 68Q45, Secondary 37B10, 03D25, 68Q60
+\\ ( https://arxiv.org/abs/2603.29622 ,  44kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2606.11763
+replaced with revised version Wed, 25 Nov 2026 02:51:54 GMT   (22kb)
+
+Title: Inherited conics in Andr\'e planes of odd order
+Authors: S.G. Barwick, Alice M.W. Hui and Wen-Ai Jackson
+Categories: math.CO
+MSC-class: 51E20
+\\ ( https://arxiv.org/abs/2606.11763 ,  22kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2608.30330
+replaced with revised version Wed, 25 Nov 2026 14:17:14 GMT   (36kb)
+
+Title: Vertex-transitive strongly regular graphs in the switching class of
+  doubly transitive two-graphs
+Authors: Robert F. Bailey, G\'abor P. Nagy, Valentino Smaldore
+Categories: math.CO math.GR
+MSC-class: 05E30 20B20
+\\ ( https://arxiv.org/abs/2608.30330 ,  36kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2609.02588
+replaced with revised version Wed, 25 Nov 2026 13:21:20 GMT   (113kb)
+
+Title: Ramsey-type results for Maker-Breaker games
+Authors: Alexander Allin, Juri Barkey, Dennis Clemens
+Categories: math.CO
+Comments: Revised argument in section 3, results unchanged. Minor changes in
+  section 5
+MSC-class: 05C57
+\\ ( https://arxiv.org/abs/2609.02588 ,  113kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2610.06435
+replaced with revised version Wed, 25 Nov 2026 17:21:59 GMT   (54kb)
+
+Title: Descartes' rule of signs for polynomial systems
+Authors: Fr\'ed\'eric Bihan
+Categories: math.CO math.AG
+Comments: 47 pages. v4: revised and reorganized version, with a new title
+  (previously "Descartes' rule of signs for arbitrary fewnomial systems"); the
+  more technical proofs are now gathered in an appendix
+MSC-class: 14P99, 12D10, 52C35, 52C40
+\\ ( https://arxiv.org/abs/2610.06435 ,  54kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2610.29808
+replaced with revised version Wed, 25 Nov 2026 12:55:49 GMT   (25kb,A)
+
+Title: Topological degree of sparse polynomial maps
+Authors: Fr\'ed\'eric Bihan
+Categories: math.CO math.AG
+Comments: 18 pages. v2: the paper has been split into two papers.The Gale dual
+  formula, the Descartes' rule of signs, the fewnomial bounds and the symmetry
+  results are now in a companion paper, "Descartes' rule of signs for the
+  topological degree". Title changed (previously "Topological degree of
+  fewnomial maps")
+MSC-class: 14P05, 14M25, 52C40, 55M25, 12D10
+\\ ( https://arxiv.org/abs/2610.29808 ,  25kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2610.32644
+replaced with revised version Wed, 25 Nov 2026 17:12:16 GMT   (14kb)
+
+Title: Off-diagonal Ramsey numbers of $3$-graphs
+Authors: Lior Gishboliner, Sepehr Hajebi, Xiangyu Li
+Categories: math.CO
+Comments: This version largely reverts to v1, with minor adjustments. It also
+  resolves, as an immediate consequence of the main result, a problem posed by
+  Bohman, Frieze and Mubayi in 2009. Version 2 is obsolete
+\\ ( https://arxiv.org/abs/2610.32644 ,  14kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2610.40321
+replaced with revised version Wed, 25 Nov 2026 17:32:44 GMT   (18kb,A)
+
+Title: Cycles and Symmetries of Non-Transitive Dice with Minimal and Uniform
+  Winning Advantages
+Authors: Terry Easlick
+Categories: math.CO
+Comments: 21 pages, added results that was meant to be a second preprint but
+  now combined into one for more cohesive presentation. 21 pages, 2 figures
+MSC-class: Primary 05C20, Secondary 05C38, 05C25, 05C60, 05C40, 05-08, 60C05,
+  91A60
+\\ ( https://arxiv.org/abs/2610.40321 ,  18kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.01509
+replaced with revised version Wed, 25 Nov 2026 15:53:54 GMT   (17kb)
+
+Title: A linear edge bound for k-quasi-planar graphs
+Authors: Ankan Sadhu
+Categories: math.CO cs.CG
+Comments: 12 pages, 6 figures. Superseded by the joint paper "Polynomial bounds
+  for quasiplanar graphs" (arXiv:2611.21416)
+MSC-class: 05C10 (Primary), 57K20 (Secondary)
+\\ ( https://arxiv.org/abs/2611.01509 ,  17kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.03515
+replaced with revised version Wed, 25 Nov 2026 10:29:58 GMT   (259kb)
+
+Title: The proof of the Harary--Hill conjecture: a detailed exposition and an
+  extension to rotation systems
+Authors: Gelasio Salazar
+Categories: math.CO
+Comments: In this revised version we update parts of the background section,
+  update and add some references, and correct some typos
+MSC-class: 05C10, 05C62
+\\ ( https://arxiv.org/abs/2611.03515 ,  259kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.09633
+replaced with revised version Wed, 25 Nov 2026 15:53:58 GMT   (43kb)
+
+Title: Polyhedral Geometry of Degree-Bounded Characteristic Imset Polytopes
+Authors: Jane Ivy Coons, Benjamin Hollering, and Niharika Chakrabarty Paul
+Categories: math.CO math.ST stat.TH
+MSC-class: 52B12, 52B05, 62H22, 05C20, 05B35, 90C05
+\\ ( https://arxiv.org/abs/2611.09633 ,  43kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.10985
+replaced with revised version Wed, 25 Nov 2026 12:50:09 GMT   (33kb)
+
+Title: On the connected zero forcing polynomial of finite trees
+Authors: Sanjay Mukherjee, Papi Ray
+Categories: math.CO
+\\ ( https://arxiv.org/abs/2611.10985 ,  33kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.13244
+replaced with revised version Wed, 25 Nov 2026 05:32:37 GMT   (21kb)
+
+Title: Stabilization of zero forcing numbers of finite quotients of periodic
+  graphs
+Authors: Young H. Kim, Youngsoo Kim and Byunghoon Lee
+Categories: math.CO
+Comments: 17 pages, 5 figures
+MSC-class: 05C57, 05C50, 05C25, 05C63, 05C76
+\\ ( https://arxiv.org/abs/2611.13244 ,  21kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.22656
+replaced with revised version Tue, 24 Nov 2026 23:50:50 GMT   (394kb)
+
+Title: Golomb rulers with real marks: the real and integer optima agree up to
+  ten marks
+Authors: Esther Notik
+Categories: math.CO
+Comments: 11 pages, 5 tables. v2: credits Erdos (1997; Erdos Problem 670) and
+  Cilleruelo and Ruzsa (2004) for earlier work on the extremal problem,
+  including essentially the lower bound of Theorem 3; note added on answers to
+  the open questions; other results unchanged. Programs, proof files and exact
+  checkers: https://doi.org/10.5281/zenodo.23843508
+MSC-class: 05B10 (Primary) 11B83, 90C57 (Secondary)
+\\ ( https://arxiv.org/abs/2611.22656 ,  394kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.24832
+replaced with revised version Wed, 25 Nov 2026 12:29:43 GMT   (22kb)
+
+Title: List packing for graphs with small arboricity
+Authors: Stijn Cambie, Wouter Cames van Batenburg, Xuding Zhu
+Categories: math.CO cs.DM
+Comments: 10 pages (of which 2 for the main proofs). v2: fixed typos
+\\ ( https://arxiv.org/abs/2611.24832 ,  22kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2510.24581
+replaced with revised version Wed, 25 Nov 2026 12:56:06 GMT   (44kb)
+
+Title: Rigidity and flexibility results for groups with a common cocompact
+  envelope
+Authors: Adrien Le Boudec
+Categories: math.GR
+Comments: v1: Preliminary version; posted on the arxiv in view of the author's
+  habilitation. A revised version will be posted later. v2: this is the
+  promised revised version. It incorporates comments from Yves Cornulier and
+  Gabriel Pallier, the bibliography takes into acount new developments, typos
+  and cross-ref numberings fixed, and includes a few other minor rewrites
+\\ ( https://arxiv.org/abs/2510.24581 ,  44kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2511.08320
+replaced with revised version Tue, 24 Nov 2026 18:37:04 GMT   (0kb,I)
+
+Title: On the Sum of Element Orders in Finite Abelian Groups
+Authors: Mohsen Amiri
+Categories: math.GR
+Comments: The author has identified a counterexample to the main result of this
+  paper. After careful examination, the counterexample has been verified to be
+  valid, showing that the main result is incorrect as stated. The author
+  therefore requests the withdrawal of this paper to prevent the dissemination
+  and further citation of an incorrect mathematical result
+\\ ( https://arxiv.org/abs/2511.08320 ,  0kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2512.00318
+replaced with revised version Tue, 24 Nov 2026 22:12:40 GMT   (1468kb)
+
+Title: A new class of affine $K(\pi,1)$ arrangements
+Authors: Katherine Goldman and Jingyin Huang
+Categories: math.GR math.CO math.GT math.MG
+Comments: Updated following referee report, including many new figures and
+  expanded exposition. To appear in Adv. Math
+MSC-class: 20F65 (Primary) 20F36, 32S22, 52C35 (Secondary)
+\\ ( https://arxiv.org/abs/2512.00318 ,  1468kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2607.25846
+replaced with revised version Wed, 25 Nov 2026 11:39:36 GMT   (15kb)
+
+Title: A Coarse-Geometric Interpretation of Holt's One-End Theorem
+Authors: Hussain AL-Rasheed
+Categories: math.GR math.FA math.MG
+\\ ( https://arxiv.org/abs/2607.25846 ,  15kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.28382
+replaced with revised version Wed, 25 Nov 2026 08:44:47 GMT   (10kb)
+
+Title: A unipotent witness: vanishing orders of word maps on SU(2) and lengths
+  in the lower central series
+Authors: Daniel Keren
+Categories: math.GR
+Comments: 7 pages, v2: example for k=4, references added, minor corrections
+MSC-class: 20F14, 20E05, 20F12
+\\ ( https://arxiv.org/abs/2611.28382 ,  10kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2510.19580
+replaced with revised version Wed, 25 Nov 2026 05:46:48 GMT   (101kb)
+
+Title: Mixed tori in contact surgery diagrams
+Authors: Austin Christian, Tanushree Shah
+Categories: math.GT math.SG
+Comments: v2: final version to appear in Nagoya Math. J
+MSC-class: 57K33
+\\ ( https://arxiv.org/abs/2510.19580 ,  101kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2606.18776
+replaced with revised version Wed, 25 Nov 2026 07:28:51 GMT   (19kb)
+
+Title: On the crossing number of knots and links on surfaces in 3-manifolds
+Authors: Tetsuya Ito
+Categories: math.GT
+Comments: 12 pages, 9 figures; v2 added results of branched surfaces and
+  three-page index; v3 the statement of main theorems are corrected -- for the
+  original statement to hold, it requires an additional property of diagrams
+\\ ( https://arxiv.org/abs/2606.18776 ,  19kb)
+------------------------------------------------------------------------------
+\\
+arXiv:1911.04552
+replaced with revised version Wed, 25 Nov 2026 15:45:13 GMT   (34kb)
+
+Title: New approaches to finite generation of cohomology rings
+Authors: Van C. Nguyen, Xingting Wang, and Sarah Witherspoon
+Categories: math.RA math.QA
+Comments: 30 pages; Theorem 5.5 is corrected in version 3, following the
+  corrigendum to the published version in J. Algebra
+MSC-class: 16E05, 16E40, 16T05, 16S35, 16S40
+\\ ( https://arxiv.org/abs/1911.04552 ,  34kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2511.09395
+replaced with revised version Wed, 25 Nov 2026 16:12:23 GMT   (29kb)
+
+Title: Structure of Vidinli Algebras: Simple Non-associative Lie- and
+  Jordan-Admissible Algebras
+Authors: Olcay Coskun, Alp Eden
+Categories: math.RA math-ph math.MP
+Comments: 23 pages. v3 is a substantially revised and shortened version of
+  arXiv:2511.09395v1 and supersedes both earlier versions. The categorical tool
+  of v1 was not correct (see A. Elduque and J. Randez-Ibanez, arXiv:2601.22839,
+  Section 3.2) and has been removed. The general theory of Vidinli algebras
+  over arbitrary fields is developed in that paper; here we treat the real case
+\\ ( https://arxiv.org/abs/2511.09395 ,  29kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.14551
+replaced with revised version Wed, 25 Nov 2026 12:22:21 GMT   (14kb)
+
+Title: A nonfinitely based additively idempotent semiring with finitely based
+  matrix semirings
+Authors: Jun Jiao and Miaomiao Ren
+Categories: math.RA math.GR
+\\ ( https://arxiv.org/abs/2611.14551 ,  14kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2607.08308
+replaced with revised version Wed, 25 Nov 2026 10:48:29 GMT   (251kb)
+
+Title: Representations of $p$-adic reductive groups
+Authors: David Renard
+Categories: math.RT
+Comments: Book, 292 pages, version 2
+MSC-class: 22E50, 20G25
+\\ ( https://arxiv.org/abs/2607.08308 ,  251kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2609.08781
+replaced with revised version Wed, 25 Nov 2026 14:12:41 GMT   (88kb)
+
+Title: Partial $F$-invariants and cluster categorifications
+Authors: Peigen Cao and Ryo Fujita and Kota Murakami
+Categories: math.RT math.CO math.QA math.RA
+Comments: 88 pages. Comments are welcome
+MSC-class: 13F60, 16G10, 18M05
+\\ ( https://arxiv.org/abs/2609.08781 ,  88kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2610.14872
+replaced with revised version Wed, 25 Nov 2026 07:20:08 GMT   (14kb)
+
+Title: Differential operator approach to the $\imath$Howe duality
+Authors: Qianqi Wang
+Categories: math.RT
+Comments: 16 pages
+MSC-class: 17B37
+\\ ( https://arxiv.org/abs/2610.14872 ,  14kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2610.40602
+replaced with revised version Tue, 24 Nov 2026 22:24:38 GMT   (56kb)
+
+Title: Integral permutation twisted cohomology: one auspicious twist is all you
+  need
+Authors: Juan Omar G\'omez and Sam K. Miller
+Categories: math.RT math.AG math.AT math.CT
+Comments: v2: Major update with stronger results. We show the Balmer spectrum
+  of the derived category of permutation modules over any commutative ring is
+  homeomorphic to the projectivization of a bigraded permutation twisted
+  cohomology ring. We also prove Noetherianity of the ring and a general
+  criterion for finite generation of twisted cohomology. 45 pages, comments
+  welcome
+MSC-class: 18G80, 18G90, 18M05, 20C10, 20C20
+\\ ( https://arxiv.org/abs/2610.40602 ,  56kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.18938
+replaced with revised version Tue, 24 Nov 2026 21:25:58 GMT   (151kb)
+
+Title: On two-dimensional affine Springer fibres
+Authors: G. Lusztig
+Categories: math.RT
+Comments: 21 pages
+\\ ( https://arxiv.org/abs/2611.18938 ,  151kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.32253
+replaced with revised version Wed, 25 Nov 2026 03:59:47 GMT   (112kb)
+
+Title: Hochschild operations and other invariants of stable equivalences of
+  Morita type
+Authors: Shengyong Pan
+Categories: math.RT math.CT
+\\ ( https://arxiv.org/abs/2611.32253 ,  112kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2609.07769
+replaced with revised version Wed, 25 Nov 2026 13:37:50 GMT   (31kb)
+
+Title: A Note on Binary Quadratic Systems and their relation to complexity
+  theory
+Authors: Gabriele Radici and Massimiliano Sala
+Categories: cs.IT cs.CC cs.CR math.AC math.AG math.IT
+\\ ( https://arxiv.org/abs/2609.07769 ,  31kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2308.00903
+replaced with revised version Wed, 25 Nov 2026 16:05:45 GMT   (33kb)
+
+Title: Transfer principles for Galois cohomology and Serre's conjecture II
+Authors: Diego Izquierdo, Giancarlo Lucchini Arteche
+Categories: math.NT math.AG math.KT
+Comments: 32 pages (final accepted version) + a 3-page appendix with a
+  corrigendum. There was a gap on Proposition 3.6 that is now fixed. All the
+  statements in the original paper are still correct
+MSC-class: 11E72, 12G05, 12G10, 14G05, 19D45, 20G10
+Journal-ref: Advances in Mathematics 480 (2025) 110532
+DOI: 10.1016/j.aim.2025.110532
+\\ ( https://arxiv.org/abs/2308.00903 ,  33kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2311.13572
+replaced with revised version Wed, 25 Nov 2026 13:37:08 GMT   (211kb)
+
+Title: Likelihood Geometry of Reflexive Polytopes
+Authors: Carlos Am\'endola, Janike Oldekop
+Categories: math.ST math.AG math.CO stat.TH
+Comments: 31 pages, 6 figures, 5 tables
+MSC-class: 62R01, 62F10, 52B12, 52B20, 14M25
+Journal-ref: Alg. Stat. 15 (2024) 113-143
+DOI: 10.2140/astat.2024.15.113
+\\ ( https://arxiv.org/abs/2311.13572 ,  211kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2504.03969
+replaced with revised version Wed, 25 Nov 2026 13:37:26 GMT   (49kb)
+
+Title: On the Hermitian K-theory of Grassmannians
+Authors: Sunny Sood, Chunkai Xu
+Categories: math.KT math.AG
+Comments: 32 pages, with an appendix by Marco Schlichting. Final version, to
+  appear in IMRN
+MSC-class: 14M15, 19G38
+DOI: 10.1093/imrn/rnag306
+\\ ( https://arxiv.org/abs/2504.03969 ,  49kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2608.29836
+replaced with revised version Wed, 25 Nov 2026 11:41:14 GMT   (52kb)
+
+Title: The arithmetic of critical values II: critical elliptic curves
+Authors: Francesco Naccarato
+Categories: math.NT math.AG
+Comments: Corrected minor mistakes and added references, submitted version. 41
+  pages, comments welcome!
+MSC-class: 11G05, 14H40 (Primary) 11G07, 14G05, 14H30 (Secondary)
+\\ ( https://arxiv.org/abs/2608.29836 ,  52kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.28178
+replaced with revised version Wed, 25 Nov 2026 05:55:06 GMT   (0kb,I)
+
+Title: The Tate Conjecture in Positive Characteristic
+Authors: Yunhao Sun
+Categories: math.NT math.AG
+Comments: The Lemma 3.10 is ridiculous
+\\ ( https://arxiv.org/abs/2611.28178 ,  0kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.30682
+replaced with revised version Wed, 25 Nov 2026 07:58:34 GMT   (77kb)
+
+Title: Arithmetic Winding Curves in $\mathbb{F}_1$ Geometry
+Authors: SeungJu Lee
+Categories: math.NT math.AG
+Comments: 56 pages, v2: Corrected the closed-range argument in the proof of
+  Proposition 10.3. Results unchanged
+MSC-class: 14A23 (Primary), 11R56, 55P42, 14G40, 11R42 (Secondary)
+\\ ( https://arxiv.org/abs/2611.30682 ,  77kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2209.01099
+replaced with revised version Tue, 24 Nov 2026 19:57:37 GMT   (341kb)
+
+Title: Marked Persistent Homology: Circuits and Bordisms
+Authors: \.Ismail G\"uzel and Atabey Kaygun
+Categories: math.AT math.CO math.KT
+Comments: 14 pages, 3 figures
+MSC-class: 55N31, 05B35, 55N22, 57R90
+\\ ( https://arxiv.org/abs/2209.01099 ,  341kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2305.14138
+replaced with revised version Wed, 25 Nov 2026 06:22:08 GMT   (37kb)
+
+Title: P{\l}onka bi-magmas and the set-theoretic Yang--Baxter equation
+Authors: A.L. Agore, A. Chirvasitu and G. Militaru
+Categories: math.QA math.CO math.CT
+Comments: v5 constitutes the first part of a series of papers into which v2
+  will be divided, with any subsequent parts to be posted as separate papers;
+  minor changes from v4; 33 pages; to appear in International Journal of
+  Mathematics
+MSC-class: 17B38, 05A18, 08A30, 08A35, 08A62, 08B25, 18A40, 18A30
+\\ ( https://arxiv.org/abs/2305.14138 ,  37kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2608.02873
+replaced with revised version Wed, 25 Nov 2026 13:24:35 GMT   (69kb)
+
+Title: Product sets in sets of returns and positivity of symmetric ergodic
+  averages
+Authors: Vitaly Bergelson and Sa\'ul Rodr\'iguez-Mart\'in
+Categories: math.DS math.CO math.GR
+Comments: We added some corollaries of our results that follow from results in
+  recent preprints
+MSC-class: 37A15 (Primary) 43A07 (Secondary)
+\\ ( https://arxiv.org/abs/2608.02873 ,  69kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2608.13592
+replaced with revised version Tue, 24 Nov 2026 21:04:41 GMT   (122kb)
+
+Title: Origametry and antagonistic heptagon graphs: the braced {35,1} and the
+  complete {21,2}
+Authors: Haroldo Costa Silva Filho, Edward Pegg Jr
+Categories: math.MG math.CO
+Comments: 13 pages, 8 figures. v3: coordinate field of {21,2} corrected to
+  Q(cos pi/42) (degree 12, minimal over all placements); {21,2} identified with
+  Haugland's H21 and the seed of the Heule-Przybocki 449-vertex graph; E. Pegg
+  Jr. added as co-author. v2: braced heptagon {35,1} proved
+  origami-constructible; the primes 103, 587 are the generic realization count,
+  not the field degree
+MSC-class: 52C25, 05C62, 12F10, 51M15, 68W30
+\\ ( https://arxiv.org/abs/2608.13592 ,  122kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.03578
+replaced with revised version Wed, 25 Nov 2026 00:06:50 GMT   (32kb)
+
+Title: Uniform Sampling of Linear Codes with Prescribed Hull Dimension
+Authors: Keita Ishizuka
+Categories: cs.IT math.CO math.IT
+Comments: 38 pages. v2: adds Appendix A with self-contained proofs of the
+  results on the pseudo-symplectic group and its orbits; cites the
+  implementation (Zenodo, doi:10.5281/zenodo.24517642)
+\\ ( https://arxiv.org/abs/2611.03578 ,  32kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.26721 (*cross-listing*)
+replaced with revised version Wed, 25 Nov 2026 17:12:34 GMT   (13kb)
+
+Title: Littlestone Dimension and Its Dual
+Authors: Pooya Hatami, Chavdar Lalov
+Categories: cs.LO math.CO math.LO
+Comments: 10 pages, 2 figures, main theorem bound improved
+\\ ( https://arxiv.org/abs/2611.26721 ,  13kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.27300 (*cross-listing*)
+replaced with revised version Wed, 25 Nov 2026 07:52:09 GMT   (50kb)
+
+Title: Symplectic Matroids, Stabilizer Codes, and Quantum Secret-Sharing
+Authors: Sayantan Ganguly
+Categories: quant-ph math.CO
+MSC-class: 81P73 (Primary) 05B35, 94A62, 94B05, 81P94 (Secondary)
+\\ ( https://arxiv.org/abs/2611.27300 ,  50kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2610.17389
+replaced with revised version Tue, 24 Nov 2026 21:15:15 GMT   (21kb)
+
+Title: A characterization of central extensions relative to n-nilpotent objects
+Authors: Marino Gran, James R. A. Gray and Vito Volpe
+Categories: math.CT math.GR math.RA
+Comments: 23 pages. Section 6 has been added: it contains some new results
+  concerning the Higgins commutator
+MSC-class: 18E13, 18G50, 20F18, 18D40. 18A40
+\\ ( https://arxiv.org/abs/2610.17389 ,  21kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2509.13120 (*cross-listing*)
+replaced with revised version Tue, 24 Nov 2026 20:14:09 GMT   (3341kb)
+
+Title: An elementary proof that linking problems are hard
+Authors: Shannon Cheng, Anna Chlopecki, Saarah Nazar and Eric Samperton
+Categories: cs.CC cs.CG math.GT
+Comments: V2 has many more figures and expanded exposition. See URL on page 9
+  for accompanying web app. Many thanks to Martin Tancer and Yo'av Rieck. To
+  appear in Involve - a journal of mathematics
+\\ ( https://arxiv.org/abs/2509.13120 ,  3341kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.14503
+replaced with revised version Wed, 25 Nov 2026 18:53:52 GMT   (196kb)
+
+Title: $G_2'$-Slodowy Slices II: Anosov Representations
+Authors: Colin Davalo, Parker Evans
+Categories: math.DG math.GT
+Comments: 55 pages, 8 figures, 1 table. No AI proof assistance. Expositional
+  improvements to the introduction from v1
+MSC-class: 22E40, 57N16
+\\ ( https://arxiv.org/abs/2611.14503 ,  196kb)
+------------------------------------------------------------------------------
+\\
+arXiv:2611.18328
+replaced with revised version Wed, 25 Nov 2026 16:39:46 GMT   (51kb)
+
+Title: Matrix ultraproducts have trivial fundamental group
+Authors: Hiroshi Ando and Isaac Goldbring
+Categories: math.OA math.LO math.RT
+Comments: 50 pages; version 2; errors corrected and more consequences of the
+  main results spelled out; comments welcome!
+\\ ( https://arxiv.org/abs/2611.18328 ,  51kb)
+%%%---%%%---%%%---%%%---%%%---%%%---%%%---%%%---%%%---%%%---%%%---%%%---%%%---
+For general information on the new math archive (partitioned by
+keyword subject classification), see http://arxiv.org/new/math.html
+For subscribe options to combined math archives,
+e-mail To: math@arxiv.org, Subject: subscribe

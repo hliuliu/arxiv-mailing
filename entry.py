@@ -57,6 +57,11 @@ class Entry(object):
 	@property
 	def date(self):
 		return self._date
+
+	@property
+	def is_cross_listed(self):
+		return self._is_cross_listed
+	
 	
 	
 
@@ -81,6 +86,7 @@ class Entry(object):
 		self._arxiv_id = None
 		self._date = None
 		self._is_replaced = False
+		self._is_cross_listed = False
 		commentlines = []
 		readingcomment = False
 		for line in self._preamble:
@@ -104,7 +110,12 @@ class Entry(object):
 				if key=='categories':
 					self._category_list = self._parse_categories(value)
 				if key=='arxiv' and self._arxiv_id is None:
-					# TODO: handle cross-listing
+					# handle cross-listings
+					m = re.search(r'^(.*?)\s*\(\*(.*)\*\)$',value.strip())
+					if m:
+						value = m.group(1)
+						if m.group(2)=='cross-listing':
+							self._is_cross_listed = True
 					self._arxiv_id = value
 				if key=='date':
 					self._date = value

@@ -61,6 +61,11 @@ class Entry(object):
 	@property
 	def is_cross_listed(self):
 		return self._is_cross_listed
+
+	@property
+	def is_replaced(self):
+		return self._is_replaced
+	
 	
 	
 	
@@ -97,6 +102,13 @@ class Entry(object):
 					continue
 				else:
 					readingcomment = False
+			if line.strip().startswith('replaced'):
+				self._is_replaced = True
+				m = re.search(r'^replaced\s+with\s+revised\s+version\s+(.*)\s+\(.*\)\s*$', line)
+				if m:
+					self._date = m.group(1).strip()
+					self._date = datetime.strptime(self._date.strip(), '%a, %d %b %Y %H:%M:%S %Z')
+				continue
 			if ':' in line:
 				key, value = re.split(r':\s*', line, maxsplit=1)
 				key = key.strip().lower()
@@ -121,7 +133,6 @@ class Entry(object):
 					self._date = value
 					self._date = re.search(r'^(.*)\(.*\).*$', self._date).group(1)
 					self._date = datetime.strptime(self._date.strip(), '%a, %d %b %Y %H:%M:%S %Z')
-					# TODO: handle date for replaced (resubmitted) articles
 		self._comment = ' '.join(commentlines)
 		
 

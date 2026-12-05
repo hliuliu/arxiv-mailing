@@ -77,8 +77,13 @@ class Entry(object):
 
 	@staticmethod
 	def _parse_authors(authors):
-		#TODO
-		return authors # do nothing for now
+		#TODO: create an author class and use it
+		author_list = []
+		for token in authors.split(','):
+			token = token.strip()
+			for person in token.split(' and '):
+				author_list.append(person.strip())
+		return author_list 
 
 	@staticmethod
 	def _parse_categories(categories):

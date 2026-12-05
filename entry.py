@@ -20,6 +20,7 @@ class Entry(object):
 			else:
 				raise Error('Invalid Content Format')
 			self._preamble = self._partitioned_content[1]
+			self._preamble =self._aggregate_lines(self._preamble)
 			self._parse_preamble()
 			if len(self._partitioned_content)>3:
 				self._abstract = ' '.join(self._partitioned_content[3])
@@ -82,6 +83,11 @@ class Entry(object):
 		for token in authors.split(','):
 			token = token.strip()
 			for person in token.split(' and '):
+				person = person.strip()
+				if person.startswith('and '):
+					person = person[4:]
+				if person.endswith(' and'):
+					person = person[:-4]
 				author_list.append(person.strip())
 		return author_list 
 
@@ -89,6 +95,18 @@ class Entry(object):
 	def _parse_categories(categories):
 		#TODO
 		return categories # do nothing for now
+
+	@staticmethod
+	def _aggregate_lines(lines):
+		agglines = []
+		for L in lines:
+			if re.search(r'^\s+(.*)$', L) and agglines:
+				agglines[-1]+=' '+L.strip()
+			else:
+				agglines.append(L.strip())
+		return agglines
+
+
 
 	def _parse_preamble(self):
 		self._title = None

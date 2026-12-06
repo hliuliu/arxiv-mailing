@@ -3,6 +3,7 @@
 
 import re
 from datetime import datetime
+import author as _author
 
 
 class Entry(object):
@@ -66,6 +67,10 @@ class Entry(object):
 	@property
 	def is_replaced(self):
 		return self._is_replaced
+
+
+	def authors(self):
+		return self._author_list
 	
 	
 	
@@ -89,7 +94,7 @@ class Entry(object):
 				if person.endswith(' and'):
 					person = person[:-4]
 				author_list.append(person.strip())
-		return author_list 
+		return _author.AuthorList(author_list) 
 
 	@staticmethod
 	def _parse_categories(categories):
@@ -142,6 +147,11 @@ class Entry(object):
 					commentlines.append(value.strip())
 				if key=='authors':
 					self._author_list = self._parse_authors(value)
+					for a in self._author_list:
+						try:
+							a.add_publication(self)
+						except:
+							pass
 				if key=='categories':
 					self._category_list = self._parse_categories(value)
 				if key=='arxiv' and self._arxiv_id is None:

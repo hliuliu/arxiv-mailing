@@ -51,6 +51,10 @@ class AuthorList(object):
 
 	_transform_to_author = lambda a : a if isinstance(a, Author) else Author(a)
 
+	@staticmethod
+	def all_existing_authors():
+		return AuthorList(list(Author._instances.values()))
+
 	def __init__(self, authors):
 		self._authors = list(map(AuthorList._transform_to_author,authors))
 		
@@ -70,6 +74,10 @@ class AuthorList(object):
 		# combined publications of all authors in the list
 		for pub in self._combined_publications.values():
 			yield pub
+
+
+	def search(self, substr, case_sensitive=False):
+		return AuthorList([a for a in self._authors if ((substr in a.fullname) if case_sensitive else (substr.lower() in a.fullname.lower()) )])
 
 
 

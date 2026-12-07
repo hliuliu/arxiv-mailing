@@ -9,6 +9,18 @@ from datetime import datetime
 _get_preprints_filename = lambda dt: os.path.join('preprints', f'{dt.month}-{dt.day}-{dt.year}')
 
 
+def existing_dates():
+	fnames = os.listdir('preprints')
+	dts = []
+	for f in fnames:
+		m = re.search(r'^(\d+)-(\d+)-(\d+)$', f)
+		if m:
+			m,d,y = map(int,m.groups())
+			dts.append(datetime(y,m,d))
+	dts.sort(reverse=True) # sort by most recent first
+	return dts
+
+
 class Parser(object):
 
 	def __init__(self):

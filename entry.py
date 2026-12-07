@@ -102,6 +102,11 @@ class Entry(object):
 		return categories # do nothing for now
 
 	@staticmethod
+	def _parse_MSC_classes(MSC_classes):
+		#TODO
+		return MSC_classes # do nothing for now
+
+	@staticmethod
 	def _aggregate_lines(lines):
 		agglines = []
 		for L in lines:
@@ -120,6 +125,7 @@ class Entry(object):
 		self._date = None
 		self._is_replaced = False
 		self._is_cross_listed = False
+		self._MSC_classes = None
 		commentlines = []
 		readingcomment = False
 		for line in self._preamble:
@@ -166,6 +172,8 @@ class Entry(object):
 					self._date = value
 					self._date = re.search(r'^(.*)\(.*\).*$', self._date).group(1)
 					self._date = datetime.strptime(self._date.strip(), '%a, %d %b %Y %H:%M:%S %Z')
+				if key=='msc-class':
+					self._MSC_classes = self._parse_MSC_classes(value.strip())
 		self._comment = ' '.join(commentlines)
 		
 

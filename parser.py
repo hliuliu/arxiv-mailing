@@ -37,6 +37,17 @@ class Parser(object):
 			self._content.extend(f.readlines())
 
 
+	def feed_all(self):
+		for dt in existing_dates():
+			self.feed(dt=dt)
+
+
+	def feed_most_recent(self):
+		for dt in existing_dates():
+			self.feed(dt=dt)
+			break
+
+
 	def feed(self, day=None, month=None, year=None, dt=None):
 		'''
 		dt: datetime instance

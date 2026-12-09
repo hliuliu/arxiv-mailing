@@ -32,6 +32,9 @@ class Entry(object):
 
 
 	def __str__(self):
+		return f'{self._arxiv_id}: {self.title}'
+
+	def arxiv_output(self):
 		return '\n'.join(self._raw_content)
 
 

@@ -120,6 +120,21 @@ class Entry(object):
 		return agglines
 
 
+	def to_markdown(self, save=True, filename=None):
+		# TODO
+		output = f"""
+## {self.title}
+"""
+		if save:
+			if filename is None:
+				filename = f'{self.arxiv_id}.md'
+			with open(filename, 'w') as f:
+				f.write(output)
+				f.write('\n')
+		return output
+
+
+
 
 	def _parse_preamble(self):
 		self._title = None

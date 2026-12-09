@@ -124,6 +124,8 @@ class Entry(object):
 		# TODO
 		output = f"""
 ## {self.title}
+
+{self.abstract}
 """
 		if save:
 			if filename is None:

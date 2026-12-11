@@ -76,7 +76,9 @@ class Entry(object):
 		return self._author_list
 	
 	
-	
+	@property
+	def category_list(self):
+		return list(self._category_list)
 	
 
 	def filesize(self, include_units=False):
@@ -102,7 +104,7 @@ class Entry(object):
 	@staticmethod
 	def _parse_categories(categories):
 		#TODO
-		return categories # do nothing for now
+		return categories.split() # do nothing for now
 
 	@staticmethod
 	def _parse_MSC_classes(MSC_classes):
@@ -124,11 +126,11 @@ class Entry(object):
 		# TODO
 		output = f"""
 ## {self.title}
-#### arXiv:{self.arxiv_id}
+#### arXiv:[{self.arxiv_id}]({self.link}) 
 
 ###### Authors: {', '.join(map(str,self.authors()))}
 
-**Categories:** math.AC
+**Categories:** {' '.join(map(str,self._category_list))}
 
 {self.abstract}
 """

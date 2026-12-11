@@ -124,6 +124,11 @@ class Entry(object):
 		# TODO
 		output = f"""
 ## {self.title}
+#### arXiv:{self.arxiv_id}
+
+###### Authors: {', '.join(map(str,self.authors()))}
+
+**Categories:** math.AC
 
 {self.abstract}
 """

@@ -131,7 +131,7 @@ class Entry(object):
 
 **Categories:** {' '.join(map(str,self._category_list))}
 
-{self.abstract}
+{(lambda x: '' if x is None else x)(self.abstract)}
 """
 		if save:
 			if filename is None:
@@ -212,7 +212,7 @@ class Entry(object):
 		self._partitioned_content = []
 		block = []
 		for line in self._raw_content:
-			if re.search(r'^\\', line):
+			if re.search(r'^\\\\', line):
 				if block: 
 					self._partitioned_content.append(block)
 				block = []

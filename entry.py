@@ -123,7 +123,6 @@ class Entry(object):
 
 
 	def to_markdown(self, save=True, filename=None, directory=None):
-		# TODO
 		output = f"""
 ## {self.title}
 #### arXiv:[{self.arxiv_id}]({self.link}) 
@@ -139,7 +138,9 @@ class Entry(object):
 				filename = f'{self.arxiv_id}.md'
 			if directory is None:
 				directory = os.curdir
-			with open(os.path.join(directory, filename), 'w') as f:
+			filename = os.path.join(directory, filename)
+			os.makedirs(os.path.split(filename)[0], exist_ok=True)
+			with open(filename, 'w') as f:
 				f.write(output)
 				f.write('\n')
 		return output

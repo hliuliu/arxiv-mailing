@@ -1,7 +1,7 @@
 
 
 
-import re
+import re,os
 from datetime import datetime
 import author as _author
 
@@ -120,7 +120,7 @@ class Entry(object):
 		return agglines
 
 
-	def to_markdown(self, save=True, filename=None):
+	def to_markdown(self, save=True, filename=None, directory=None):
 		# TODO
 		output = f"""
 ## {self.title}
@@ -135,7 +135,9 @@ class Entry(object):
 		if save:
 			if filename is None:
 				filename = f'{self.arxiv_id}.md'
-			with open(filename, 'w') as f:
+			if directory is None:
+				directory = os.curdir
+			with open(os.path.join(directory, filename), 'w') as f:
 				f.write(output)
 				f.write('\n')
 		return output

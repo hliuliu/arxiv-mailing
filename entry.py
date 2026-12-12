@@ -4,6 +4,7 @@
 import re,os
 from datetime import datetime
 import author as _author
+import categories as _cat
 
 
 class Entry(object):
@@ -103,8 +104,7 @@ class Entry(object):
 
 	@staticmethod
 	def _parse_categories(categories):
-		#TODO
-		return categories.split() # do nothing for now
+		return list(map(lambda args: _cat.Category(*(args.split('.'))), categories.split())) # do nothing for now
 
 	@staticmethod
 	def _parse_MSC_classes(MSC_classes):
@@ -129,7 +129,7 @@ class Entry(object):
 
 ###### Authors: {', '.join(map(str,self.authors()))}
 
-**Categories:** {' '.join(map(str,self._category_list))}
+**Categories:** {' '.join(map((lambda c: c.category_id()),self._category_list))}
 
 {(lambda x: '' if x is None else x)(self.abstract)}
 """

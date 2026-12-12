@@ -32,6 +32,8 @@ class Category(object):
 	def category_id(self, incl_subject=True):
 		return f'{self._subject}.{self._cat_id}' if incl_subject else self._cat_id
 
+	def __repr__(self):
+		return f'{type(self).__name__}({repr(self.subject)},{repr(self.category_id(False))})'
 
 	@property
 	def name(self):
@@ -45,12 +47,28 @@ class Category(object):
 class math(object):
 	_mk_category = lambda cid, cname=None, desc=None: Category('math', cid, cname, desc)
 	_metadata = dict(
-		AG = dict(cname = None, desc = None),
-		CO = dict(cname = 'Combinatorics', desc = None)
+		AG = dict(
+			cname = None, 
+			desc = None
+		),
+		CO = dict(
+			cname = 'Combinatorics', 
+			desc = None
+		),
+		GR = dict(
+			cname = None, 
+			desc = None
+		),
+		RA = dict(
+			cname = None, 
+			desc = None
+		),
+		RT = dict(
+			cname = None, 
+			desc = None
+		),
 	)
-	# AG = math._mk_category('AG')
-	# CO = Category('math', 'CO', 'Combinatorics')
-
+	
 	
 		
 for key, value in math._metadata.items():

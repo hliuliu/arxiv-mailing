@@ -39,6 +39,12 @@ class Category(object):
 	def name(self):
 		return self._cat_name
 
+	@staticmethod
+	def existing_categories():
+		return list(Category._instances.values())
+
+
+
 	def __str__(self):
 		return f"{self.category_id()}{f' ({self.name})' if self.name is not None else ''}: {'[no description]' if self.description is None else self.description}"
 	
@@ -56,6 +62,10 @@ class math(object):
 			desc = None
 		),
 		GR = dict(
+			cname = None, 
+			desc = None
+		),
+		NT = dict(
 			cname = None, 
 			desc = None
 		),

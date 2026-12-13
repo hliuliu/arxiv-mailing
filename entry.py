@@ -129,7 +129,8 @@ class Entry(object):
 
 ###### Authors: {', '.join(map(str,self.authors()))}
 
-**Categories:** {' '.join(map((lambda c: c.category_id() if c.name is None else c.name),self._category_list))}
+**Categories:** {
+'\n* '.join(map((lambda c: c.category_id() if c.name is None else f'{c.category_id()} ({c.name})'),self._category_list))}
 
 {(lambda x: '' if x is None else x)(self.abstract)}
 """

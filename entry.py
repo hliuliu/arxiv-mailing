@@ -129,6 +129,8 @@ class Entry(object):
 
 ###### Authors: {', '.join(map(str,self.authors()))}
 
+###### Date: {datetime.strftime(self.date, '%a, %d %b %Y %H:%M:%S')}
+
 **Categories:** 
 * {'\n* '.join(map((lambda c: c.category_id() if c.name is None else f'{c.category_id()} ({c.name})'),self._category_list))}
 

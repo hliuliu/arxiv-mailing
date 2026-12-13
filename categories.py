@@ -48,7 +48,7 @@ class math(object):
 	_mk_category = lambda cid, cname=None, desc=None: Category('math', cid, cname, desc)
 	_metadata = dict(
 		AG = dict(
-			cname = None, 
+			cname = 'Algebraic Geometry', 
 			desc = None
 		),
 		CO = dict(

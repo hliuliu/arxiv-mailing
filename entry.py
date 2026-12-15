@@ -134,7 +134,10 @@ class Entry(object):
 **Categories:** 
 * {'\n* '.join(map((lambda c: c.category_id() if c.name is None else f'{c.category_id()} ({c.name})'),self._category_list))}
 
+<details>
+<summary>Abstract</summary>
 {(lambda x: '' if x is None else x)(self.abstract)}
+</details>
 """
 		if save:
 			if filename is None:

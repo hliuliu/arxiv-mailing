@@ -46,6 +46,7 @@ class Parser(object):
 		for dt in existing_dates():
 			self.feed(dt=dt)
 			break
+		return dt
 
 
 	def feed(self, day=None, month=None, year=None, dt=None):

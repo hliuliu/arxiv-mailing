@@ -6,8 +6,8 @@ import os
 
 
 p = Parser()
-p.feed_most_recent()
-Collection(p).to_markdown(filename='most_recent_mailing.md')
+dt=p.feed_most_recent()
+Collection(p).to_markdown(filename=f'{dt.month}-{dt.day}-{dt.year}.md')
 
 # used = set()
 

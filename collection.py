@@ -4,7 +4,7 @@
 import parser as _parser
 import entry as _entry
 import os
-
+import categories as _categories
 
 class Collection(object):
 
@@ -29,6 +29,21 @@ class Collection(object):
 
 	def __len__(self):
 		return len(self._entries)
+
+	@staticmethod
+	def empty_collection():
+		return Collection(_parser.Parser())
+
+
+	def filter(self, criteria):
+		coll = Collection.empty_collection()
+		coll._entries = [entry for entry in self if criteria(entry)]
+		return coll
+
+	def filter_by_category(self, categories):
+		if isinstance(categories, _categories.Category):
+			categories = [categories]
+		return self.filter(lambda entry: any([(c in entry.category_list) for c in categories]))
 
 
 	def to_markdown(self, save=True, filename=None, directory=None):

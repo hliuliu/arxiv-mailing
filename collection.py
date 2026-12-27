@@ -34,16 +34,35 @@ class Collection(object):
 	def empty_collection():
 		return Collection(_parser.Parser())
 
+	@staticmethod
+	def all():
+		p = _parser.Parser()
+		p.feed_all()
+		return Collection(p)
 
-	def filter(self, criteria):
+
+	def filter(self, criteria, negate=False):
 		coll = Collection.empty_collection()
+		orig_criteria = criteria
+		if negate:
+			criteria = lambda e: not orig_criteria(e)
 		coll._entries = [entry for entry in self if criteria(entry)]
 		return coll
 
-	def filter_by_category(self, categories):
+	def filter_by_category(self, categories, negate = False):
 		if isinstance(categories, _categories.Category):
 			categories = [categories]
-		return self.filter(lambda entry: any([(c in entry.category_list) for c in categories]))
+		return self.filter((lambda entry: any([(c in entry.category_list) for c in categories])), negate)
+
+	def duplicate(self):
+		dup = Collection.empty_collection()
+		dup._entries = list(self._entries)
+		return dup
+
+	def truncate(self, num_entries):
+		dup = self.duplicate()
+		dup._entries = dup._entries[:num_entries]
+		return dup
 
 
 	def to_markdown(self, save=True, filename=None, directory=None):

@@ -5,9 +5,10 @@ import re,os
 from datetime import datetime
 import author as _author
 import categories as _cat
+from to_dict_support import DictionaryConverter
 
 
-class Entry(object):
+class Entry(DictionaryConverter):
 
 	def __init__(self, content):
 		self._raw_content = content
@@ -30,6 +31,7 @@ class Entry(object):
 				self._abstract = None
 		else:
 			raise Error('Invalid Content Format')
+		self._dict = None
 
 
 	def __str__(self):
@@ -150,6 +152,27 @@ class Entry(object):
 				f.write(output)
 				f.write('\n')
 		return output
+
+
+	### for dicts ###
+
+	def _asdict(self):
+		entry = self
+		if self._dict is None:
+			self._dict = dict(
+				title = entry.title,
+				replaced = entry.is_replaced,
+				authors = [a.fullname for a in entry.authors()],
+				date = datetime.strftime(entry.date, '%a, %d %b %Y %H:%M:%S'),
+				comments = entry.comment,
+				categories = [c.category_id() for c in entry.category_list],
+				abstract = entry.abstract,
+				cross_listed = entry.is_cross_listed,
+				arxiv_id = entry.arxiv_id
+			)
+		return self._dict
+
+	### end for dicts ###
 
 
 

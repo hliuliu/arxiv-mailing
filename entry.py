@@ -168,7 +168,8 @@ class Entry(DictionaryConverter):
 				categories = [c.category_id() for c in entry.category_list],
 				abstract = entry.abstract,
 				cross_listed = entry.is_cross_listed,
-				arxiv_id = entry.arxiv_id
+				arxiv_id = entry.arxiv_id,
+				link = entry.link
 			)
 		return self._dict
 

@@ -59,22 +59,22 @@ class math(object):
 		),
 		CO = dict(
 			cname = 'Combinatorics', 
-			desc = None
+			desc = 'Discrete mathematics, graph theory, enumeration, combinatorial optimization, Ramsey theory, combinatorial game theory'
 		),
 		GR = dict(
-			cname = None, 
+			cname = 'Group Theory', 
 			desc = None
 		),
 		NT = dict(
-			cname = None, 
+			cname = 'Number Theory', 
 			desc = None
 		),
 		RA = dict(
-			cname = None, 
+			cname = 'Rings and Algebras', 
 			desc = None
 		),
 		RT = dict(
-			cname = None, 
+			cname = 'Representation Theory', 
 			desc = None
 		),
 	)

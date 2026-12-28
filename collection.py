@@ -43,6 +43,16 @@ class Collection(DictionaryConverter):
 		return Collection(p)
 
 
+	@staticmethod
+	def concat(*colls):
+		entries = []
+		for c in colls:
+			entries.extend(c._entries)
+		res = Collection.empty_collection()
+		res._entries.extend(entries)
+		return res
+
+
 	def filter(self, criteria, negate=False):
 		coll = Collection.empty_collection()
 		orig_criteria = criteria
@@ -65,6 +75,20 @@ class Collection(DictionaryConverter):
 		dup = self.duplicate()
 		dup._entries = dup._entries[:num_entries]
 		return dup
+
+	def reverse(self):
+		dup = self.duplicate()
+		dup._entries.reverse()
+		return dup
+
+
+	def sorted_by(self, key, reverse=False):
+		dup = self.duplicate()
+		dup._entries.sort(key=key, reverse=reverse)
+		return dup
+
+	def sorted_by_date(self, reverse=True):
+		return self.sorted_by(lambda e: e.date,reverse)
 
 
 	def to_markdown(self, save=True, filename=None, directory=None):
@@ -92,4 +116,7 @@ class Collection(DictionaryConverter):
 		return self._dict
 
 	### end for dicts ###
+
+
+
 

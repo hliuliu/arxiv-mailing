@@ -5,8 +5,9 @@ import parser as _parser
 import entry as _entry
 import os
 import categories as _categories
+from to_dict_support import DictionaryConverter
 
-class Collection(object):
+class Collection(DictionaryConverter):
 
 	_instances = set()
 
@@ -22,6 +23,7 @@ class Collection(object):
 					break
 				self._entries.append(entry)
 		self._inst_num = len(Collection._instances)
+		self._dict = None
 		Collection._instances.add(self)
 
 	def __iter__(self):
@@ -81,4 +83,13 @@ class Collection(object):
 				f.write(output)
 				f.write('\n')
 		return output
+
+	### for dicts ###
+
+	def _asdict(self):
+		if self._dict is None:
+			self._dict = {entry.arxiv_id:dict(entry) for entry in self}
+		return self._dict
+
+	### end for dicts ###
 

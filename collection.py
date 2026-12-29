@@ -112,7 +112,9 @@ class Collection(DictionaryConverter):
 
 	def _asdict(self):
 		if self._dict is None:
-			self._dict = {entry.arxiv_id:dict(entry) for entry in self}
+			self._dict = {entry.arxiv_id:[] for entry in self}
+			for entry in self:
+				self._dict[entry.arxiv_id].append(dict(entry))
 		return self._dict
 
 	### end for dicts ###

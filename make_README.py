@@ -30,6 +30,7 @@ The same author may be expressed in different ways: Eg. "John Doe" vs. "John Doe
 On the other hand, there could be multiple authors with the same full name as there are no ways to distinguish them: Eg. "Xu Wang"
 <details>
 <summary>List of Existing Authors (separated by semicolons)</summary>
+
 {output_list_of_existing_authors(AuthorList.all_existing_authors().sorted_by_fullname())}
 </details>
 '''

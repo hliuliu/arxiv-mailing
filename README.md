@@ -11,6 +11,7 @@ The same author may be expressed in different ways: Eg. "John Doe" vs. "John Doe
 On the other hand, there could be multiple authors with the same full name as there are no ways to distinguish them: Eg. "Xu Wang"
 <details>
 <summary>List of Existing Authors (separated by semicolons)</summary>
+
 * (Department of Mathematics; A. A. Qureshi; A. Alvarez Cruz; A. BENDIKOV; A. BOYER; A. Ballester-Bolinches; A. Bhagwat
 * A. Chirvasitu; A. D. Mednykh; A. Dauletiyarova; A. E. Zalesski; A. Ganiou D. Atindehou; A. Hock; A. I. Bikeev
 * A. Kaheni; A. Kazakov; A. Larraya Sancho; A. M. Bouhada; A. M. Ghazanfari; A. M. Raigorodskii; A. Mironov

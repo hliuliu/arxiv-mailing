@@ -404,10 +404,7 @@ Date: Tue, 29 Dec 2026 09:04:44 GMT   (95kb)
 
 Title: Stable perverse coherent sheaves on the blow-up, quantum toroidal
   gl_{1|1} algebra and O(-mC)-twist
-Authors: Hiroaki Kanno (Graduate School of Mathematics, Nagoya University,
-  Nagoya, Japan), Ryo Ohkawa (Center for Mathematical and Data Sciences, Kobe
-  University, Kobe, Japan), Jun'ichi Shiraishi (Graduate School of Mathematical
-  Sciences, University of Tokyo, Komaba, Tokyo, Japan)
+Authors: Hiroaki Kanno, Ryo Ohkawa, Jun'ichi Shiraishi
 Categories: math.AG hep-th math-ph math.MP math.QA
 \\
   We employ the quiver description of the moduli space of the perverse coherent
@@ -1467,7 +1464,7 @@ Date: Tue, 29 Dec 2026 08:59:58 GMT   (83kb)
 
 Title: Boundary Coverings, Fiber Relations, and a Gap Conjecture in Pentagonal
   Kempe Dynamics
-Authors: Shinnosuke Ueno (Independent Researcher)
+Authors: Shinnosuke Ueno
 Categories: math.CO
 Comments: 76 pages. This is the same version as the preprint deposited on
   Zenodo (doi:10.5281/zenodo.25311367), with code and data in the same record
@@ -1781,10 +1778,7 @@ arXiv:2612.46592
 Date: Tue, 29 Dec 2026 13:33:11 GMT   (34kb)
 
 Title: Ordered shuffle and ordered quasi-shuffle products
-Authors: Ming Liu (1), Haozhi Zeng (2), Bin Zhang (1) ((1) School of
-  Mathematics, Sichuan University, Chengdu, P. R. China.,(2) School of
-  Mathematics and Statistics, Huazhong University of Science and Technology,
-  Wuhan, P. R. China.)
+Authors: Ming Liu, Haozhi Zeng, Bin Zhang
 Categories: math.CO
 Comments: 38 pages
 MSC-class: 05E05 (Primary) 06A07, 52B45 (Secondary)
@@ -2166,7 +2160,7 @@ arXiv:2612.46897
 Date: Tue, 29 Dec 2026 16:29:22 GMT   (167kb,A)
 
 Title: Four colours suffice for strong majority edge colouring
-Authors: Dake Zhu (Qiuzhen College, Tsinghua University, Beijing, China)
+Authors: Dake Zhu
 Categories: math.CO
 Comments: 14 pages, 8 figures. Lean 4 proofs and verification scripts are
   included as ancillary files. See the AI use declaration in the paper
@@ -4921,7 +4915,7 @@ arXiv:2612.29309
 replaced with revised version Tue, 29 Dec 2026 15:14:51 GMT   (88kb)
 
 Title: Finite-horizon win probabilities in Litt's game
-Authors: Vaios Laschos (Kausable)
+Authors: Vaios Laschos
 Categories: math.CO math.PR
 Comments: 61 pages. Version 4 adds the full proof of Theorem 25 for arbitrary
   positive letter laws in Appendix A and cites the independent fair-coin proof
@@ -5045,8 +5039,7 @@ arXiv:2612.44632
 replaced with revised version Tue, 29 Dec 2026 11:29:03 GMT   (72kb)
 
 Title: The k-page crossing number of the complete graph
-Authors: Philipp Hungerl\"ander (University of Klagenfurt and Anexia Holding
-  GmbH)
+Authors: Philipp Hungerl\"ander
 Categories: math.CO cs.CG cs.LO
 Comments: 56 pages, 7 figures, 4 tables. Lean 4 formalization:
   https://github.com/philipphungerlaender-coder/k-page-crossing-number and

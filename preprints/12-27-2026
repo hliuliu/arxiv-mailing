@@ -3429,7 +3429,7 @@ arXiv:2612.43113
 Date: Sun, 27 Dec 2026 01:46:44 GMT   (357kb,A)
 
 Title: Primitive ternary complementary pairs: structure and classification
-Authors: Stelios Georgiou (RMIT University), Stella Stylianou (RMIT University)
+Authors: Stelios Georgiou, Stella Stylianou
 Categories: math.CO
 Comments: 34 pages, 11 tables. An 11-page supplement is included as an
   ancillary PDF. Data and programs, including the second weight-16 enumeration,
@@ -3677,7 +3677,7 @@ Date: Sun, 27 Dec 2026 08:46:36 GMT   (24kb)
 
 Title: A Proof of the Aharoni--Berger Conjecture for Almost All Families of
   Matchings
-Authors: Aryeh Lev Zabokritskiy (Yohananov)
+Authors: Aryeh Lev Zabokritskiy
 Categories: math.CO
 Comments: 18 pages
 \\
@@ -5332,8 +5332,7 @@ arXiv:2612.44632
 Date: Mon, 28 Dec 2026 10:49:21 GMT   (63kb)
 
 Title: The k-page crossing number of the complete graph
-Authors: Philipp Hungerl\"ander (University of Klagenfurt and Anexia Holding
-  GmbH)
+Authors: Philipp Hungerl\"ander
 Categories: math.CO cs.CG cs.LO
 Comments: 49 pages, 7 figures, 4 tables. Lean 4 formalization:
   https://github.com/philipphungerlaender-coder/k-page-crossing-number and
@@ -5488,8 +5487,7 @@ arXiv:2612.44886
 Date: Mon, 28 Dec 2026 14:07:56 GMT   (26kb)
 
 Title: A crossing lemma with constant 2/27
-Authors: Philipp Hungerl\"ander (University of Klagenfurt and Anexia Holding
-  GmbH)
+Authors: Philipp Hungerl\"ander
 Categories: math.CO cs.CG cs.LO
 Comments: 21 pages, 1 figure, 2 tables. Lean 4 formalization:
   https://github.com/philipphungerlaender-coder/crossing-lemma and
@@ -10481,8 +10479,7 @@ replaced with revised version Sun, 27 Dec 2026 16:15:25 GMT   (11kb)
 
 Title: Irrational pencils, and characterization of Varieties isogenous to a
   product, via the Profinite completion of the Fundamental group
-Authors: Fabrizio Catanese (Bayreuth University), appendix by Pavel Zalesskii
-  (University of Brasilia)
+Authors: Fabrizio Catanese
 Categories: math.AG math.AT math.CV
 Comments: 10 pages, with an appendix by Pavel Zalesskii, ininfluent mistake in
   Lemma 3.1 corrected. To appear in Rend.Mat.Acc. Lincei., special volume
@@ -10578,7 +10575,7 @@ arXiv:2609.26640
 replaced with revised version Sun, 27 Dec 2026 09:13:10 GMT   (17kb)
 
 Title: Uniruledness and the sign of total scalar curvature
-Authors: Zehao Sha and Jian Wang (AMSS)
+Authors: Zehao Sha and Jian Wang
 Categories: math.AG math.DG
 Comments: 12 pages. AI-assisted construction. Not intended for journal
   submission. A Lean 4 verification of the main result is available at
@@ -10791,7 +10788,7 @@ arXiv:2612.39306
 replaced with revised version Fri, 25 Dec 2026 08:44:03 GMT   (303kb,A)
 
 Title: Border determinantal complexity of disjoint products and matching cubics
-Authors: Sasha Lempers (Independent researcher, France)
+Authors: Sasha Lempers
 Categories: math.AG cs.CC
 Comments: 19 pages. New proof of the permanent result in v1, extended to all
   weighted matching cubics. Answers Xu's border question on disjoint products
@@ -11373,10 +11370,8 @@ replaced with revised version Mon, 28 Dec 2026 02:34:00 GMT   (9889kb,A)
 
 Title: Isomorphic linear-forest bisections of cubic graphs with paths of order
   at most four
-Authors: Artem Solganik (Technical University of Munich), Egor Yurov (National
-  Research Nuclear University MEPhI), Aleksandr Mamleev (National Research
-  Nuclear University MEPhI), Dmitrii Iarochkin (Central University), Daniil
-  Shapko (MIREA - Russian Technological University)
+Authors: Artem Solganik, Egor Yurov, Aleksandr Mamleev, Dmitrii Iarochkin, Daniil
+  Shapko
 Categories: math.CO
 Comments: 45 pages. Strengthened main result and algorithm; updated references
   and supplementary computational materials
@@ -11486,7 +11481,7 @@ arXiv:2612.29309
 replaced with revised version Sat, 26 Dec 2026 10:25:04 GMT   (53kb)
 
 Title: Finite-horizon win probabilities in Litt's game
-Authors: Vaios Laschos (Kausable)
+Authors: Vaios Laschos
 Categories: math.CO math.PR
 Comments: 36 pages. Lean 4 formalization and full proof of the general-law
   theorem: https://github.com/artnoage/litts-game-lean . Film:
@@ -12306,8 +12301,7 @@ replaced with revised version Fri, 25 Dec 2026 13:32:33 GMT   (458kb)
 
 Title: Homotopical Foundations of Ternary Gamma Modules and Higher Structural
   Invariants
-Authors: Chandrasekhar Gokavarapu (Department of Mathematics, Government
-  College (Autonomous), Rajahmundry, A.P., India)
+Authors: Chandrasekhar Gokavarapu
 Categories: math.RA
 MSC-class: Primary 18G55, 18G15, Secondary 18E10, 16Y80, 14G40
 \\ ( https://arxiv.org/abs/2601.08918 ,  458kb)
@@ -12329,11 +12323,7 @@ replaced with revised version Fri, 25 Dec 2026 13:43:25 GMT   (378kb)
 
 Title: Ternary Idempotent $\Gamma$-Semirings, Non-Reducibility, and
   Higher-Order Path Algebras
-Authors: Chandrasekhar Gokavarapu (Department of Mathematics Acharya Nagarjuna
-  University, India and Government College (Autonomous), Rajahmundry, India)
-  and D. Madhusudhana Rao (Department of Mathematics, Acharya Nagarjuna
-  University, Guntur, India, and Government College for Women (Autonomous),
-  Guntur, India)
+Authors: Chandrasekhar Gokavarapu and D. Madhusudhana Rao
 Categories: math.RA math.LO
 MSC-class: 16Y60, 68R10, 06B35, 68Q25
 \\ ( https://arxiv.org/abs/2602.21310 ,  378kb)

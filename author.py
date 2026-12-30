@@ -1,6 +1,6 @@
 
 
-
+from collections import defaultdict
 
 class Author(object):
 
@@ -11,14 +11,18 @@ class Author(object):
 			return cls._instances[name]
 		self = super().__new__(cls)
 		self._name = name
-		self._publications = {} # arxiv id: arxiv entry
+		self._publications = defaultdict(list) # arxiv id: [arxiv entries]
 		cls._instances[name] = self
 		return self
 
 
-	def publications(self):
-		for pub in self._publications.values():
-			yield pub
+	def publications(self, unique=True):
+		for publist in self._publications.values():
+			if unique:
+				yield publist[0]
+			else:
+				for pub in publist:
+					yield pub
 
 	@property
 	def fullname(self):
@@ -33,15 +37,15 @@ class Author(object):
 
 	def add_publication(self, pub):
 		# pub is an arxiv entry
-		if self.has_publication(pub):
-			if pub is not self._publications[pub.arxiv_id]:
-				raise IndexError(f'Duplicate ArXiV ID: {pub.arxiv_id}')
-		self._publications[pub.arxiv_id] = pub
+		# if self.has_publication(pub):
+		# 	if pub is not self._publications[pub.arxiv_id]:
+		# 		raise IndexError(f'Duplicate ArXiV ID: {pub.arxiv_id}')
+		self._publications[pub.arxiv_id].append(pub)
 
 
 	def has_publication(self, pub):
 		# pub is an arxiv entry
-		return pub.arxiv_id in self._publications
+		return pub in self._publications[pub.arxiv_id]
 
 
 
@@ -69,14 +73,19 @@ class AuthorList(object):
 	def __len__(self):
 		return len(self._authors)
 
-	def publications(self):
-		self._combined_publications = {}
+	def publications(self, unique=True):
+		self._combined_publications = defaultdict(list)
 		for a in self._authors:
 			for p in a.publications():
-				self._combined_publications[p.arxiv_id] = p
+				if p not in self._combined_publications[p.arxiv_id]:
+					self._combined_publications[p.arxiv_id].append(p)
 		# combined publications of all authors in the list
-		for pub in self._combined_publications.values():
-			yield pub
+		for publist in self._combined_publications.values():
+			if unique:
+				yield publist[0]
+			else:
+				for p in publist:
+					yield p
 
 	def sorted_by_fullname(self):
 		L = list(self)

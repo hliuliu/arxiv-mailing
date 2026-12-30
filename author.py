@@ -75,6 +75,11 @@ class AuthorList(object):
 		for pub in self._combined_publications.values():
 			yield pub
 
+	def sorted_by_fullname(self):
+		L = list(self)
+		L.sort(key=lambda a: a.fullname)
+		return AuthorList(L)
+
 
 	def search(self, substr, case_sensitive=False):
 		return AuthorList([a for a in self._authors if ((substr in a.fullname) if case_sensitive else (substr.lower() in a.fullname.lower()) )])

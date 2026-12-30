@@ -66,6 +66,9 @@ class AuthorList(object):
 	def __str__(self):
 		return ', '.join(map(str,self))
 
+	def __len__(self):
+		return len(self._authors)
+
 	def publications(self):
 		self._combined_publications = {}
 		for a in self._authors:
